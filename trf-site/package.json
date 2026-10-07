@@ -5,10 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite-react-ssg build",
+    "build": "tsc -b && vite-react-ssg build && node scripts/gen-seo-files.mjs && node scripts/gen-markdown.mjs",
     "lint": "oxlint",
     "preview": "vite preview",
-    "build:spa": "tsc -b && vite build"
+    "build:spa": "tsc -b && vite build",
+    "verify": "node scripts/check-assets.mjs && node scripts/extract-content.mjs --verify",
+    "diff": "node scripts/visual-diff.mjs"
   },
   "dependencies": {
     "react": "^19.2.8",

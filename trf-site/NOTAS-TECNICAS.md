@@ -59,7 +59,13 @@ sucesso) roda no front e é fiel ao original — só a entrega é que é mock.
 | 0 | Fundacao: Vite 8 + React 19 + TS, assets, fontes, tokens | feito |
 | 1 | Design system: tipografia, chanfros, botoes, primitivos, 47 icones | feito |
 | 2 | Chrome: header + mega menu + footer + breadcrumbs + reveal | feito |
-| 3 | Blocos da home | a fazer |
+| 3 | Os 13 blocos da home | feito |
+| 4 | Portao de qualidade: home com diff <= 2% | feito (0,16%) |
+| 5 | Os 11 blocos das paginas internas | feito |
+| 6 | Extrator de conteudo, 84 rotas, SEO | feito |
+| 7 | Formularios + calculadora de ROI (5 variantes) | feito |
+| 8 | SSG, sitemap, robots, acessibilidade, peso | feito |
+| 9 | QA de fidelidade | feito |
 
 ## Ferramentas de QA visual (scripts/)
 
@@ -114,3 +120,58 @@ precisaram de seletor qualificado:
 Tambem descoberto: no original, o `display:inline-block` de `.foot-event`
 nunca valeu — `.foot a { display:block }` sempre venceu. O port reproduz o
 comportamento efetivo (block), nao o declarado.
+
+---
+
+## O que a reconstrucao ensinou sobre o CSS original
+
+Quatorze divergencias so apareceram medindo. Quase todas tem a mesma raiz: o
+`site.css` original resolve conflitos com `!important`, e ao remove-los o
+seletor passa a perder a cascata em silencio. Onde isso aconteceu, a regra
+ganhou um seletor qualificado e um comentario explicando.
+
+| O que estava errado | Causa |
+|---|---|
+| `.hdr-cta` com tamanho de fonte do `.btn` | ordem dos imports: components vinha depois do chrome |
+| `ul.inds` e `ol.journey` estrangulados em 728px | `.prose > ul {max-width:70ch}` vencia |
+| `.prose img` injetando margem e chanfro nas fotos dos cards | mesma causa |
+| `.foot-event` sem o verde | `.foot a` (0,1,1) vence `.foot-event` (0,1,0) |
+| `.certs-h` sem a margem de 34px | `.sec.partners .prose > p {margin:0}` vencia |
+| `p.go-row` com a margem do `.parent-in p` | idem |
+| `ol.journey` com `padding-left:1.3em` | `.prose ol:not(.process)` vencia |
+| tabela mobile sem virar card de verdade | `.table-wrap.spec td` vencia a regra de 600px |
+| `.parent-in` colapsando em 1100px | o patch H18 redeclara sem media query — e vence |
+| `.entries` com gap 12px no mobile | o patch H07 redeclara 22px sem media query |
+| `.cards.c2` quebrando em 600px | o original quebra em 900px |
+| `.benefits` 2px mais baixo | as bordas de 1px sobreviveram ao patch de fundo |
+| `.sec.roi` com padding de 64px no desktop | faltava `@media(min-width:1024px){72px}` |
+| imagens de card sem o teto de 560px | `.wrap.prose img[style*="width:100%"]` alcanca descendentes |
+
+### O lockup `<PN>` e a causa mais recorrente
+
+Oito divergencias vinham do mesmo erro: achatar `<span class="pn">` em texto.
+O lockup usa a fonte display, que tem metricas proprias — virar texto puro muda
+a largura da linha (e, dentro de `<th>`, o `text-transform:uppercase` passa a
+valer e "TRFCobot" vira "TRFCOBOT"). O extrator agora preserva os spans dentro
+de `<a>`, `<strong>`, celulas de tabela, breadcrumbs e rotulos de numero.
+
+### Tres armadilhas que eram do medidor, nao do site
+
+Custaram tempo e vale registrar:
+
+1. **Viewport curta no recorte de elemento.** Se o elemento nao couber, o
+   Playwright rola e compoe a imagem, e a composicao introduz deslocamento
+   subpixel. Inflava o diff do rodape de 0,35% para 3,72%.
+2. **Animacao congelada tarde demais.** Injetar o CSS de congelamento so depois
+   do load deixa o reveal comecar: cada lado capturava num ponto diferente da
+   transicao, e o mesmo diff oscilava entre 0,15% e 4%. Agora vai por
+   `addInitScript`, antes do primeiro paint.
+3. **Imagem `complete` mas nao pintada.** Esperar so as imagens `!complete`
+   deixava uma foto em branco num dos lados. Agora espera o `decode()` de todas
+   e dois frames.
+
+### Uma diferenca que e do original
+
+No `.inl`, um diagrama SVG sem dimensoes intrinsecas com `aspect-ratio:auto`
+colapsa para altura 0 abaixo de 1100px. Esta reproduzido de proposito, com
+comentario em `styles/components/plats.css`. Se for corrigir, e la.

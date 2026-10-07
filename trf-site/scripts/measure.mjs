@@ -80,7 +80,7 @@ for (const s of sels) {
   }
   console.log(`\n### ${s}`);
   if (da.MISSING || db.MISSING) {
-    console.log(`  AUSENTE  orig=${!!da.MISSING ? 'nao existe' : 'ok'}  novo=${!!db.MISSING ? 'nao existe' : 'ok'}`);
+    console.log(`  AUSENTE  orig=${da.MISSING ? 'nao existe' : 'ok'}  novo=${db.MISSING ? 'nao existe' : 'ok'}`);
     continue;
   }
   if (!diffs.length) console.log('  identico');

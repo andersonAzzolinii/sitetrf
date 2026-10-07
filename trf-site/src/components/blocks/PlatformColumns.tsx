@@ -48,10 +48,11 @@ export function PlatformColumns({ eyebrow, h2, id, intro, columns, cta }: Props)
                         <Picture sizes="140px" {...c.img} />
                       </span>
                       <span className="plat-b">
-                        <span className="plat-k">{c.kicker}</span>
+                        {/* o nome vem ANTES do kicker, como no original */}
                         <span className="plat-n">
                           <PN platform={c.platform} />
                         </span>
+                        <span className="plat-k">{c.kicker}</span>
                         <span className="plat-p">
                           <Spans spans={c.text} />
                         </span>

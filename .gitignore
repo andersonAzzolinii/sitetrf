@@ -1,0 +1,12 @@
+# dependencias e saidas de build
+node_modules/
+dist/
+out/
+
+# ambiente
+.env
+*.local
+
+# sistema
+.DS_Store
+Thumbs.db

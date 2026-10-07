@@ -669,22 +669,38 @@ Checklist manual que o diff não pega:
 
 ## 10. Cronograma
 
-| Fase | Entrega | Dias |
-|---|---|---|
-| 0 | Fundação, assets, fontes, tokens | 0,5 |
-| 1 | Design system + primitivos + 47 ícones | 1,5 |
-| 2 | Header, mega menu, footer, breadcrumbs, reveal | 1,5 |
-| 3 | Os 13 blocos da home | 2,5 |
-| 4 | **Home com diff ≤2%** | 0,5 |
-| 5 | Os 15 blocos das páginas internas | 2,0 |
-| 6 | Extrator de conteúdo + 84 rotas + SEO | 1,5 |
-| 7 | Formulários + calculadora ROI | 1,0 |
-| 8 | SEO, performance, acessibilidade | 1,0 |
-| 9 | QA de fidelidade | 1,0 |
-| | **Total** | **~13 dias** |
+| Fase | Entrega | Dias | Status |
+|---|---|---|---|
+| 0 | Fundação, assets, fontes, tokens | 0,5 | ✅ |
+| 1 | Design system + primitivos + 47 ícones | 1,5 | ✅ |
+| 2 | Header, mega menu, footer, breadcrumbs, reveal | 1,5 | ✅ header idêntico |
+| 3 | Os 13 blocos da home | 2,5 | ✅ |
+| 4 | **Home com diff ≤2%** | 0,5 | ✅ **0,16 %** |
+| 5 | Os 15 blocos das páginas internas | 2,0 | ✅ |
+| 6 | Extrator de conteúdo + 84 rotas + SEO | 1,5 | ✅ 896 blocos, 0 linhas de texto divergentes |
+| 7 | Formulários + calculadora ROI | 1,0 | ✅ 5 variantes |
+| 8 | SEO, performance, acessibilidade | 1,0 | ✅ SSG, sitemap, 0 problemas de a11y |
+| 9 | QA de fidelidade | 1,0 | ✅ **0,04–0,3 %**, alturas exatas |
+| | **Total** | **~13 dias** | **concluído** |
 
 Caminho crítico: **Fase 4**. Se a home não fechar em ≤2% de diff, as Fases 5–6 vão multiplicar
 o desvio por 83 páginas. Não avance antes de fechar.
+
+### O que foi construído
+
+O projeto está em [`trf-site/`](trf-site/) — ver o [README](trf-site/README.md) e as
+[notas técnicas](trf-site/NOTAS-TECNICAS.md), que registram as 14 divergências de CSS
+encontradas medindo e as três armadilhas que eram do medidor, não do site.
+
+Dois desvios deste plano, ambos por necessidade:
+
+- **A Fase 7 foi adiantada para dentro da 6.** Os blocos de formulário não tinham
+  componente, e isso desalinhava o índice das seções nas páginas de produto — o que
+  tornava impossível medir a Fase 6. Implementar o ROI antes resolveu.
+- **O `Rich` cresceu para conter sub-blocos** (tabela, cards, grades). O §4.1 previa
+  esses elementos como blocos de seção separados; na prática eles vivem *dentro* do
+  mesmo `.prose`, intercalados com os parágrafos, e promovê-los perdia o texto ao
+  redor. Foi a correção que levou o texto divergente de 635 linhas para 11.
 
 ---
 

@@ -1,47 +1,78 @@
-import { useEffect } from 'react';
+import { Head } from 'vite-react-ssg';
 import type { Page } from '../content/types';
+import { SITE } from '../content/site';
 
 const ORIGIN = import.meta.env.VITE_SITE_ORIGIN ?? 'https://example.com';
 
 /**
  * Title, description, canonical, Open Graph e JSON-LD por pagina.
  *
- * Em dev isto roda no cliente; no build o vite-react-ssg pre-renderiza e as
- * tags saem ja no HTML estatico.
+ * Usa o <Head> do vite-react-ssg, nao useEffect: so assim as tags entram no
+ * HTML gerado no build. Com useEffect elas so apareceriam depois do JS rodar,
+ * e o HTML estatico sairia sem <title> — foi o que aconteceu na primeira
+ * tentativa.
  */
 export function Seo({ page }: { page: Page }) {
-  useEffect(() => {
-    document.title = page.title;
+  const url = ORIGIN + page.route;
+  const img = page.ogImage ? ORIGIN + page.ogImage : undefined;
 
-    const meta = (sel: string, attr: string, key: string, value: string) => {
-      let el = document.head.querySelector<HTMLMetaElement>(sel);
-      if (!el) {
-        el = document.createElement('meta');
-        el.setAttribute(attr, key);
-        document.head.appendChild(el);
-      }
-      el.content = value;
-    };
+  const jsonLd = page.jsonLd?.length
+    ? page.jsonLd
+    : [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'WebPage',
+          name: page.title,
+          description: page.description,
+          url,
+          isPartOf: {
+            '@type': 'WebSite',
+            name: SITE.name,
+            url: ORIGIN,
+          },
+        },
+        ...(page.breadcrumbs?.length
+          ? [
+              {
+                '@context': 'https://schema.org',
+                '@type': 'BreadcrumbList',
+                itemListElement: page.breadcrumbs.map((c, i) => ({
+                  '@type': 'ListItem',
+                  position: i + 1,
+                  name: c.label,
+                  ...(c.to ? { item: ORIGIN + c.to } : {}),
+                })),
+              },
+            ]
+          : []),
+      ];
 
-    meta('meta[name="description"]', 'name', 'description', page.description);
-    meta('meta[property="og:title"]', 'property', 'og:title', page.title);
-    meta('meta[property="og:description"]', 'property', 'og:description', page.description);
-    meta('meta[property="og:type"]', 'property', 'og:type', 'website');
-    meta('meta[property="og:url"]', 'property', 'og:url', ORIGIN + page.route);
-    if (page.ogImage) {
-      meta('meta[property="og:image"]', 'property', 'og:image', ORIGIN + page.ogImage);
-      meta('meta[name="twitter:image"]', 'name', 'twitter:image', ORIGIN + page.ogImage);
-    }
-    meta('meta[name="twitter:card"]', 'name', 'twitter:card', 'summary_large_image');
+  return (
+    <Head>
+      <title>{page.title}</title>
+      <meta name="description" content={page.description} />
+      <link rel="canonical" href={url} />
+      {/* versao Markdown da pagina, como no original */}
+      <link
+        rel="alternate"
+        type="text/markdown"
+        href={ORIGIN + (page.route === '/' ? '/index.md' : page.route.replace(/\/$/, '') + '.md')}
+      />
 
-    let link = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
-    if (!link) {
-      link = document.createElement('link');
-      link.rel = 'canonical';
-      document.head.appendChild(link);
-    }
-    link.href = ORIGIN + page.route;
-  }, [page]);
+      <meta property="og:type" content="website" />
+      <meta property="og:site_name" content={SITE.name} />
+      <meta property="og:title" content={page.title} />
+      <meta property="og:description" content={page.description} />
+      <meta property="og:url" content={url} />
+      <meta property="og:locale" content="en_US" />
+      {img && <meta property="og:image" content={img} />}
+      {img && <meta property="og:image:width" content="1200" />}
+      {img && <meta property="og:image:height" content="630" />}
 
-  return null;
+      <meta name="twitter:card" content="summary_large_image" />
+      {img && <meta name="twitter:image" content={img} />}
+
+      <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
+    </Head>
+  );
 }

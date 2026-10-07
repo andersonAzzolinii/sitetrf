@@ -17,8 +17,8 @@ import { PNG } from 'pngjs';
 import { mkdirSync, writeFileSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const ORIG = 'http://localhost:8080';
-const NOVO = 'http://localhost:5173';
+/* por padrao compara contra o dev server; `--novo=http://localhost:5180`
+   aponta para o build servido, que e o que de fato vai para producao */
 const OUT = 'out/diff';
 
 const args = Object.fromEntries(
@@ -30,6 +30,9 @@ const args = Object.fromEntries(
       return [k, v];
     }),
 );
+
+const ORIG = args.orig ?? 'http://localhost:8080';
+const NOVO = args.novo ?? 'http://localhost:5173';
 
 const ROUTES = (
   args.routes ??

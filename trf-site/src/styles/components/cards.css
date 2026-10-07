@@ -66,6 +66,15 @@
   filter: none;
 }
 
+/* No original, `.wrap.prose img[style*="width:100%"]` prende a imagem em
+   560px com proporcao 4/3 — e a regra alcanca as fotos dos cards tambem, nao
+   so as imagens soltas do corpo. Sao 18 imagens no site todo, entao aqui vai
+   pelo seletor exato em vez de depender de style inline. */
+.wrap.prose .scard-img img {
+  max-width: 560px;
+  aspect-ratio: 4/3;
+}
+
 .scard-b {
   display: grid;
   grid-template-columns: 1fr auto;

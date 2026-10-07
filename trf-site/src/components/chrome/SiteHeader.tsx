@@ -19,9 +19,16 @@ export function SiteHeader() {
   const navRef = useRef<HTMLElement>(null);
   const { pathname } = useLocation();
 
-  /* fecha o mega e o menu mobile ao trocar de rota */
+  /* Fecha o menu ao trocar de rota. Ajustado durante o render, nao num
+     effect: setState sincrono dentro de effect dispara um render extra. */
+  const [prevPath, setPrevPath] = useState(pathname);
+  if (prevPath !== pathname) {
+    setPrevPath(pathname);
+    if (open) setOpen(false);
+  }
+
+  /* os <details> sao DOM nativo, entao esses sim precisam de effect */
   useEffect(() => {
-    setOpen(false);
     navRef.current?.querySelectorAll('details[open]').forEach((d) => {
       (d as HTMLDetailsElement).open = false;
     });
