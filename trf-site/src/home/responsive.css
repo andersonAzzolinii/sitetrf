@@ -1,0 +1,97 @@
+@media (max-width: 1100px) {
+  .hm {--gap:4.5vw}
+  .hm-nav nav,.hm-actions {gap:17px}
+  .hm-nav .hm-btn {gap:8px;padding:0 12px}
+}
+@media (max-width: 980px) {
+  .hm .hm-menu {display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;width:44px;height:44px;order:3}
+  .hm-menu i {width:23px;height:1.5px;background:currentColor;transition:transform .2s}
+  .hm-open .hm-menu i:first-child {transform:translateY(3.75px) rotate(45deg)}
+  .hm-open .hm-menu i:last-child {transform:translateY(-3.75px) rotate(-45deg)}
+  .hm-nav nav {display:none;position:absolute;top:100%;left:0;width:100%;padding:12px var(--gap) 36px;background:#090b0b;max-height:calc(100dvh - 72px);overflow:auto}
+  .hm-open nav {display:block}
+  .hm-nav nav a {display:flex;justify-content:space-between;align-items:center;font-size:22px;padding:17px 0;border-top:1px solid var(--rule)}
+  .hm-nav nav .hm-mobile {color:var(--green)}
+  .hm-actions {margin-left:auto;margin-right:22px}
+  .hm-brand img {width:155px}
+  .hm-nav .hm-wrap {height:72px}
+  .hm-image {width:110%}
+  .hm-arm {left:74%;width:min(76vw,91svh)}
+  .hm-intro h1 {font-size:clamp(60px,8.6vw,88px)}
+  .hm-intro p {max-width:26em}
+  .hm-split {gap:4vw}
+  .hm-product .hm-photo,.hm-company .hm-photo {aspect-ratio:1}
+  .hm-count {margin-right:4px}
+  .hm-slide {gap:16px}
+}
+@media (max-width: 760px) {
+  .hm {--gap:clamp(20px,5.6vw,40px)}
+  .hm .hm-label,.hm .hm-scroll,.hm small,.hm-slide>span,.hm-count {font-size:10.5px}
+  .hm-label {gap:10px}
+  .hm-nav .hm-actions .hm-btn {display:none}
+  .hm-brand img {width:138px}
+  .hm-nav .hm-wrap,.hm-nav.hm-scrolled .hm-wrap {height:66px}
+  .hm-hero-inner {min-height:max(735px,100svh);align-items:flex-end;padding:260px 0 110px}
+  .hm-image {inset:0;width:100%;height:64%}
+  .hm-arm {top:29%;left:48%;width:min(101vw,46svh)}
+  .hm-scene:has(.hm-arm) {background:radial-gradient(ellipse 73% 34% at 50% 25%,#222b27,transparent),#060807}
+  .hm .hm-watch {font-size:14px;gap:8px}
+  .hm-image img {object-position:62% 30%}
+  .hm-backdrop:after {background:linear-gradient(180deg,#030606c9,transparent 20%,#0608071c 35%,#060807d9 51%,#060807 61%)}
+  .hm-intro .hm-label {margin-bottom:21px}
+  .hm-intro h1 {font-size:clamp(44px,11.9vw,78px);line-height:1.015}
+  .hm:lang(pt) .hm-intro h1,.hm:lang(es) .hm-intro h1 {font-size:10.4vw}
+  .hm-intro p,.hm-contact p {margin-top:20px;max-width:39ch;font-size:17px}
+  .hm-buttons {margin-top:24px;gap:8px 20px}
+  .hm .hm-btn {padding:0 16px;min-height:51px;gap:14px}
+  .hm .hm-btn,.hm .hm-text {font-size:14px}
+  .hm .hm-text {gap:7px}
+  .hm-watch span {width:30px}
+  .hm-year {font-size:21vw}
+  .hm-bottom {bottom:24px}
+  .hm .hm-scroll {display:none}
+  .hm-slide {width:100%;justify-content:space-between;gap:8px}
+  .hm-count {gap:8px}
+  .hm-count i {width:40px}
+  .hm .hm-round {width:44px}
+  .hm-pager {gap:8px}
+  .hm-pin,.hm-section {padding-block:65px}
+  .hm-split,.hm .hm-notes {grid-template-columns:1fr;gap:30px}
+  .hm .hm-heading {margin-bottom:28px}
+  .hm-heading h2 {margin-top:18px;font-size:clamp(33px,7vw,46px)}
+  .hm-markets {display:flex;flex-direction:column}
+  .hm-markets a {min-height:255px}
+  .hm-markets a:nth-child(odd) {min-height:320px}
+  .hm-model {height:270px;grid-row:1}
+  .hm-tech .hm-info {min-height:140px}
+  .hm-tabs button {font-size:clamp(13px,3.8vw,18px)}
+  .hm-tabs {margin-bottom:14px}
+  .hm-product .hm-photo,.hm-company .hm-photo {aspect-ratio:1.35}
+  .hm-product .hm-pager {margin-top:15px}
+  .hm-case-caption {flex-direction:column;align-items:flex-start;gap:24px;left:22px}
+  .hm .hm-notes {margin-top:28px}
+  .hm-notes dt {margin-bottom:7px}
+  .hm-contact .hm-heading h2 {font-size:clamp(40px,9vw,65px)}
+  .hm-footer {flex-wrap:wrap;gap:22px;font-size:13px}
+  .hm-footer .hm-brand {width:70%}
+  .hm-footer .hm-round {order:-1}
+  .hm-footer .hm-brand {order:-2}
+}
+@media (max-width: 430px) {
+  .hm-intro .hm-buttons {gap:10px 16px}
+  .hm-intro .hm-buttons .hm-btn {padding:0 14px;gap:8px}
+  .hm .hm-watch {font-size:13px;gap:6px}
+  .hm-intro .hm-buttons .hm-btn svg {width:17px}
+  .hm-intro .hm-buttons .hm-btn {font-size:13px}
+  .hm-hero-inner {min-height:max(680px,100svh);padding-top:clamp(218px,33svh,280px);padding-bottom:96px}
+  .hm-intro p {font-size:16px}
+  .hm-slide>span {font-size:9.5px;max-width:15ch}
+  .hm .hm-label {font-size:10px;letter-spacing:.06em}
+}
+@media(max-width:360px) {
+  .hm-intro .hm-buttons {gap:4px 10px}
+  .hm-intro .hm-buttons .hm-btn svg {display:none}
+}
+@media (prefers-reduced-motion:reduce) {
+  .hm * {animation:none!important;transition:none!important}
+}
