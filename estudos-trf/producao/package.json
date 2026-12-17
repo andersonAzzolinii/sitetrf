@@ -1,0 +1,13 @@
+{
+  "name": "trf-scroll",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "render": "node plates.cjs && node edit.cjs"
+  },
+  "dependencies": {
+    "three": "0.187.0",
+    "sharp": "0.35.6",
+    "esbuild": "0.28.2"
+  }
+}
