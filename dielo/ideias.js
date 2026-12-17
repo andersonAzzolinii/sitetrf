@@ -1,0 +1,23 @@
+window.IDEIAS = {
+"dicone":["Uma volta na casquinha","O cone gira 120° enquanto a câmera desce do pistache à ponta. Um corte vertical revela o recheio. A silhueta da casquinha abre a próxima linha.","Cone por camadas, waffle em relevo, cobertura, creme e recheio. Confirmar o corte com uma amostra real."],
+"tradicionais-2l":["Uma colher, três sabores","A tampa sobe. A colher cruza o Napolitano e as faixas viram a navegação de sabores.","Pote de 2 L, tampa, superfície escavada, colher e rótulos por sabor."],
+"minis":["Só mais um","Quatro minis formam um leque. O sabor selecionado avança e os demais recuam mantendo o tamanho relativo.","Palitos, quatro embalagens e escala física de referência."],
+"acai":["Da colher ao balde","A câmera acompanha uma dobra roxa do creme. Ao sair da macro, a bancada revela os vários tamanhos disponíveis.","Creme com brilho úmido, granola, potes, balde e caixa. Separar volume de peso."],
+"gelato":["A primeira mordida","Uma pequena fratura abre a cobertura. A câmera para na união entre casca e interior.","Casca quebrável, centro do picolé, palito e textura de cada sabor."],
+"dimaxi":["Por baixo da embalagem","O invólucro recua com o scroll. A luz percorre a superfície antes de aparecer o nome da versão.","Filme flexível, soldas, dobras e produto sem embalagem."],
+"recheados":["Até o centro","Duas metades afastam-se como um livro. O nome do recheio fica no espaço aberto.","Corte fotografado, casca, massa interna e recheio com material próprio."],
+"kids":["Um freezer de cores","O visitante escolhe uma cor. A embalagem da mesma cor se adianta e mostra a ficha sem depender de gestos precisos.","Embalagens em escala e fundo de cores sólidas. Evitar flashes."],
+"dicreme":["A curva do creme","A câmera percorre a curva do picolé em luz lateral e recua até revelar o palito.","Superfície fosca com microcristais e três variações de material."],
+"difruta":["Do pomar ao palito","Gomos giram ao redor do eixo do picolé. Ao escolher um sabor, as cores passam da fruta à embalagem.","Frutas escaneadas, gotas e gelo translúcido. Validar os ingredientes no rótulo."],
+"picoles-especiais":["A vitrine","As seis embalagens deslizam atrás de um vidro. O reflexo se abre sobre a opção escolhida.","Vitrine, reflexo e produtos separados para seleção."],
+"trufados":["A camada escondida","Um foco estreito atravessa uma secção do produto. A aproximação termina com a textura da trufa.","Corte de referência e materiais distintos de chocolate e recheio."],
+"zero-adicao-de-acucar":["O rótulo em foco","A embalagem gira e estaciona no painel de informação. A ficha abre ao lado com um botão de ampliação.","Arte aprovada em alta resolução e versão textual acessível da ficha."],
+"zero-lactose":["O que diz o pote","Um giro curto leva da frente à lateral do pote. A composição fica imóvel para leitura.","Pote de 500 ml e rótulo aprovado. Não inferir alegações adicionais."],
+"potes-500ml":["Três potes, uma escolha","A bancada gira um terço de volta por escolha. A mão do visitante controla a posição pela rolagem.","Pote, tampa e três artes de rótulo."],
+"potes-gelatos":["Uma gelateria em casa","A câmera mergulha em um sulco feito pela colher e reaparece na textura do próximo sabor.","Seis superfícies de gelato, pote de 490 ml, tampa e utensílio."],
+"sundae":["O caminho da calda","A calda acompanha a parede do copo. A câmera sobe até o topo e revela o formato completo.","Calda simulada e copos dos volumes realmente vendidos."],
+"potes-especiais-13l":["Do pote à mesa","A tampa gira para fora de quadro. O mesmo movimento traz um prato de sobremesa.","Pote de 1,3 L, mesa e sobremesa montada com base em foto real."],
+"premium":["Luz de vitrine","Um reflexo fino atravessa a embalagem no escuro e conduz à próxima opção.","Materiais com verniz localizado e luz de recorte."],
+"multipack-picoles":["Abrir e repartir","A caixa abre nas dobras do papel. Os picolés se distribuem pela tela para separar os sabores.","Faca da caixa, embalagens internas e quantidade validada por pacote."],
+"sorvetes-5-litros":["Pronto para servir","Uma concha sai da cuba e conduz à tabela de sabores e ao contato comercial.","Cuba de 5 L, concha, balcão e tabela comercial atualizada."]
+}
