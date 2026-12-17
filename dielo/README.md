@@ -8,7 +8,13 @@ Consulta em 17 de dezembro de 2026 a [dielo.com.br](https://www.dielo.com.br/). 
 - **Produtos** permite pesquisar por linha, nome, volume ou sabor de 5 litros. Selecione uma embalagem para consultar as fichas e ampliar as imagens.
 - **Onde encontrar** filtra os registros por estado, cidade, bairro ou nome comercial. O link de rota abre o Google Maps.
 - **Blog** reúne o destaque e três páginas de listagem. Cada ficha tem data, assunto, síntese, publicação original e sugestão de vínculo comercial.
-- **Estudo 3D** permite escolher entre as 21 linhas e testar paralaxe com as imagens da marca. Na tela sensível ao toque, use a barra de deslocamento. Os objetos são recortes em camadas. Os modelos volumétricos ainda precisam ser criados.
+- **Estudo 3D** permite escolher entre as 21 linhas e testar paralaxe com as imagens da marca. Na tela sensível ao toque, use a barra de deslocamento. O painel usa recortes em camadas. Os modelos volumétricos da linha Gelatos de 490 ml estão disponíveis separadamente.
+
+## Gelatos de 490 ml
+
+Abra [Dielo-Gelatos-3D.blend](modelos/Dielo-Gelatos-3D.blend) no Blender para editar os seis potes juntos. A pasta [modelos](modelos/) também contém um arquivo Blender por sabor e o [GLB da coleção](modelos/Dielo-Gelatos-3D.glb). Os arquivos Blender foram salvos na versão 4.5.9 com as texturas incorporadas. As proporções foram estimadas pelas fotos e o verso ficou sem impressão.
+
+As cenas contêm os modelos estáticos dos potes. Os vídeos de 18 segundos estão disponíveis em [alta qualidade](videos/Dielo-Gelatos-3D.mp4) e em [versão para a web](videos/Dielo-Gelatos-Web.mp4).
 
 ## Documentação
 

@@ -2,3 +2,6 @@
 *.csv text eol=crlf
 *.webp binary
 *.woff2 binary
+*.blend binary
+*.glb binary
+*.mp4 binary
