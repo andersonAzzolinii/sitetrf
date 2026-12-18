@@ -347,7 +347,7 @@ async function pots() {
     const root = gltf.scene.children.find((r) => norm(r.name).includes(a.dataset.key));
     // palco em arco: as pontas recuam e se voltam para o centro
     const x = root.position.x;
-    root.userData = { base: new THREE.Vector3(x * 1.15, 0, -x * x * 2.2), face: -x * 1.6, lift: 0, spin: 0, spinTo: 0 };
+    root.userData = { base: new THREE.Vector3(x * 1.15, 0, -x * x * 2.2), face: -x * 1.6, lift: 0, size: 1 };
     return { a, li: a.parentElement, root };
   });
   scene.add(gltf.scene);
@@ -369,6 +369,11 @@ async function pots() {
 
   const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(9, 9), v = new THREE.Vector3();
   let hover = null, chipHover = null, was = null;
+  // destaque automático: um sabor por vez; o cursor ou o foco assumem e pausam o ciclo
+  const spot = document.createElement('div');
+  spot.className = 'spot';
+  stageEl.prepend(spot);
+  let turn = 0, clockTurn = 0;
   canvas.addEventListener('pointermove', (e) => {
     const r = canvas.getBoundingClientRect();
     ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
@@ -392,25 +397,35 @@ async function pots() {
     const hit = ndc.x < 2 ? ray.intersectObjects(items.map((i) => i.root), true)[0] : null;
     const onPot = hit ? items.find((i) => i.root === hit.object || i.root.getObjectById(hit.object.id)) : null;
     hover = onPot || chipHover;
-    if (hover !== was) {
-      if (hover && !reduce) hover.root.userData.spinTo += Math.PI * 2; // uma volta ao escolher
-      was = hover;
-      canvas.style.cursor = onPot ? 'pointer' : 'default';
-      items.forEach((i) => i.a.classList.toggle('on', i === hover));
+    if (!hover && !reduce) {
+      clockTurn += dt;
+      if (clockTurn > 2.6) { clockTurn = 0; turn = (turn + 1) % items.length; }
+    } else clockTurn = 0;
+    if (hover) turn = items.indexOf(hover);
+    const active = reduce && !hover ? null : items[turn];
+    if (active !== was) {
+      was = active;
+      items.forEach((i) => i.a.classList.toggle('on', i === active));
     }
+    canvas.style.cursor = onPot ? 'pointer' : 'default';
     items.forEach((it, n) => {
       const r = it.root, u = r.userData;
-      const k = 1 - Math.exp(-dt * 6);
-      u.lift += ((it === hover ? 0.04 : 0) - u.lift) * k;
-      u.spin += (u.spinTo - u.spin) * (1 - Math.exp(-dt * 3.2));
-      const look = ndc.x < 2 ? THREE.MathUtils.clamp(ndc.x * 0.5 - u.base.x * 1.5, -0.6, 0.6) * 0.5 : 0;
-      const bob = reduce ? 0 : Math.sin(time * 1.3 + n * 0.8) * 0.003;
-      r.position.set(u.base.x, 0.012 + u.lift + bob, u.base.z);
-      r.rotation.set(0.04, u.face + look + u.spin, 0);
-      r.scale.setScalar(1 + u.lift * 2.6);
+      const k = 1 - Math.exp(-dt * 5);
+      const on = it === active;
+      // o destaque sobe e cresce; os outros recuam um pouco. Nada gira.
+      u.lift += ((on ? 0.045 : 0) - u.lift) * k;
+      u.size += ((on ? 1.14 : active ? 0.93 : 1) - u.size) * k;
+      r.position.set(u.base.x, 0.012 + u.lift, u.base.z + (on ? 0.05 : 0) * (u.lift / 0.045));
+      r.rotation.set(0.04, u.face, 0);
+      r.scale.setScalar(u.size);
       it.shadow.position.set(u.base.x, -0.056, u.base.z);
       it.shadow.scale.setScalar(1 - u.lift * 4);
       it.shadow.material.opacity = 0.95 - u.lift * 8;
+      if (on) {
+        v.set(u.base.x, -0.055, u.base.z).project(camera);
+        spot.style.left = ((v.x + 1) / 2) * 100 + '%';
+        spot.style.top = ((1 - v.y) / 2) * 100 + '%';
+      }
       // etiqueta logo abaixo da base do pote
       v.set(u.base.x, -0.085, u.base.z).project(camera);
       it.li.style.setProperty('--px', ((v.x + 1) / 2) * 100 + '%');

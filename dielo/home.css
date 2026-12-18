@@ -68,9 +68,28 @@ body.home{background:#fff5e9;color:#391b22}
 @keyframes sun{to{rotate:360deg}}
 .billboard{perspective:1400px}
 .rig{position:relative;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));will-change:transform}
-.board{display:block;width:100%;height:auto;border-radius:22px;box-shadow:0 50px 90px #4a0306b3,0 0 0 1px #ffffff26}
-.pop{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:auto;pointer-events:none;
-  transform:translateZ(calc(var(--z) * var(--pop,0))) rotate(calc(var(--r) * var(--pop,0)));filter:drop-shadow(0 26px 26px #4a030680)}
+/* livro pop-up: cada camada é um papel recortado; --pop abre a profundidade ao entrar na tela */
+.rig{aspect-ratio:16/10.5}
+.ply{position:absolute;transform:translateZ(calc(var(--z) * var(--pop,0)))}
+.sky{inset:0;--z:0px;border-radius:28px;overflow:hidden;box-shadow:0 50px 90px #4a0306b3,0 0 0 1px #ffffff26;
+  background:radial-gradient(circle at 74% 26%,#ff7a62 0%,#e8141c 46%,#a00911 100%)}
+.sky::before{content:"";position:absolute;inset:-30%;opacity:.16;
+  background:repeating-radial-gradient(circle at 20% 80%,#fff 0 2px,transparent 2px 46px)}
+.sunp{--z:45px;right:9%;top:9%;width:28%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,#fff6e4 0 54%,#ffd9a8 55%,transparent 57%);filter:drop-shadow(0 14px 18px #7d050b66)}
+.sunp i{position:absolute;inset:-45%;border-radius:50%;background:repeating-conic-gradient(#fff1d64d 0 7deg,transparent 7deg 20deg);
+  -webkit-mask:radial-gradient(circle,transparent 30%,#000 34%,transparent 70%);mask:radial-gradient(circle,transparent 30%,#000 34%,transparent 70%);animation:sun 40s linear infinite}
+.wave{left:0;width:100%;height:36%;overflow:visible;clip-path:inset(0 round 0 0 28px 28px)}
+.wave.back{--z:85px;bottom:13%;fill:#c10b15;filter:drop-shadow(0 -10px 16px #5a020766)}
+.wave.front{--z:135px;bottom:0;height:30%;fill:#fff1dc;filter:drop-shadow(0 -12px 18px #5a020780)}
+.season .words{--z:185px;left:7%;top:11%;margin:0;max-width:none;transform:translateZ(calc(var(--z) * var(--pop,0))) rotate(-7deg);
+  font:700 clamp(38px,4.6vw,86px)/.86 Fredoka,Arial,sans-serif;text-transform:uppercase;letter-spacing:-.01em;color:#fff1dc;
+  -webkit-text-stroke:9px #b10a14;paint-order:stroke fill;text-shadow:0 9px 0 #6d040a,0 22px 26px #4a030666}
+.words span{display:block}
+.words .de{font-size:.55em;margin:.08em 0 .02em .9em}
+.sealp{--z:230px;right:7%;bottom:9%;width:21%;height:auto;filter:drop-shadow(0 18px 20px #4a03068c)}
+.tag{--z:205px;left:8%;bottom:11%;padding:10px 16px;border-radius:100px;background:#fff1dc;color:#b10a14;
+  font:600 12px/1 Fredoka,Arial,sans-serif;letter-spacing:.26em;text-transform:uppercase;box-shadow:0 12px 20px #4a030659}
 
 /* ---------- 3. lançamento: palco dos seis potes ---------- */
 .launch{position:relative;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);align-items:center;column-gap:20px;min-height:100vh;
@@ -90,6 +109,7 @@ body.home{background:#fff5e9;color:#391b22}
 .pots .pot-chips{position:absolute;inset:0;margin:0;display:block;pointer-events:none}
 .pots .pot-chips li{position:absolute;left:var(--px,50%);top:var(--py,80%);transform:translateX(-50%);pointer-events:auto}
 .pots .pot-chips a{font-size:13px;padding:0 13px 0 8px;background:#1a0608a6;backdrop-filter:blur(8px)}
+.pots .pot-chips a:hover,.pots .pot-chips a.on{background:#fff5e9;color:#2a0c0c}
 .pots-still{display:none;width:100%;border-radius:22px}
 .no-gl .pots{display:none}
 .no-gl .pots-still{display:block}
@@ -159,6 +179,7 @@ body.home{background:#fff5e9;color:#391b22}
 @media (max-width:900px){
   .menu{display:none}
   .season,.launch,.pdv,.forty{grid-template-columns:1fr}
+  .season .words{font-size:clamp(28px,8.4vw,56px);-webkit-text-stroke:6px #b10a14}
   .pots{height:56vh}
   .pot-chips{grid-column:1}
   .pots{height:auto}
@@ -191,5 +212,10 @@ body.home{background:#fff5e9;color:#391b22}
 }
 @media (prefers-reduced-motion:reduce){
   .flood i,.name span,.post img{transition:none}
-  .sun{animation:none}
+  .sun,.sunp i{animation:none}
 }
+
+/* palco: foco de luz sob o sabor em destaque */
+.spot{position:absolute;width:34%;aspect-ratio:2.6;translate:-50% -50%;border-radius:50%;pointer-events:none;
+  background:radial-gradient(ellipse at center,#ffe7c470 0%,#ffe7c41f 45%,transparent 70%);transition:left .9s cubic-bezier(.2,.8,.2,1),top .9s cubic-bezier(.2,.8,.2,1)}
+@media (prefers-reduced-motion:reduce){.spot{transition:none}}
