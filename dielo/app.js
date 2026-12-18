@@ -64,7 +64,7 @@ function catalog(){
 }
 function line(l){
  const j=L.indexOf(l),i=window.IDEIAS[l.slug]
- return area(`${back('Todas as linhas','/produtos')}<div class="banner">${img(l.capa,l.titulo)}</div>${title(l.nome,'Selecione um produto para ver as imagens, as informações da embalagem e o link em alta resolução.','Linha '+(j+1)+' de 21')}${products(listing.filter(v=>v.j===j))}<aside><small>Proposta 3D · conceito</small>${caption(i[0],i[1])}<p>${esc(i[2])}</p>${more('#/estudio/'+l.slug,'Explorar no estudo →','back')}</aside><div class="line">${caption('Outras linhas')}${more('#/produtos','Ver todas →','back')}</div><div class="shelf">${cards(L.filter(x=>x!==l))}</div>`)+pdv()+sales()
+ return area(`${back('Todas as linhas','/produtos')}<div class="banner">${img(l.capa,l.titulo)}</div>${l.slug==='potes-gelatos'?`<div class="line"><div><small>Lançamento</small>${caption('Uma gelateria em casa','Os seis sabores em 3D: role para abrir cada pote.')}</div>${more('gelatos.html','Ver o lançamento em 3D →')}</div>`:''}${title(l.nome,'Selecione um produto para ver as imagens, as informações da embalagem e o link em alta resolução.','Linha '+(j+1)+' de 21')}${products(listing.filter(v=>v.j===j))}<aside><small>Proposta 3D · conceito</small>${caption(i[0],i[1])}<p>${esc(i[2])}</p>${more('#/estudio/'+l.slug,'Explorar no estudo →','back')}</aside><div class="line">${caption('Outras linhas')}${more('#/produtos','Ver todas →','back')}</div><div class="shelf">${cards(L.filter(x=>x!==l))}</div>`)+pdv()+sales()
 }
 function blog(p){
  const n=Number(p.split('=')[1])||1
