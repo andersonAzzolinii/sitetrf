@@ -292,6 +292,26 @@ function createMap() {
   };
 }
 
+
+// Âncora (#sabor) e barra: as alturas das seções mudam quando o palco liga, então o salto
+// do navegador cai no lugar errado. Pousa no plano já assentado, com o texto à vista.
+function land(id, hold) {
+  const el = id && document.getElementById(id);
+  if (!el || !el.hasAttribute('data-shot')) return false;
+  scrollTo({ top: el.getBoundingClientRect().top + scrollY + el.offsetHeight * hold, behavior: 'instant' });
+  return true;
+}
+function anchors(hold) {
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a || !land(a.hash.slice(1), hold)) return;
+    e.preventDefault();
+    history.replaceState(null, '', a.hash);
+  });
+  addEventListener('hashchange', () => land(location.hash.slice(1), hold));
+  land(decodeURIComponent(location.hash.slice(1)), hold);
+}
+
 /* ---------------- ciclo ---------------- */
 let target = progress();
 let shown = target;
@@ -333,6 +353,7 @@ try {
 }
 canvas.addEventListener('webglcontextlost', () => { draw = null; stage.style.setProperty('--map', 0); });
 film.classList.add('live');
+anchors(0.42);
 target = progress();
 shown = target;
 request();

@@ -58,29 +58,78 @@ body.home{background:#fff5e9;color:#391b22}
 .vitrine:not(.live) .lines a{display:block;border-radius:18px;background:var(--c);padding:14px;color:#fff;font-weight:500}
 .vitrine:not(.live) .lines img{width:100%;aspect-ratio:868/1200;object-fit:contain}
 
-/* ---------- 2. lançamento ---------- */
-.launch{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:20px;min-height:100vh;
-  padding:120px clamp(22px,7vw,120px) 80px;color:#fff5e9;overflow:hidden;
-  background:radial-gradient(ellipse 60% 70% at 68% 55%,#d33a3e 0%,#8d1218 42%,#2c0508 100%)}
-.pots{position:relative;height:min(72vh,640px)}
-.pots canvas{position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
+/* ---------- 2. temporada: o anúncio vira painel 3D ---------- */
+.season{position:relative;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);align-items:center;gap:clamp(24px,4vw,70px);
+  min-height:100vh;padding:120px clamp(22px,7vw,120px) 90px;color:#fff5e9;overflow:hidden;isolation:isolate;
+  background:radial-gradient(ellipse 70% 80% at 70% 50%,#ff4448 0%,#e3121b 45%,#8e070d 100%)}
+.sun{position:absolute;z-index:-1;width:150vmax;height:150vmax;left:68%;top:50%;translate:-50% -50%;
+  background:repeating-conic-gradient(from 0deg,#fff3d61a 0deg 5deg,transparent 5deg 14deg);
+  -webkit-mask:radial-gradient(circle,#000 0%,transparent 55%);mask:radial-gradient(circle,#000 0%,transparent 55%);animation:sun 120s linear infinite}
+@keyframes sun{to{rotate:360deg}}
+.billboard{perspective:1400px}
+.rig{position:relative;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));will-change:transform}
+.board{display:block;width:100%;height:auto;border-radius:22px;box-shadow:0 50px 90px #4a0306b3,0 0 0 1px #ffffff26}
+.pop{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:auto;pointer-events:none;
+  transform:translateZ(calc(var(--z) * var(--pop,0))) rotate(calc(var(--r) * var(--pop,0)));filter:drop-shadow(0 26px 26px #4a030680)}
+
+/* ---------- 3. lançamento: palco dos seis potes ---------- */
+.launch{position:relative;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);align-items:center;column-gap:20px;min-height:100vh;
+  padding:120px clamp(22px,7vw,120px) 70px;color:#fff5e9;overflow:hidden;
+  background:radial-gradient(ellipse 55% 60% at 66% 56%,#d8474a 0%,#8d1218 45%,#2a0507 100%)}
+.pots{position:relative;height:min(68vh,600px)}
+/* o palco: um pool de luz no chão sob a fila */
+.pots::before{content:"";position:absolute;left:3%;right:3%;bottom:14%;height:34%;border-radius:50%;
+  background:radial-gradient(ellipse at 50% 45%,#ffe6c42e 0%,#ffe6c40f 45%,transparent 70%)}
+.pots canvas{position:absolute;inset:0;width:100%;height:100%}
+.pot-chips{list-style:none;padding:0;margin:26px 0 0;display:flex;flex-wrap:wrap;gap:8px;grid-column:2;justify-content:center}
+.pot-chips a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 15px 0 9px;border-radius:100px;background:#ffffff12;border:1px solid #ffffff2b;
+  color:#fff5e9;font:500 14px Fredoka,Arial,sans-serif;white-space:nowrap;transition:background .3s,color .3s,transform .3s}
+.pot-chips a::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px #ffffff44}
+.pot-chips a:hover,.pot-chips a.on{background:#fff5e9;color:#2a0c0c;transform:translateY(-2px)}
+/* com o 3D ligado, cada nome fica preso sob o seu pote */
+.pots .pot-chips{position:absolute;inset:0;margin:0;display:block;pointer-events:none}
+.pots .pot-chips li{position:absolute;left:var(--px,50%);top:var(--py,80%);transform:translateX(-50%);pointer-events:auto}
+.pots .pot-chips a{font-size:13px;padding:0 13px 0 8px;background:#1a0608a6;backdrop-filter:blur(8px)}
 .pots-still{display:none;width:100%;border-radius:22px}
 .no-gl .pots{display:none}
 .no-gl .pots-still{display:block}
 
-/* ---------- 3. história ---------- */
-.story{position:relative;min-height:105vh;display:flex;align-items:center;padding:120px clamp(22px,7vw,120px);color:#fff5e9;overflow:hidden;isolation:isolate}
-.story-photo{position:absolute;inset:-12% 0;z-index:-1}
-.story-photo img{width:100%;height:100%;object-fit:cover;will-change:transform}
-.story-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#140405f0 0%,#140405b3 38%,#14040533 70%),radial-gradient(ellipse at 70% 40%,transparent 40%,#14040599)}
-.story-copy{max-width:40rem}
+/* ---------- 4. 40 anos: a fábrica dentro dos números ---------- */
+.forty{position:relative;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:center;gap:20px;min-height:100vh;
+  padding:110px clamp(22px,7vw,120px);color:#fff5e9;overflow:hidden;background:radial-gradient(ellipse at 30% 50%,#3a1012,#120304 70%)}
+.forty-num span{display:block;font:700 clamp(240px,34vw,600px)/.82 Playfair,Georgia,serif;letter-spacing:-.07em;
+  background-image:url('midia/storage-carrossel-images-01KG5P2MRQV7EWTF96ZCMN15B7.webp');background-size:auto 150%;background-position:50% var(--by,40%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:2px #ffd7a0aa;
+  filter:drop-shadow(0 30px 50px #000000b0) brightness(1.3) saturate(1.1);transform:scale(var(--fs,1));transform-origin:30% 60%}
+.seal{display:block;width:clamp(120px,11vw,170px);height:auto;margin-bottom:26px;filter:drop-shadow(0 16px 24px #0000008c)}
+
+/* ---------- 5. a fábrica em camadas ---------- */
+.story{position:relative;min-height:118vh;display:flex;align-items:center;padding:120px clamp(22px,7vw,120px);color:#fff5e9;overflow:hidden;isolation:isolate}
+.story-photo{position:absolute;inset:-18% 0;z-index:-1}
+.story-photo img{width:100%;height:100%;object-fit:cover}
+.story-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#140405f2 0%,#140405b8 36%,#1404052e 72%),radial-gradient(ellipse at 70% 40%,transparent 40%,#14040599)}
+.story-card{position:absolute;margin:0;border-radius:20px;overflow:hidden;box-shadow:0 40px 80px #000000a8,0 0 0 1px #ffffff1f}
+.story-card img{display:block;width:100%;height:100%;object-fit:cover}
+.story-card.a{right:8vw;top:16%;width:min(27vw,440px);aspect-ratio:3/2}
+.story-card.b{right:25vw;bottom:10%;width:min(19vw,310px);aspect-ratio:16/10}
+.story-copy{position:relative;max-width:40rem}
 .numbers{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(4,auto);gap:12px 40px;justify-content:start}
 .numbers b{display:block;font:italic 400 clamp(36px,3.2vw,56px)/1 Playfair,Georgia,serif;font-variant-numeric:tabular-nums;color:#ffd7a0}
 .numbers span{display:block;margin-top:8px;font:500 11px/1 Fredoka,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;opacity:.85}
 
-/* ---------- 4. revenda ---------- */
-.pdv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:40px;min-height:90vh;padding:110px clamp(22px,7vw,120px);overflow:hidden}
-.pdv-cut{width:100%;max-width:640px;justify-self:center;filter:drop-shadow(0 40px 40px #5e060b38);will-change:transform}
+/* ---------- 6. revenda: o freezer no chão da loja ---------- */
+.pdv{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:40px;min-height:100vh;
+  padding:110px clamp(22px,7vw,120px) 0;overflow:hidden;isolation:isolate;background:#efe3d6}
+.pdv-bg{position:absolute;inset:-18% 0 22%;z-index:-3}
+.pdv-bg img{width:100%;height:100%;object-fit:cover;filter:blur(3px) saturate(.9) brightness(1.04)}
+/* o corredor some no creme do lado do texto; embaixo, o piso da loja */
+.pdv::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,transparent 30%,#f4e9ddee 62%,#f4e9dd 100%)}
+.pdv::after{content:"";position:absolute;left:0;right:0;bottom:0;height:24%;z-index:-1;
+  background:linear-gradient(180deg,#e2d1bf 0%,#d6c2ad 100%);box-shadow:0 -18px 40px #e2d1bfcc}
+.pdv-stand{position:relative;justify-self:center;width:min(46vw,680px);margin-bottom:9vh}
+.pdv-cut{position:relative;display:block;width:100%;height:auto}
+.pdv-shadow{position:absolute;left:4%;right:2%;bottom:-4%;height:14%;border-radius:50%;background:radial-gradient(ellipse at center,#2a120c80 0%,#2a120c00 70%);filter:blur(4px)}
+.pdv-copy{align-self:center;padding-bottom:12vh}
 .pdv h2 em{color:#df1422}
 
 /* ---------- 5. novidades ---------- */
@@ -109,8 +158,21 @@ body.home{background:#fff5e9;color:#391b22}
 
 @media (max-width:900px){
   .menu{display:none}
-  .launch,.pdv{grid-template-columns:1fr}
-  .pots{height:52vh;order:-1}
+  .season,.launch,.pdv,.forty{grid-template-columns:1fr}
+  .pots{height:56vh}
+  .pot-chips{grid-column:1}
+  .pots{height:auto}
+  .pots canvas{position:relative;height:25vh}
+  .pots::before{display:none}
+  .pots .pot-chips{position:static;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:8px;pointer-events:auto}
+  .pots .pot-chips li{position:static;transform:none}
+  .story-card.b{display:none}
+  .story-card.a{position:relative;right:auto;top:auto;width:100%;margin-top:34px}
+  .story{flex-direction:column;align-items:flex-start}
+  .forty-num span{font-size:52vw}
+  .pdv{align-items:center}
+  .pdv-stand{width:90vw;margin-bottom:22vh}
+  .pdv::before{background:linear-gradient(180deg,#f4e9dd 0%,#f4e9ddcc 40%,transparent 70%)}
   .posts{grid-template-columns:repeat(2,minmax(0,1fr))}
   .numbers{grid-template-columns:repeat(2,auto)}
 }
@@ -129,4 +191,5 @@ body.home{background:#fff5e9;color:#391b22}
 }
 @media (prefers-reduced-motion:reduce){
   .flood i,.name span,.post img{transition:none}
+  .sun{animation:none}
 }

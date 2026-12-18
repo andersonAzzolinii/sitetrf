@@ -291,10 +291,11 @@ function vitrine() {
   select(0);
 }
 
-/* ======================= 2. potes que reagem ao cursor ======================= */
+/* ======================= 2. potes num palco ======================= */
 async function pots() {
   const sec = document.querySelector('.launch');
-  const canvas = sec.querySelector('canvas');
+  const stageEl = sec.querySelector('.pots');
+  const canvas = stageEl.querySelector('canvas');
   if (!webgl(canvas)) { sec.classList.add('no-gl'); return; }
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
@@ -313,14 +314,14 @@ async function pots() {
     scene.add(l);
   }
   const camera = new THREE.PerspectiveCamera(22, 1, 0.01, 10);
-  camera.position.set(0, 0.13, 1.3);
-  camera.lookAt(0, 0.005, 0);
   let w = 1, h = 1;
   const resize = () => {
     w = canvas.clientWidth; h = canvas.clientHeight;
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
-    camera.position.z = camera.aspect < 1.6 ? 1.3 + 1.2 * (1.6 - camera.aspect) : 1.3;
+    const z = camera.aspect < 1.6 ? 1.0 + 1.25 * (1.6 - camera.aspect) : 1.0;
+    camera.position.set(0, 0.2, z);
+    camera.lookAt(0, 0.0, -0.05);
     camera.updateProjectionMatrix();
   };
   new ResizeObserver(resize).observe(canvas);
@@ -339,23 +340,47 @@ async function pots() {
     if (/dourado/i.test(m.name)) Object.assign(m, { metalness: 1, roughness: 0.24, envMapIntensity: 1.8 }).color.set('#d38c55');
     else Object.assign(m, { roughness: Math.max(m.roughness, 0.4), envMapIntensity: 0.8 });
   });
-  const anchors = { pistache: 'pistache', avela: 'avela', iogur: 'iogurte', doce: 'doce-de-leite', belga: 'chocolate-belga', maracuja: 'maracuja' };
-  const list = gltf.scene.children.map((root) => {
-    const key = Object.keys(anchors).find((k) => norm(root.name).includes(k));
-    root.userData = { x: root.position.x, lift: 0, spin: 0, spinTo: 0, href: 'gelatos.html#' + anchors[key] };
-    root.position.y = 0;
-    return root;
+  // os nomes viram etiquetas presas sob cada pote (continuam sendo os links acessíveis)
+  const chips = sec.querySelector('.pot-chips');
+  stageEl.append(chips);
+  const items = [...chips.querySelectorAll('a')].map((a) => {
+    const root = gltf.scene.children.find((r) => norm(r.name).includes(a.dataset.key));
+    // palco em arco: as pontas recuam e se voltam para o centro
+    const x = root.position.x;
+    root.userData = { base: new THREE.Vector3(x * 1.15, 0, -x * x * 2.2), face: -x * 1.6, lift: 0, spin: 0, spinTo: 0 };
+    return { a, li: a.parentElement, root };
   });
   scene.add(gltf.scene);
+  // sombra de contato sob cada pote
+  const blob = document.createElement('canvas');
+  blob.width = blob.height = 128;
+  const g = blob.getContext('2d');
+  const grad = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+  grad.addColorStop(0, 'rgba(20,0,0,.6)');
+  grad.addColorStop(1, 'rgba(20,0,0,0)');
+  g.fillStyle = grad;
+  g.fillRect(0, 0, 128, 128);
+  const blobTex = new THREE.CanvasTexture(blob);
+  items.forEach((it) => {
+    it.shadow = new THREE.Mesh(new THREE.PlaneGeometry(0.15, 0.15), new THREE.MeshBasicMaterial({ map: blobTex, transparent: true, depthWrite: false }));
+    it.shadow.rotation.x = -Math.PI / 2;
+    scene.add(it.shadow);
+  });
 
-  const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(9, 9);
-  let hover = null, wasHover = null;
+  const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(9, 9), v = new THREE.Vector3();
+  let hover = null, chipHover = null, was = null;
   canvas.addEventListener('pointermove', (e) => {
     const r = canvas.getBoundingClientRect();
     ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
   });
   canvas.addEventListener('pointerleave', () => ndc.set(9, 9));
-  canvas.addEventListener('click', () => { if (hover) location.href = hover.userData.href; });
+  canvas.addEventListener('click', () => { if (hover) location.href = hover.a.href; });
+  items.forEach((it) => {
+    it.a.addEventListener('pointerenter', () => { chipHover = it; });
+    it.a.addEventListener('pointerleave', () => { chipHover = null; });
+    it.a.addEventListener('focus', () => { chipHover = it; });
+    it.a.addEventListener('blur', () => { chipHover = null; });
+  });
 
   const clock = new THREE.Clock();
   let raf = 0, visible = false;
@@ -364,23 +389,32 @@ async function pots() {
     const dt = Math.min(clock.getDelta(), 0.05);
     const time = reduce ? 0 : clock.elapsedTime;
     ray.setFromCamera(ndc, camera);
-    const hit = ndc.x < 2 ? ray.intersectObjects(list, true)[0] : null;
-    hover = hit ? list.find((r) => r === hit.object || r.getObjectById(hit.object.id)) : null;
-    if (hover !== wasHover) {
-      if (hover && !reduce) hover.userData.spinTo += Math.PI * 2; // uma volta completa ao passar o cursor
-      wasHover = hover;
-      canvas.style.cursor = hover ? 'pointer' : 'default';
+    const hit = ndc.x < 2 ? ray.intersectObjects(items.map((i) => i.root), true)[0] : null;
+    const onPot = hit ? items.find((i) => i.root === hit.object || i.root.getObjectById(hit.object.id)) : null;
+    hover = onPot || chipHover;
+    if (hover !== was) {
+      if (hover && !reduce) hover.root.userData.spinTo += Math.PI * 2; // uma volta ao escolher
+      was = hover;
+      canvas.style.cursor = onPot ? 'pointer' : 'default';
+      items.forEach((i) => i.a.classList.toggle('on', i === hover));
     }
-    list.forEach((r, n) => {
-      const u = r.userData;
+    items.forEach((it, n) => {
+      const r = it.root, u = r.userData;
       const k = 1 - Math.exp(-dt * 6);
-      u.lift += ((r === hover ? 0.035 : 0) - u.lift) * k;
+      u.lift += ((it === hover ? 0.04 : 0) - u.lift) * k;
       u.spin += (u.spinTo - u.spin) * (1 - Math.exp(-dt * 3.2));
-      // os potes acompanham o cursor com o olhar
-      const look = ndc.x < 2 ? THREE.MathUtils.clamp(ndc.x - u.x * 3, -1, 1) * 0.45 : 0;
-      r.position.set(u.x, u.lift + (reduce ? 0 : Math.sin(time * 1.3 + n * 0.8) * 0.004), 0);
-      r.rotation.set(0.06 + (r === hover ? -0.05 : 0), u.x * -0.6 + look + u.spin, 0);
-      r.scale.setScalar(1 + u.lift * 2.4);
+      const look = ndc.x < 2 ? THREE.MathUtils.clamp(ndc.x * 0.5 - u.base.x * 1.5, -0.6, 0.6) * 0.5 : 0;
+      const bob = reduce ? 0 : Math.sin(time * 1.3 + n * 0.8) * 0.003;
+      r.position.set(u.base.x, 0.012 + u.lift + bob, u.base.z);
+      r.rotation.set(0.04, u.face + look + u.spin, 0);
+      r.scale.setScalar(1 + u.lift * 2.6);
+      it.shadow.position.set(u.base.x, -0.056, u.base.z);
+      it.shadow.scale.setScalar(1 - u.lift * 4);
+      it.shadow.material.opacity = 0.95 - u.lift * 8;
+      // etiqueta logo abaixo da base do pote
+      v.set(u.base.x, -0.085, u.base.z).project(camera);
+      it.li.style.setProperty('--px', ((v.x + 1) / 2) * 100 + '%');
+      it.li.style.setProperty('--py', ((1 - v.y) / 2) * 100 + '%');
     });
     renderer.render(scene, camera);
     if (visible) raf = requestAnimationFrame(frame);
@@ -391,19 +425,53 @@ async function pots() {
   }).observe(sec);
 }
 
-/* ======================= 3. paralaxe e números ======================= */
+/* ======================= 3. vida nas seções: painel, 40, paralaxe, números ======================= */
 function life() {
-  const photo = document.querySelector('.story-photo img');
-  const cut = document.querySelector('.pdv-cut');
-  const par = () => {
-    if (reduce) return;
-    const s = photo.parentElement.parentElement.getBoundingClientRect();
-    photo.style.transform = `translateY(${(s.top / innerHeight) * -70}px) scale(1.06)`;
-    const c = cut.getBoundingClientRect();
-    cut.style.transform = `translateY(${((c.top + c.height / 2) / innerHeight - 0.5) * -60}px) rotate(${((c.top / innerHeight) - 0.5) * -3}deg)`;
+  const vh = () => innerHeight;
+  // painel da temporada: inclina para o cursor; os produtos saltam do anúncio ao rolar
+  const season = document.querySelector('.season');
+  const rig = season.querySelector('.rig');
+  const tilt = new THREE.Vector2(), aim = new THREE.Vector2();
+  season.addEventListener('pointermove', (e) => {
+    if (e.pointerType !== 'mouse') return;
+    const r = rig.getBoundingClientRect();
+    aim.set((e.clientX - r.left) / r.width - 0.5, (e.clientY - r.top) / r.height - 0.5);
+  });
+  season.addEventListener('pointerleave', () => aim.set(0, 0));
+  const forty = document.querySelector('.forty-num span');
+  const layers = [...document.querySelectorAll('[data-speed]')].map((el) => ({ el, k: +el.dataset.speed, sec: el.closest('section') }));
+
+  let raf = 0;
+  const frame = () => {
+    raf = 0;
+    const s = season.getBoundingClientRect();
+    const pop = reduce ? 1 : easeOut(clamp01((vh() - s.top) / (vh() * 0.95)));
+    tilt.lerp(aim, reduce ? 1 : 0.12);
+    rig.style.setProperty('--pop', pop.toFixed(3));
+    rig.style.setProperty('--rx', (-tilt.y * 10 + (1 - pop) * 12).toFixed(2) + 'deg');
+    rig.style.setProperty('--ry', (tilt.x * 14 - (1 - pop) * 10).toFixed(2) + 'deg');
+    if (!reduce) {
+      // dentro do 40, a fábrica desliza mais devagar que o número
+      const f = forty.getBoundingClientRect();
+      const t = clamp01((vh() - f.top) / (vh() + f.height));
+      forty.style.setProperty('--by', (15 + t * 70).toFixed(1) + '%');
+      forty.style.setProperty('--fs', (0.92 + t * 0.12).toFixed(3));
+      // camadas: cada uma anda na sua velocidade conforme a seção cruza a tela
+      for (const { el, k, sec } of layers) {
+        const r = sec.getBoundingClientRect();
+        const off = r.top + r.height / 2 - vh() / 2;
+        el.style.translate = `0 ${(-off * k).toFixed(1)}px`;
+      }
+    }
+    if (Math.abs(aim.x - tilt.x) + Math.abs(aim.y - tilt.y) > 0.002) request();
   };
-  addEventListener('scroll', par, { passive: true });
-  par();
+  const request = () => { if (!raf) raf = requestAnimationFrame(frame); };
+  addEventListener('scroll', request, { passive: true });
+  addEventListener('resize', request);
+  season.addEventListener('pointermove', request);
+  season.addEventListener('pointerleave', request);
+  request();
+
   const nums = [...document.querySelectorAll('.numbers b')];
   const show = (k) => nums.forEach((b) => { b.textContent = (b.dataset.pre || '') + fmt.format(Math.round(+b.dataset.to * k)) + (b.dataset.suf || ''); });
   new IntersectionObserver(([e], io) => {
