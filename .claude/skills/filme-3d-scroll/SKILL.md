@@ -12,6 +12,7 @@ motion". Leia as duas partes: o que funcionou e, em `REFERENCIA.md`, o que deu e
 
 - **Implementação de referência:** `dielo/gelatos.html`, `dielo/gelatos.js`, `dielo/gelatos.css` (produto com modelo 3D).
 - **Variante institucional:** `dielo/sobre.html`, `dielo/sobre.js`, `dielo/sobre.css` (fotografias + mapa 3D de dados). Ver seção 8.
+- **Variante interativa (home):** `dielo/home.html`, `dielo/home.js`, `dielo/home.css` (vitrine 3D manipulada pela mão, não pelo scroll). Ver seção 9.
 - **Referência visual do cliente:** `dielo/videos/Dielo-Gelatos-Web.mp4` (18 s, 1600×900, 24 fps).
 - **Todos os números, a anatomia do código e os erros cometidos:** [REFERENCIA.md](REFERENCIA.md).
 - **Ferramentas testadas:** [scripts/](scripts/) (folha de contato de vídeo, raio-x de GLB, fotos em pontos do scroll).
@@ -299,3 +300,40 @@ funciona com **placas fotográficas** e **um momento 3D feito de dados reais**:
   (LEVANTAMENTO.md). "Câmaras frias" foi cortado por isso.
 - **Fotos repetidas matam o ritmo:** três aéreas parecidas viraram uma abertura (entardecer)
   e um macro na caixa-d'água que recua — mesma fábrica, plano diferente.
+
+
+---
+
+## 9. Variante interativa: a vitrine que se gira com a mão (`dielo/home.html`)
+
+Pedido do Anderson para a home: "tente inovar, fazer algo diferente do que já temos". Os
+dois filmes são assistidos pelo scroll; a home é **manipulada**. Use quando a página for
+um ponto de partida (muitas opções, nenhuma história linear).
+
+- **Escada 3D de recortes:** cada linha é um plano com o PNG recortado (`camadas[0]`,
+  868×1200) em `MeshBasicMaterial` (as fotos já vêm iluminadas; `toneMapped:false`). A frente
+  em 0; as próximas sobem para a direita e para o fundo (`x = 1,5d, y = 0,55d, z = −2,1|d|`,
+  giro `−0,32d`); as já vistas descem para a esquerda e **somem antes de chegar ao texto**
+  (`opacidade = 1 + 1,25d` para d < 0). Distância circular: a escada não tem fim.
+  A primeira tentativa (espiral em círculo) amontoava vizinhos sobre a frente e o texto.
+- **Mão:** arrastar com inércia (`vel × 0,18`, máx. 3 itens) e encaixe por mola
+  (`1 − e^(−7·dt)`); roda horizontal; setas; teclado (← →); o índice de 21 miniaturas
+  escolhe na vitrine (só "Ver a linha" navega). A roda vertical nunca é capturada.
+- **Entrada temporizada:** a escada desce 7 itens em 1,8 s (por tempo, não por quadro —
+  no SwiftShader a versão por mola levava 10 s).
+- **Troca de cor como tinta:** cada troca cria uma camada com o gradiente da linha
+  (luz/cor/sombra calculados da cor do catálogo) que abre com `clip-path: circle()` a partir
+  do produto em 1,1 s. A tinta do texto vira escura quando a luminância passa de 0,55.
+- **Nome letra a letra** (`span` por letra, atraso 28 ms) e ingredientes que orbitam a
+  frente e **explodem para fora** quando ela sai (`raio × (1 + 1,6·(1−on))`), frente desfocada.
+- **Inclinação para o cursor** só no produto da frente; flutuação de 4 cm.
+- **Potes que olham para o cursor** (lançamento): raycast no GLB; o pote sob o cursor sobe
+  3,5 cm, cresce 8% e dá uma volta completa; os outros giram na direção do cursor; clique
+  leva ao sabor em `gelatos.html#…`.
+- **Seções abaixo:** paralaxe da foto da história (`−70 px` por altura de tela), números que
+  contam 1,6 s ao entrar em vista, recorte do PDV com paralaxe e leve giro, cards do blog
+  com zoom de 4% na foto.
+- **Armadilha:** `scrollIntoView` para centralizar a miniatura rola a página inteira
+  (sequestra o scroll do visitante). Use `strip.scrollLeft = …`.
+- Sem WebGL: o índice vira a grade do catálogo (21 cards com cor e recorte) e os potes
+  viram a foto da campanha.

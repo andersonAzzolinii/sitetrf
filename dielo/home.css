@@ -1,0 +1,132 @@
+/* Home Diêlo: vitrine 3D interativa + seções com vida própria. Base em gelatos.css. */
+body.home{background:#fff5e9;color:#391b22}
+.home h2{font:400 clamp(40px,4.6vw,78px)/1 Playfair,Georgia,serif;letter-spacing:-.02em}
+.home h2 em{display:block;font-style:italic;font-size:1.1em}
+.home small{display:block;font:600 11px/1 Fredoka,Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;opacity:.85;margin-bottom:20px}
+.home p{font:400 clamp(17px,1.25vw,20px)/1.6 Fredoka,Arial,sans-serif;max-width:36ch;margin-top:22px}
+.home .btn{margin-top:30px}
+.home .actions .btn{margin-top:0}
+.home .actions{margin-top:30px;justify-content:flex-start}
+.more{display:inline-flex;align-items:center;min-height:44px;margin-top:22px;font:500 16px Fredoka,Arial,sans-serif;color:inherit;
+  background:linear-gradient(currentColor,currentColor) left 80%/100% 1px no-repeat;transition:background-size .35s}
+.more:hover{background-size:0 1px;background-position:right 80%}
+
+/* menu no cabeçalho: pílula de vidro escuro, legível sobre qualquer seção */
+.menu{display:flex;gap:2px;padding:4px;border-radius:100px;background:#1a0606a6;backdrop-filter:blur(12px)}
+.menu a{display:flex;align-items:center;min-height:42px;padding:0 16px;border-radius:100px;color:#fff5e9;font:500 15px Fredoka,Arial,sans-serif;transition:background .25s,color .25s}
+.menu a:hover{background:#fff5e9;color:#3a1218}
+.top .logo{margin-right:auto}
+
+/* ---------- 1. vitrine ---------- */
+.vitrine{position:relative;height:100vh;height:100svh;min-height:620px;overflow:hidden;color:#fff;background:#2a0f14;isolation:isolate}
+.flood{position:absolute;inset:0;z-index:-2}
+.flood i{position:absolute;inset:0;background:radial-gradient(ellipse 50% 62% at 66% 50%,var(--l) 0%,var(--c) 55%,var(--d) 100%);
+  clip-path:circle(0% at 66% 52%);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1)}
+.flood i.on{clip-path:circle(150% at 66% 52%)}
+.vitrine canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y;z-index:-1}
+.vitrine canvas:active{cursor:grabbing}
+.vitrine .grain{z-index:0}
+.intro{position:absolute;left:clamp(22px,7vw,120px);top:clamp(110px,17vh,180px);max-width:min(36rem,44vw);pointer-events:none}
+.intro h1{font:400 clamp(48px,5.6vw,98px)/.98 Playfair,Georgia,serif;letter-spacing:-.02em}
+.intro h1 em{font-style:italic}
+.intro p{opacity:.9;max-width:34ch}
+.pick{position:absolute;left:clamp(22px,7vw,120px);bottom:clamp(120px,17vh,170px);max-width:min(30rem,40vw)}
+.idx{font:500 13px/1 Fredoka,Arial,sans-serif;letter-spacing:.2em;opacity:.85}
+.idx b{font:italic 400 30px/1 Playfair,Georgia,serif;letter-spacing:0;margin-right:4px}
+.name{margin-top:10px;font:italic 400 clamp(40px,4.4vw,74px)/1 Playfair,Georgia,serif;letter-spacing:-.02em;white-space:nowrap}
+.name span{display:inline-block;white-space:pre;transform:translateY(.5em) rotate(4deg);opacity:0;transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .5s;transition-delay:calc(var(--d) * 28ms)}
+.name.in span{transform:none;opacity:1}
+.meta{display:block;margin-top:12px;font:500 12px/1 Fredoka,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;opacity:.85}
+.pick .btn{margin-top:24px}
+.arrows{position:absolute;right:clamp(22px,4vw,60px);bottom:clamp(120px,17vh,170px);display:flex;gap:10px}
+.arrows button{width:56px;height:56px;border-radius:50%;border:1.5px solid #ffffffb0;background:#00000026;color:#fff;font-size:22px;cursor:pointer;backdrop-filter:blur(8px);transition:background .25s,color .25s,transform .25s}
+.arrows button:hover{background:#fff;color:#2a0f14;transform:scale(1.06)}
+.arrows button:active{transform:scale(.96)}
+/* o índice: 21 miniaturas; sem JS é o catálogo em grade */
+.lines{list-style:none;margin:0;padding:0}
+.live .lines{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);display:flex;gap:6px;padding:6px;max-width:calc(100% - 24px);overflow-x:auto;scrollbar-width:none;
+  background:#14050566;border:1px solid #ffffff26;border-radius:100px;backdrop-filter:blur(12px)}
+.live .lines a{position:relative;display:block;width:44px;height:44px;border-radius:50%;background:var(--c);overflow:hidden;flex:none;transition:transform .3s,box-shadow .3s}
+.live .lines img{position:absolute;inset:8% 18%;width:64%;height:84%;object-fit:contain}
+.live .lines span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.live .lines a:hover{transform:translateY(-3px)}
+.live .lines a[aria-current]{box-shadow:0 0 0 2px #fff,0 0 0 5px #ffffff55;transform:translateY(-3px)}
+.vitrine:not(.live){height:auto;min-height:0;padding:140px clamp(22px,7vw,120px) 80px;background:#7a1a1f}
+.vitrine:not(.live) .intro{position:static;max-width:none}
+.vitrine:not(.live) .pick,.vitrine:not(.live) .arrows,.vitrine:not(.live) canvas{display:none}
+.vitrine:not(.live) .lines{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px;margin-top:48px}
+.vitrine:not(.live) .lines a{display:block;border-radius:18px;background:var(--c);padding:14px;color:#fff;font-weight:500}
+.vitrine:not(.live) .lines img{width:100%;aspect-ratio:868/1200;object-fit:contain}
+
+/* ---------- 2. lançamento ---------- */
+.launch{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:20px;min-height:100vh;
+  padding:120px clamp(22px,7vw,120px) 80px;color:#fff5e9;overflow:hidden;
+  background:radial-gradient(ellipse 60% 70% at 68% 55%,#d33a3e 0%,#8d1218 42%,#2c0508 100%)}
+.pots{position:relative;height:min(72vh,640px)}
+.pots canvas{position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
+.pots-still{display:none;width:100%;border-radius:22px}
+.no-gl .pots{display:none}
+.no-gl .pots-still{display:block}
+
+/* ---------- 3. história ---------- */
+.story{position:relative;min-height:105vh;display:flex;align-items:center;padding:120px clamp(22px,7vw,120px);color:#fff5e9;overflow:hidden;isolation:isolate}
+.story-photo{position:absolute;inset:-12% 0;z-index:-1}
+.story-photo img{width:100%;height:100%;object-fit:cover;will-change:transform}
+.story-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#140405f0 0%,#140405b3 38%,#14040533 70%),radial-gradient(ellipse at 70% 40%,transparent 40%,#14040599)}
+.story-copy{max-width:40rem}
+.numbers{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(4,auto);gap:12px 40px;justify-content:start}
+.numbers b{display:block;font:italic 400 clamp(36px,3.2vw,56px)/1 Playfair,Georgia,serif;font-variant-numeric:tabular-nums;color:#ffd7a0}
+.numbers span{display:block;margin-top:8px;font:500 11px/1 Fredoka,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;opacity:.85}
+
+/* ---------- 4. revenda ---------- */
+.pdv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:40px;min-height:90vh;padding:110px clamp(22px,7vw,120px);overflow:hidden}
+.pdv-cut{width:100%;max-width:640px;justify-self:center;filter:drop-shadow(0 40px 40px #5e060b38);will-change:transform}
+.pdv h2 em{color:#df1422}
+
+/* ---------- 5. novidades ---------- */
+.news{padding:40px clamp(22px,7vw,120px) 120px}
+.news-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;border-top:1px solid #391b2226;padding-top:40px}
+.posts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:36px}
+.post{display:block;color:inherit}
+.post .ph{display:block;overflow:hidden;border-radius:18px;aspect-ratio:4/3;background:#f1e2d2}
+.post img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.post:hover img{transform:scale(1.04)}
+.post small{margin:16px 0 8px;letter-spacing:.16em}
+.post h3{margin:0;font:400 21px/1.25 Playfair,Georgia,serif;transition:color .25s}
+.post:hover h3{color:#df1422}
+
+/* ---------- rodapé ---------- */
+.foot{background:radial-gradient(ellipse at 50% 0%,#f0383a,#a50f16 60%,#5e060b);color:#fff5e9;text-align:center;padding:80px clamp(22px,7vw,120px) 40px}
+.foot > img{height:64px;width:auto;background:#fff5e9;border-radius:18px;padding:6px 14px}
+.foot .slogan{margin:22px auto 0;font:400 clamp(34px,3.6vw,58px)/1.05 Playfair,Georgia,serif;max-width:none}
+.foot .slogan em{font-style:italic}
+.foot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 26px;margin-top:34px}
+.foot nav a,.foot .social a{display:inline-flex;align-items:center;min-height:44px;font:500 15px Fredoka,Arial,sans-serif;
+  background:linear-gradient(currentColor,currentColor) left 78%/0 1px no-repeat;transition:background-size .35s}
+.foot nav a:hover,.foot .social a:hover{background-size:100% 1px}
+.foot .social{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:0 22px;opacity:.9}
+.fine{margin:34px auto 0;font-size:13px!important;opacity:.7}
+
+@media (max-width:900px){
+  .menu{display:none}
+  .launch,.pdv{grid-template-columns:1fr}
+  .pots{height:52vh;order:-1}
+  .posts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .numbers{grid-template-columns:repeat(2,auto)}
+}
+@media (max-width:760px){
+  .intro{top:96px;max-width:none;right:22px}
+  .intro h1{font-size:clamp(38px,11vw,56px)}
+  .intro p{display:none}
+  .pick{bottom:96px;max-width:none;right:22px}
+  .name{font-size:clamp(34px,10vw,48px);white-space:normal}
+  .pick .btn{margin-top:14px}
+  .arrows{bottom:auto;top:46%;right:12px;flex-direction:column}
+  .arrows button{width:46px;height:46px}
+  .flood i{background:radial-gradient(ellipse 80% 50% at 50% 42%,var(--l) 0%,var(--c) 55%,var(--d) 100%);clip-path:circle(0% at 50% 42%)}
+  .flood i.on{clip-path:circle(150% at 50% 42%)}
+  .posts{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  .flood i,.name span,.post img{transition:none}
+}
