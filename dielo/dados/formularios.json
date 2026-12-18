@@ -1,0 +1,331 @@
+{
+  "newsletter": {
+    "campos": [
+      {
+        "campo": "Nome",
+        "tipo": "text",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "E-mail",
+        "tipo": "email",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      }
+    ],
+    "paginas": [
+      "/",
+      "/produtos",
+      "/produtos/dicone",
+      "/produtos/tradicionais-2l",
+      "/produtos/minis",
+      "/produtos/acai",
+      "/produtos/gelato",
+      "/produtos/dimaxi",
+      "/produtos/recheados",
+      "/produtos/kids",
+      "/produtos/dicreme",
+      "/produtos/difruta",
+      "/produtos/picoles-especiais",
+      "/produtos/trufados",
+      "/produtos/zero-adicao-de-acucar",
+      "/produtos/zero-lactose",
+      "/produtos/potes-500ml",
+      "/produtos/potes-gelatos",
+      "/produtos/sundae",
+      "/produtos/potes-especiais-13l",
+      "/produtos/premium",
+      "/produtos/multipack-picoles",
+      "/produtos/sorvetes-5-litros",
+      "/blog",
+      "/blog?page=2",
+      "/blog?page=3",
+      "/contato",
+      "/blog/dias-perfeitos-de-verao-a-nova-temporada-dielo-ja-comecou-e-esta-cheia-de-sabores",
+      "/blog/as-melhores-celebracoes-de-fim-de-ano-tem-sabor-de-dielo",
+      "/blog/pequenas-alegrias-tambem-cabem-no-freezer",
+      "/blog/nova-linha-gelatos-490-ml-dielo-uma-experiencia-irresistivel-de-gelateria-no-conforto-do-seu-lar",
+      "/blog/dielo-estreia-na-expoagas-e-apresenta-lancamentos-focados-nas-novas-demandas-do-varejo",
+      "/blog/o-freezer-floresceu-acai-sorvetes-e-gelatos-dielo-para-saborear-a-nova-estacao",
+      "/blog/junho-entra-em-campo-com-sabores-novidades-e-muitos-motivos-para-torcer",
+      "/blog/dielo-na-expoapras-2026-presenca-estrategica-no-maior-palco-do-varejo-supermercadista",
+      "/blog/a-gelateria-que-parou-o-maior-evento-supermercadista-de-sc",
+      "/blog/maio-celebra-o-trabalho-o-cuidado-e-os-sabores-que-transformam-os-dias",
+      "/blog/carnaval-tradicoes-do-mundo-ritmo-do-brasil-e-muito-dielo-na-folia",
+      "/blog/marco-chega-cheio-de-significados-mudancas-e-bons-momentos-para-celebrar",
+      "/blog/verao-dielo-hidratacao-diversao-e-ferias-que-pedem-um-sabor-gelado-por-perto",
+      "/blog/festas-de-fim-de-ano-com-dielo-sobremesas-presentes-e-momentos-que-ficam-na-memoria",
+      "/blog/dielo-entre-os-tres-maiores-fornecedores-de-sorvetes-de-santa-catarina-no-premio-acats-2025",
+      "/blog/na-dielo-o-verao-chega-antes",
+      "/blog/dia-das-criancas",
+      "/blog/mercado-de-sorvetes-no-brasil",
+      "/blog/sorvetes-e-acai",
+      "/blog/nova-temporada-lancamentos",
+      "/blog/pascoa-e-sorvetes",
+      "/blog/dia-das-maes-tem-que-ter-dielo",
+      "/blog/carnaval-a-festa-e-o-sabor-gelado",
+      "/blog/outono-com-novos-sabores",
+      "/blog/consumo-infantil-de-acai",
+      "/blog/historia-do-acai",
+      "/blog/janeiro-e-verao",
+      "/blog/economia-brasileira"
+    ]
+  },
+  "formulario-seja-parceiro": {
+    "campos": [
+      {
+        "campo": "Nome",
+        "tipo": "text",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "Seu melhor e-mail",
+        "tipo": "email",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "Cidade/UF",
+        "tipo": "text",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "Endereço",
+        "tipo": "text",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "Seu melhor telefone",
+        "tipo": "tel",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "CNPJ",
+        "tipo": "text",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "Fale sobre sua empresa",
+        "tipo": "textarea",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      }
+    ],
+    "paginas": [
+      "/",
+      "/sobre",
+      "/produtos",
+      "/produtos/dicone",
+      "/produtos/tradicionais-2l",
+      "/produtos/minis",
+      "/produtos/acai",
+      "/produtos/gelato",
+      "/produtos/dimaxi",
+      "/produtos/recheados",
+      "/produtos/kids",
+      "/produtos/dicreme",
+      "/produtos/difruta",
+      "/produtos/picoles-especiais",
+      "/produtos/trufados",
+      "/produtos/zero-adicao-de-acucar",
+      "/produtos/zero-lactose",
+      "/produtos/potes-500ml",
+      "/produtos/potes-gelatos",
+      "/produtos/sundae",
+      "/produtos/potes-especiais-13l",
+      "/produtos/premium",
+      "/produtos/multipack-picoles",
+      "/produtos/sorvetes-5-litros",
+      "/onde-encontrar",
+      "/blog",
+      "/blog?page=2",
+      "/blog?page=3",
+      "/contato",
+      "/quero-vender",
+      "/quero-vender",
+      "/blog/dias-perfeitos-de-verao-a-nova-temporada-dielo-ja-comecou-e-esta-cheia-de-sabores",
+      "/blog/as-melhores-celebracoes-de-fim-de-ano-tem-sabor-de-dielo",
+      "/blog/pequenas-alegrias-tambem-cabem-no-freezer",
+      "/blog/nova-linha-gelatos-490-ml-dielo-uma-experiencia-irresistivel-de-gelateria-no-conforto-do-seu-lar",
+      "/blog/dielo-estreia-na-expoagas-e-apresenta-lancamentos-focados-nas-novas-demandas-do-varejo",
+      "/blog/o-freezer-floresceu-acai-sorvetes-e-gelatos-dielo-para-saborear-a-nova-estacao",
+      "/blog/junho-entra-em-campo-com-sabores-novidades-e-muitos-motivos-para-torcer",
+      "/blog/dielo-na-expoapras-2026-presenca-estrategica-no-maior-palco-do-varejo-supermercadista",
+      "/blog/a-gelateria-que-parou-o-maior-evento-supermercadista-de-sc",
+      "/blog/maio-celebra-o-trabalho-o-cuidado-e-os-sabores-que-transformam-os-dias",
+      "/blog/carnaval-tradicoes-do-mundo-ritmo-do-brasil-e-muito-dielo-na-folia",
+      "/blog/marco-chega-cheio-de-significados-mudancas-e-bons-momentos-para-celebrar",
+      "/blog/verao-dielo-hidratacao-diversao-e-ferias-que-pedem-um-sabor-gelado-por-perto",
+      "/blog/festas-de-fim-de-ano-com-dielo-sobremesas-presentes-e-momentos-que-ficam-na-memoria",
+      "/blog/dielo-entre-os-tres-maiores-fornecedores-de-sorvetes-de-santa-catarina-no-premio-acats-2025",
+      "/blog/na-dielo-o-verao-chega-antes",
+      "/blog/dia-das-criancas",
+      "/blog/mercado-de-sorvetes-no-brasil",
+      "/blog/sorvetes-e-acai",
+      "/blog/nova-temporada-lancamentos",
+      "/blog/pascoa-e-sorvetes",
+      "/blog/dia-das-maes-tem-que-ter-dielo",
+      "/blog/carnaval-a-festa-e-o-sabor-gelado",
+      "/blog/outono-com-novos-sabores",
+      "/blog/consumo-infantil-de-acai",
+      "/blog/historia-do-acai",
+      "/blog/janeiro-e-verao",
+      "/blog/economia-brasileira"
+    ]
+  },
+  "contato.form-contato": {
+    "campos": [
+      {
+        "campo": "Nome",
+        "tipo": "text",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "Seu melhor e-mail",
+        "tipo": "email",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "Cidade",
+        "tipo": "text",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "Mensagem",
+        "tipo": "textarea",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      }
+    ],
+    "paginas": [
+      "/contato"
+    ]
+  },
+  "trabalhe-conosco.curriculo": {
+    "campos": [
+      {
+        "campo": "Nome completo",
+        "tipo": "text",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "Data de nascimento",
+        "tipo": "date",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "Gênero",
+        "tipo": "select",
+        "opcoes": [
+          "Selecionar",
+          "Masculino",
+          "Feminino"
+        ],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "CPF",
+        "tipo": "text",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "RG",
+        "tipo": "text",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "Escolaridade",
+        "tipo": "select",
+        "opcoes": [
+          "Selecionar",
+          "Fundamental",
+          "Médio",
+          "Superior"
+        ],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "CEP",
+        "tipo": "text",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "Rua",
+        "tipo": "text",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "Bairro",
+        "tipo": "text",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "Número",
+        "tipo": "text",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "Cidade",
+        "tipo": "text",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "UF",
+        "tipo": "text",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "Telefone",
+        "tipo": "text",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "E-mail",
+        "tipo": "email",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "Mensagem",
+        "tipo": "textarea",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "Currículo",
+        "tipo": "file",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      },
+      {
+        "campo": "Aceite de termos e privacidade",
+        "tipo": "checkbox",
+        "opcoes": [],
+        "obrigatorioHTML": true
+      }
+    ],
+    "paginas": [
+      "/trabalhe-conosco"
+    ]
+  }
+}

@@ -1,0 +1,1882 @@
+[
+  {
+    "slug": "dicone",
+    "nome": "DiCone",
+    "titulo": "DiCone",
+    "fonte": "https://www.dielo.com.br/produtos/dicone",
+    "cor": "#7551a5",
+    "capa": "midia/storage-categories-produtos-capas-01K5HVMMM8E5S0REZQQWTVBYXX.webp",
+    "camadas": [
+      "midia/storage-categories-01KXZR6RJ9M3D08QYVJDBM2CNK.webp",
+      "midia/storage-particulas-01KXZR6RJCZN105RK3JTM70SJR.webp",
+      "midia/storage-particulas-01KXZR6RJDHZ5T06C941T7P3KF.webp",
+      "midia/storage-particulas-01KXZR6RJEFQ6HJH7KHG68HD7B.webp"
+    ],
+    "itens": [
+      {
+        "nome": "DiCone Gelato Pistache",
+        "foto": "midia/storage-produtos-01K5HNSW32TYFENTGEENE1HJYD.webp",
+        "cor": "#95CF95",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KAK49FJSCJ0FENT4EGW0B4R6.webp",
+          "midia/storage-produtos-informacoes-01KAERBKBG8NE3TE0NZY92NAPA.webp",
+          "midia/storage-produtos-informacoes-01KAK49FJXD4VMN0XWGPXM3ZG9.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5HNSW6AB69Z09QXS766AVKK.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5HNSW3970Q497V75F1P326D.png"
+      },
+      {
+        "nome": "DiCone Tradicional Recheado",
+        "foto": "midia/storage-produtos-01K5HRWXS4C0MT67JQ4CQS8K4R.webp",
+        "cor": "#459CD2",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5HRV6N06NCT8BR3BPWDAYFY.webp",
+          "midia/storage-produtos-informacoes-01K5HRV6N3EC7SETXPZAGS7QAQ.webp",
+          "midia/storage-produtos-informacoes-01K5HRV6N4P5VX288CZMW1PXVS.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5HRV6MS4FZM9BDGZRKPDQGZ.webp",
+          "midia/storage-produtos-particulas-01K5HRV6MV9M3Y8V0MP1DABCD8.webp",
+          "midia/storage-produtos-particulas-01K5HRV6MXJTSJC8SAM07C0PBV.webp",
+          "midia/storage-produtos-particulas-01K5HRV6MYSRQBGSAY22BMM7A1.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5HRV6M0T3T1S9GYVJGX6WMZ.png"
+      },
+      {
+        "nome": "DiCone Black Reacheado",
+        "foto": "midia/storage-produtos-01K5HSH2ZEHG6N90R9FQBFF8EN.webp",
+        "cor": "#937064",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5HSH30DABKKASKPBBHHR57M.webp",
+          "midia/storage-produtos-informacoes-01K5HSH30GA5Y3RYYT0C37GTC6.webp",
+          "midia/storage-produtos-informacoes-01K5HSH30HNKM31S73DPW6XYJ5.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5HSH308VST4HANT7GDY9T18.webp",
+          "midia/storage-produtos-particulas-01K5HSH30BS59ESR1G9SKQXNDH.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5HSH2ZK1F6QK9KMSKVJZ6B3.png"
+      },
+      {
+        "nome": "DiCone Unicórnio",
+        "foto": "midia/storage-produtos-01K5HSWSZM3PFESK5MP0DFA8RX.webp",
+        "cor": "#459CD2",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5HSWT2G7BHZG5NTC1XGVK5A.webp",
+          "midia/storage-produtos-informacoes-01K5HSWT2JFMX9GER2SZTC904G.webp",
+          "midia/storage-produtos-informacoes-01K5HSWT2MR7B38QS6VKTF53ZS.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5HSWT2ABHH944C60X16VYFK.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5HSWSZWACKSZK172E0T4HWJ.png"
+      },
+      {
+        "nome": "DiCone Açaí",
+        "foto": "midia/storage-produtos-01KXE81XS4C84EG31D09KMZZ22.webp",
+        "cor": "#7551a5",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KXEDMSX6XK90SPXZ96KAJZMD.webp",
+          "midia/storage-produtos-informacoes-01KXEDMSX9CN1FXWY82RSDX326.webp",
+          "midia/storage-produtos-informacoes-01KXEDMSXBCRREJ1K82B3DKA5Q.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01KXDS9PCW6YQ2184YDGNA6YMT.webp",
+          "midia/storage-produtos-particulas-01KXE81XS8SDPYD3Z8V72DW67Q.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01M08174EQZS0393F7PWTQCGZ7.png"
+      }
+    ]
+  },
+  {
+    "slug": "tradicionais-2l",
+    "nome": "Tradicionais 2L",
+    "titulo": "Tradicionais 2 Litros",
+    "fonte": "https://www.dielo.com.br/produtos/tradicionais-2l",
+    "cor": "#F29E7C",
+    "capa": "midia/storage-categories-produtos-capas-01K5KP4HECSHTADJ9X4ZKMJB3D.webp",
+    "camadas": [
+      "midia/storage-categories-01K5CG1GY80JKEJQ0ZT060P166.webp",
+      "midia/storage-particulas-01K5CG1GYEG17GS6K0V74AW05T.webp",
+      "midia/storage-particulas-01K5CG1GYH4BKS4274SRKRCC7N.webp",
+      "midia/storage-particulas-01K5CG1GYKZ5H95NCT7276BGZN.webp"
+    ],
+    "itens": [
+      {
+        "nome": "Pote 2 L Pudim",
+        "foto": "midia/storage-produtos-01K5Q1MZ0DVK38CH3RADP0FT49.webp",
+        "cor": "#F29E7C",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5Q1MZ0T4BVE2P391M9FXK5F.webp",
+          "midia/storage-produtos-informacoes-01K5Q1MZ0XS1KF6YEXRP0YE1QT.webp",
+          "midia/storage-produtos-informacoes-01K5Q1MZ0ZGYTPW3WXQHKYC8YE.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5Q1MZ0P6QKRJDDYGAMSSZF2.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5Q1MZ0JS5M630369XCEM7WP.png"
+      },
+      {
+        "nome": "Pote 2 L Napolitano",
+        "foto": "midia/storage-produtos-01K5Q1VE9JH089HJ7766AWSCEM.webp",
+        "cor": "#F3B0CB",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5Q1VEADH0DEZ4731X6S59XK.webp",
+          "midia/storage-produtos-informacoes-01K5Q1VEAEY0YRGPEYB1YF45HE.webp",
+          "midia/storage-produtos-informacoes-01K5Q1VEAFH2WVJ6M85GZNR5XN.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5Q1VEA5W23KNX1R95HWT0HC.webp",
+          "midia/storage-produtos-particulas-01K5Q1VEA8PTQFDJBBP9PQE6GA.webp",
+          "midia/storage-produtos-particulas-01K5Q1VEA9MZ14ZRE2X7GCQ7QF.webp",
+          "midia/storage-produtos-particulas-01K5Q1VEABG8J1PTAB9C5TC45N.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5Q1VE9WTWYXT7Y02S89SCDF.png"
+      },
+      {
+        "nome": "Pote 2 L Marta Rocha",
+        "foto": "midia/storage-produtos-01K5Q216C5YBARMWNX4X26GRPZ.webp",
+        "cor": "#6B3420",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5Q216D0AGZV4K0EM277TP1V.webp",
+          "midia/storage-produtos-informacoes-01K5Q216D3YHKZPFTZWEDARRV0.webp",
+          "midia/storage-produtos-informacoes-01K5Q216D4HPPECDRBDBN5WYA3.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5Q216CRSG63TYEBWGNHCKD7.webp",
+          "midia/storage-produtos-particulas-01K5Q216CWZNXFE14Z8GPJ0CAY.webp",
+          "midia/storage-produtos-particulas-01K5Q216CYCFV1K1FZC2CA7G16.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5Q216CBT0DNQQX97DGDXAKA.png"
+      },
+      {
+        "nome": "Pote 2 L Flocos",
+        "foto": "midia/storage-produtos-01K5Q25X47FTZ8D48KSGJH2Y9J.webp",
+        "cor": "#C8BA93",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5Q25X51A5G9E3TS27ZD20BB.webp",
+          "midia/storage-produtos-informacoes-01K5Q25X55TNHT25PE9VDVY62F.webp",
+          "midia/storage-produtos-informacoes-01K5Q25X57KRH287ZZVVYPPH46.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5Q25X4VDWBX5464M3XMHQ8C.webp",
+          "midia/storage-produtos-particulas-01K5Q25X4XKEA5XN06KMTZ1F3C.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5Q25X4EY3D3GQW39CPYMPBD.png"
+      },
+      {
+        "nome": "Pote 2 L Exclusivo",
+        "foto": "midia/storage-produtos-01K5Q2A9Z86JR9085SEH56X29Q.webp",
+        "cor": "#F1D57E",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5Q2AA06WNC6HVRVS2MP377Y.webp",
+          "midia/storage-produtos-informacoes-01K5Q2AA0A9XNC6XW8QT4FTES4.webp",
+          "midia/storage-produtos-informacoes-01K5Q2AA0DNGN8M8XABVZMA35V.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5Q2A9ZWWMA7WVMSQN0E3D31.webp",
+          "midia/storage-produtos-particulas-01K5Q2AA0307W95AW3P8CMGG1B.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5Q2A9ZGX8HZ8224Z7SCH83F.png"
+      },
+      {
+        "nome": "Pote 2 L Três Chocolates",
+        "foto": "midia/storage-produtos-01K5Q2JZJGQSQDEDWKBYW19A6A.webp",
+        "cor": "#9C6E5A",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5Q2JZK98SFEM8AWNKJHNXS1.webp",
+          "midia/storage-produtos-informacoes-01K5Q2JZKBCSXAYV0E1275Y8DY.webp",
+          "midia/storage-produtos-informacoes-01K5Q2JZKE9NTKWQZXC8N07N3K.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5Q2JZJXBVJ5Q7HC2VVDT4QC.webp",
+          "midia/storage-produtos-particulas-01K5Q2JZK3EHXRA67T5S92DHPQ.webp",
+          "midia/storage-produtos-particulas-01K5Q2JZK5CPH78RTMVTYD57RX.webp",
+          "midia/storage-produtos-particulas-01K5Q2JZK7QV9DQ192S2J6E2E0.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5Q2JZJNJK41RJERK416VA5R.png"
+      },
+      {
+        "nome": "Pote 2 L Chocomenta",
+        "foto": "midia/storage-produtos-01KY809WP6NFJ86D4ZPHP2NJHD.webp",
+        "cor": "#44A477",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5Q2QG76QB35C05RGGBTF67F.webp",
+          "midia/storage-produtos-informacoes-01K5Q2QG7ABFSKQ619S9M7ZX1J.webp",
+          "midia/storage-produtos-informacoes-01K5Q2QG7C8Z2QV5R825GEE642.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5Q2QG6V54YNWKXK6GMBHMC2.webp",
+          "midia/storage-produtos-particulas-01K5Q2QG72MCZKDS0CZG10SV1K.webp",
+          "midia/storage-produtos-particulas-01K5Q2QG747779ZW0N8TVHEBRJ.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01KY809WPA992ZCVME3G4TQ4DQ.png"
+      },
+      {
+        "nome": "Pote 2 L Uva e Leite Condensado",
+        "foto": "midia/storage-produtos-01K5Q2VTHWXAP8S9P40DY9J625.webp",
+        "cor": "#9A2151",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5Q2VTJ87S15J1F3YGBY367R.webp",
+          "midia/storage-produtos-informacoes-01K5Q2VTJ962237PNN4R9N0VR1.webp",
+          "midia/storage-produtos-informacoes-01K5Q2VTJBMMG8ECBGKXAJ0SWK.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5Q2VTJ4PBS7C836D0Y8N9WZ.webp",
+          "midia/storage-produtos-particulas-01K5Q2VTJ6AVX9HDYFFY0CAXQS.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5Q2VTHZCCCV2G3KJKBVNFBZ.png"
+      },
+      {
+        "nome": "Pote 2 L Creme",
+        "foto": "midia/storage-produtos-01K5Q2ZZJGZ3DJ1A82F48DMEXT.webp",
+        "cor": "#CD9D29",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5Q2ZZKGR0AMXMN4YJPDPDFM.webp",
+          "midia/storage-produtos-informacoes-01K5Q2ZZKNH1TV0XFDHKEDTV75.webp",
+          "midia/storage-produtos-informacoes-01K5Q2ZZKQM5WZ12M9YV1XBNPE.webp"
+        ],
+        "particulas": [],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5Q2ZZJM0D6CPE9D9D73EBMG.png"
+      },
+      {
+        "nome": "Pote 2 L Abacaxi e Coco",
+        "foto": "midia/storage-produtos-01K5Q36EMCTY9PR7Z8S3EJAT74.webp",
+        "cor": "#FAE156",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5Q36EN8FR6KSCH19MGZJDA6.webp",
+          "midia/storage-produtos-informacoes-01K5Q36EN9VA39DWH6G97DJGXF.webp",
+          "midia/storage-produtos-informacoes-01K5Q36ENB9M1BH4HHTR0A20RZ.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5Q36EMT13YVY0F93CKVXGN9.webp",
+          "midia/storage-produtos-particulas-01K5Q36EMZ0ZRJAF8R0KD3VB1R.webp",
+          "midia/storage-produtos-particulas-01K5Q36EN21XFAGRPC41BNR0P3.webp",
+          "midia/storage-produtos-particulas-01K5Q36EN46GSBMHFY0AZY5GR3.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5Q36EMFR1MVEBVSSGHK3MVY.png"
+      },
+      {
+        "nome": "Pote 2 L Leite Condensado",
+        "foto": "midia/storage-produtos-01K5Q39SR2A26X4T5JFWHJQTM1.webp",
+        "cor": "#643D12",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5Q39SRBMKQBZDA5TKA5NT7C.webp",
+          "midia/storage-produtos-informacoes-01K5Q39SREMHQRXNJ1DTW5FKRN.webp",
+          "midia/storage-produtos-informacoes-01K5Q39SRFPY6YVZBR60XYFN8B.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5Q39SR98KPGW6HXF3G24NC8.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5Q39SR6HXQ8838JA0VK8HQ3.png"
+      },
+      {
+        "nome": "Pote 2 L Brigadeiro",
+        "foto": "midia/storage-produtos-01KY80906TED40RM6AXFT86PK2.webp",
+        "cor": "#53180A",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5Q3DFAZ9K5C28ZR45MN530H.webp",
+          "midia/storage-produtos-informacoes-01K5Q3DFB1T42CVWN2T9MQ8BS0.webp",
+          "midia/storage-produtos-informacoes-01K5Q3DFB2ZYNNV32WJSKXFMZR.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5Q3DFATTRC6DTFH1VQVVHAZ.webp",
+          "midia/storage-produtos-particulas-01K5Q3DFAXKKFG5TXJ143WG154.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01KY80906YKNM3ASVS7MM4CXPY.png"
+      },
+      {
+        "nome": "Pote 2 L Twister",
+        "foto": "midia/storage-produtos-01K5Q3P272WD0VCKW0D1PV39PQ.webp",
+        "cor": "#5782C3",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5Q3P27WCRWBPDQYN8PMBRWX.webp",
+          "midia/storage-produtos-informacoes-01K5Q3P2807Y08P28V9BV8ZP63.webp",
+          "midia/storage-produtos-informacoes-01K5Q3P28163316DEMEXE8FG1J.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5Q3P27ENXN49VX4GG8Y1K84.webp",
+          "midia/storage-produtos-particulas-01K5Q3P27M11SAPEZYK6QD86WQ.webp",
+          "midia/storage-produtos-particulas-01K5Q3P27NNQTSB1TTAK4A6SRE.webp",
+          "midia/storage-produtos-particulas-01K5Q3P27RQ35V1CWXWNJR0K5Y.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5Q3P277Z4HHF1P41P614CVY.png"
+      }
+    ]
+  },
+  {
+    "slug": "minis",
+    "nome": "Minis",
+    "titulo": "Minis",
+    "fonte": "https://www.dielo.com.br/produtos/minis",
+    "cor": "#dd4667",
+    "capa": "midia/storage-categories-produtos-capas-01K5KNX70AR85MBTYKM63569SH.webp",
+    "camadas": [
+      "midia/storage-categories-01KXZQFZ9J7F745AHBH8MF4VE9.webp",
+      "midia/storage-particulas-01KXZQFZ9TYJH11CQP6K2W3V4G.webp",
+      "midia/storage-particulas-01KXZQFZ9W1PCR9DYE8ZVPR5YX.webp"
+    ],
+    "itens": [
+      {
+        "nome": "Açaí com Leitinho Mini",
+        "foto": "midia/storage-produtos-01K5P31X6NDQ7R54AZWEEMGQ2W.webp",
+        "cor": "#713CA9",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P31X7795F6E35EDZZPB9SD.webp",
+          "midia/storage-produtos-informacoes-01K5P31X7AHGAKQVT4AP3VANY2.webp",
+          "midia/storage-produtos-informacoes-01K5P31X7BK8NT7V8754QK5RNC.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P31X70TDDG7CKRE3TPNCF0.webp",
+          "midia/storage-produtos-particulas-01K5P31X723GA5CW8RNSWQKW1Z.webp",
+          "midia/storage-produtos-particulas-01K5P31X74FW2GJ11MSS4M1NSY.webp",
+          "midia/storage-produtos-particulas-01K5P31X75BC796RFSZPAY98AT.webp",
+          "midia/storage-produtos-particulas-01K5P31X76RHHQR8N6DR0VAGHZ.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P31X6S9CZW861S64ACXZ3Z.png"
+      },
+      {
+        "nome": "Clássico Mini",
+        "foto": "midia/storage-produtos-01K5P37FR3F0P8019EMAGXYNCP.webp",
+        "cor": "#E5DEC6",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P37FRV2G0H3MS6CVKQMHB3.webp",
+          "midia/storage-produtos-informacoes-01K5P37FRY3RFGJGWYF9KB4PH7.webp",
+          "midia/storage-produtos-informacoes-01K5P37FRZ6WSYK169XCMHNQ31.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P37FRN0NXZEH84KA7DJTC8.webp",
+          "midia/storage-produtos-particulas-01K5P37FRR3F2TR1M27BDMB8JJ.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P37FRBXVDCV1ECZMFRBDY3.png"
+      },
+      {
+        "nome": "Gelato Pistache Mini",
+        "foto": "midia/storage-produtos-01KCKGAW0263974FBHQ9MDYXS1.webp",
+        "cor": "#C0D98A",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KCKGAW0ESRSBRYMYHPBJGBNE.webp",
+          "midia/storage-produtos-informacoes-01KCKGAW0HY331NV2X328MNPTF.webp",
+          "midia/storage-produtos-informacoes-01KCKGAW0K09DTCCHRV92193MY.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01KCKJF64AZCPKCE173VJN6ZX6.webp",
+          "midia/storage-produtos-particulas-01KCKJF64EK79JZTEHKYP61V79.webp",
+          "midia/storage-produtos-particulas-01KCKJF64KSPE6ETZ8GD0DJ6GQ.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01M0818QQBXRAERAPEPE937T2E.png"
+      },
+      {
+        "nome": "Frutas Vermelhas Mini",
+        "foto": "midia/storage-produtos-01KXE9T57S5N0VN4HAGNV9KHG3.webp",
+        "cor": "#dd4667",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KXEDQRYA9CNWYW4ZKTWNW4JX.webp",
+          "midia/storage-produtos-informacoes-01KXEDQRYCXCS5W4KJ8SDTMZMJ.webp",
+          "midia/storage-produtos-informacoes-01KXEDQRYDCC1K82MB46EZ8SEX.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01KXE9T57XCPWW7336QR3TV929.webp",
+          "midia/storage-produtos-particulas-01KXE9T57ZT09E2240V75G5ASD.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01M0818K7KPM0XV3TW41B76Y9T.png"
+      }
+    ]
+  },
+  {
+    "slug": "acai",
+    "nome": "Açaí",
+    "titulo": "Açaí",
+    "fonte": "https://www.dielo.com.br/produtos/acai",
+    "cor": "#4c147f",
+    "capa": "midia/storage-categories-produtos-capas-01K5KP6KT5J9C4HHC0GBV3N8Y4.webp",
+    "camadas": [
+      "midia/storage-categories-01KXZR8YM09THWARXFJBKTRS9T.webp",
+      "midia/storage-particulas-01K5CFRKTE3ZF2RYWY7PT8CBNR.webp",
+      "midia/storage-particulas-01K5CFRKTGFFVVQG441AX39SK5.webp",
+      "midia/storage-particulas-01K5CFRKTKKWB52WMP43HK39ED.webp"
+    ],
+    "itens": [
+      {
+        "nome": "Pote 190 g Creme de Açaí Kids",
+        "foto": "midia/storage-produtos-01K5P7PE8PHFX2CF7DWY4M9YMZ.webp",
+        "cor": "#F69097",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KB5AW9PXHBJCEP650PXEKJMZ.webp",
+          "midia/storage-produtos-informacoes-01KB5AW9Q1AHJ9X2EE3G8G8YHM.webp",
+          "midia/storage-produtos-informacoes-01KB5AW9Q3ZR6HEAMWGF29WQBM.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P7PEB511AMBDDEAWS8D1NX.webp",
+          "midia/storage-produtos-particulas-01K5P7PEB96ZJMVVWPAVG3C170.webp",
+          "midia/storage-produtos-particulas-01K5P7PEBBQV1G8DGT5RQA66FD.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P7PE8T5Y2AKMTZKKJPWMHM.png"
+      },
+      {
+        "nome": "Pote 190 g Creme de Açaí com Leite em Pó",
+        "foto": "midia/storage-produtos-01K5P85ESM98EB82XVVA7YG11M.webp",
+        "cor": "#46CBEF",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P85EV5766W51QCP9HMP248.webp",
+          "midia/storage-produtos-informacoes-01K5P85EV9WZSBSY4H37S5AZX8.webp",
+          "midia/storage-produtos-informacoes-01K5P85EVAR61BX81YAFCDZW28.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P85ETSPARBMS27Q7FF29XV.webp",
+          "midia/storage-produtos-particulas-01K5P85EV0E653A24CS5SDZNCP.webp",
+          "midia/storage-produtos-particulas-01K5P85EV3S8WMW2DGFMZW0S4Z.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P85ESVEWT4PB55ZXFWJXA0.png"
+      },
+      {
+        "nome": "Pote 190 g Creme de Açaí com Granola",
+        "foto": "midia/storage-produtos-01K5P8DGSD5PW4CNPEAWMJK1K8.webp",
+        "cor": "#60D74A",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P8DGVN6ZWTQG1M8TC98Y9T.webp",
+          "midia/storage-produtos-informacoes-01K5P8DGVRHCC11Z9J4R3K3RX2.webp",
+          "midia/storage-produtos-informacoes-01K5P8DGVTQSV473J0C557V94V.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P8DGVDAS38B6A8SJFFD4TQ.webp",
+          "midia/storage-produtos-particulas-01K5P8DGVH79GA6AKJ8G18T7AK.webp",
+          "midia/storage-produtos-particulas-01K5P8DGVKATFBGM5WY6XAK954.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P8DGSJWCGCNCPRCZEK03T0.png"
+      },
+      {
+        "nome": "Açaí com Leitinho Mini",
+        "foto": "midia/storage-produtos-01K5P8MJVCHYVHMY7H805A1C58.webp",
+        "cor": "#713CA9",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P8MJW4QZSGS6TYYN985WY5.webp",
+          "midia/storage-produtos-informacoes-01K5P8MJW6FMS1G5FP7CKJ5FCT.webp",
+          "midia/storage-produtos-informacoes-01K5P8MJW77Z468ZCGJ51WXYK1.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P8MJVV2YXQC2BT6SF8F7BR.webp",
+          "midia/storage-produtos-particulas-01K5P8MJVYR1SSMQDVS392XRYY.webp",
+          "midia/storage-produtos-particulas-01K5P8MJW0C2FR65TKAATS1PRR.webp",
+          "midia/storage-produtos-particulas-01K5P8MJW15T0NVYPYQ3Q1T3T4.webp",
+          "midia/storage-produtos-particulas-01K5P8MJW26GKEEGMDB9CN50Z0.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P8MJVKW8YK5TB3BHX4QB1E.png"
+      },
+      {
+        "nome": "Picolé Açaí com Leitinho",
+        "foto": "midia/storage-produtos-01K5P8T9D1T9KR63QJP7896YZV.webp",
+        "cor": "#8139c9",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P8T9DGJ9ZG3QMGK33ZME00.webp",
+          "midia/storage-produtos-informacoes-01K5P8T9DHV10ZXZCCV8TYDP4A.webp",
+          "midia/storage-produtos-informacoes-01K5P8T9DJRGW69HT0T8QA6QNP.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P8T9D8B4X33JF93D7KTEX6.webp",
+          "midia/storage-produtos-particulas-01K5P8T9DAHRFKEFM0F0SJE5KC.webp",
+          "midia/storage-produtos-particulas-01K5P8T9DC4PM2QE1QM01N8DFJ.webp",
+          "midia/storage-produtos-particulas-01K5P8T9DE7Q75G5RGT04EBB63.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P8T9D5EZJGZ2Y6M02FNV97.png"
+      },
+      {
+        "nome": "Pote 350 ml Creme de Açaí com Leitinho",
+        "foto": "midia/storage-produtos-01K5P8ZSK55AEJX6TAFYXEQM7R.webp",
+        "cor": "#E2DAA6",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P8ZSM9E3QD42MRX4QT3TJ8.webp",
+          "midia/storage-produtos-informacoes-01K5P8ZSMFJD75SRD31VQ26KCR.webp",
+          "midia/storage-produtos-informacoes-01K751WB37QTCHMD2GTMJJP99K.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P8ZSKXQ5MRXQ1TM785NHVS.webp",
+          "midia/storage-produtos-particulas-01K5P8ZSM43Z9FH2VJ6F1YD8ZN.webp",
+          "midia/storage-produtos-particulas-01K5P8ZSM6KSE0W13B1BRG1PWK.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P8ZSKB09H5CJMF1V69CYKY.png"
+      },
+      {
+        "nome": "Pote 1 L Creme de Açaí com Leitinho",
+        "foto": "midia/storage-produtos-01K5P95FYATPXTFX4SZT3035RB.webp",
+        "cor": "#BA83EE",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P95FZ0PWMZ98MQZRJ0VAEY.webp",
+          "midia/storage-produtos-informacoes-01K5P95FZ3MEBJT7T6Y97W8TRG.webp",
+          "midia/storage-produtos-informacoes-01K5P95FZ5MXY3874DT5VYE724.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P95FYQCRW8GHXTD55DA3KN.webp",
+          "midia/storage-produtos-particulas-01K5P95FYTEJYCDYPSWSDBVJJK.webp",
+          "midia/storage-produtos-particulas-01K5P95FYWNMFEF7GAQ115FF4Y.webp",
+          "midia/storage-produtos-particulas-01K5P95FYYHHEW478G910V3303.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P95FYEWNE49Q4EGK1P9A7F.png"
+      },
+      {
+        "nome": "Pote 1 L Creme de Açaí",
+        "foto": "midia/storage-produtos-01K5P9CHWSGE02GX87Q8QF3ASN.webp",
+        "cor": "#67CA48",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P9CHY1MSJWRNNR4NCG9VPW.webp",
+          "midia/storage-produtos-informacoes-01K5P9CHY4KC4GX29MFMY2DY5M.webp",
+          "midia/storage-produtos-informacoes-01K75207DZQSBWW32A2GC3MVSY.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P9CHXKE3GS5DGP1QH09KG1.webp",
+          "midia/storage-produtos-particulas-01K5P9CHXT6QSTT3HA8VEW6HSP.webp",
+          "midia/storage-produtos-particulas-01K5P9CHXZ3TFPCN2VPH6RGXQ3.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P9CHWXBGHRBZKK5MCS7QCE.png"
+      },
+      {
+        "nome": "Pote 2 L Creme de Açaí",
+        "foto": "midia/storage-produtos-01KY80C6V4SMV5RRXM8V7G47CT.webp",
+        "cor": "#5F3188",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P9GK75YTNM49W42BPCCH6K.webp",
+          "midia/storage-produtos-informacoes-01K5P9GK77M2V4833HGDZC4V70.webp",
+          "midia/storage-produtos-informacoes-01K5P9GK78BHWM044YH5R82ZAP.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P9GK6XDQMM7PJBDYJN66V1.webp",
+          "midia/storage-produtos-particulas-01K5P9GK70F8JB7FNWE4KJD9DT.webp",
+          "midia/storage-produtos-particulas-01K5P9GK713RENT1FDM1752Q9E.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01KY80C6V8X6ZM3YAQTNZ5WA3R.png"
+      },
+      {
+        "nome": "Balde 3,6 L Creme de Açaí",
+        "foto": "midia/storage-produtos-01K5P9Q1P5A8DS8MYWQJZHE2QG.webp",
+        "cor": "#773181",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KB5AXRYJDJ07TKPF67SNQE3H.webp",
+          "midia/storage-produtos-informacoes-01KB5AXRYPANDVF1PHPA55EYVK.webp",
+          "midia/storage-produtos-informacoes-01KB5AXRYWBX1MSWPBDMDXMPGM.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P9Q1PC21R6BSFG5S3ZXFF9.webp",
+          "midia/storage-produtos-particulas-01K5P9Q1PGB0SXMH5G2XFW491Y.webp",
+          "midia/storage-produtos-particulas-01K5P9Q1PJ6DM7GVV550C77CE2.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P9Q1P9A89G928J0995PMMF.png"
+      },
+      {
+        "nome": "Balde 3,6 L Creme de Açaí Premium",
+        "foto": "midia/storage-produtos-01K5P9V5M31TV925CMNGVZ307P.webp",
+        "cor": "#3C1743",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KB5AZ5F5D1YPJ7ASCWG80NQN.webp",
+          "midia/storage-produtos-informacoes-01KB5AZ5F8M7T9QTVCT1H9XH4C.webp",
+          "midia/storage-produtos-informacoes-01KB5AZ5FA2H2YM84G5ANH3JBW.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P9V5MK2QEZQ669BBVXN3A2.webp",
+          "midia/storage-produtos-particulas-01K5P9V5MR74FDCP3HD76W69JP.webp",
+          "midia/storage-produtos-particulas-01K5P9V5MVQPVW6WR2Y0N2X2WC.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P9V5M9DJH9KNCYT93YB59E.png"
+      },
+      {
+        "nome": "Caixa 10 L Creme de Açaí Premium",
+        "foto": "midia/storage-produtos-01K5P9ZMGR36WAMB3MX5VPDFY3.webp",
+        "cor": "#8958BF",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KB5E5N6RP88169038A954G17.webp",
+          "midia/storage-produtos-informacoes-01KB5E5N6VEEWMJHTH3XX252X3.webp",
+          "midia/storage-produtos-informacoes-01KB5E5N6X1GWQ84KCAWQC4S29.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P9ZMHEKYM80NVMZ0TMGMB1.webp",
+          "midia/storage-produtos-particulas-01K5P9ZMHGPDVW9F2W619VKXVF.webp",
+          "midia/storage-produtos-particulas-01K5P9ZMHHMNJR3RNYWWFT0X2E.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P9ZMGWFZ6YP7KS5Z1P34CA.png"
+      },
+      {
+        "nome": "Pote 193 g Açaí com Proteína",
+        "foto": "midia/storage-produtos-01KXEA3QX1P2K50AVPSN4JC6VQ.webp",
+        "cor": "#4c147f",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KXEDRW49CBNY13QR6CQMPJHK.webp",
+          "midia/storage-produtos-informacoes-01KXEDRW4B21V1DQNAAMYEF17G.webp",
+          "midia/storage-produtos-informacoes-01KXEDRW4C9K8FR8C27P9QP610.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01KXEA3QX60H2M3YFZAF1QAV4H.webp",
+          "midia/storage-produtos-particulas-01KXEA3QX8RPXAEXH4AZQBXF20.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01M08163ZS1KMNBHVS473WFJQW.png"
+      }
+    ]
+  },
+  {
+    "slug": "gelato",
+    "nome": "Gelato",
+    "titulo": "Gelatos",
+    "fonte": "https://www.dielo.com.br/produtos/gelato",
+    "cor": "#E1B673",
+    "capa": "midia/storage-categories-produtos-capas-01K5KPBBM9Q8G1H24DDWYQ8Z2V.webp",
+    "camadas": [
+      "midia/storage-categories-01K5YGWF5RMQZT7M10GVZJ0E75.webp",
+      "midia/storage-particulas-01K5CGM3818HV02GRQGGWPNB4E.webp",
+      "midia/storage-particulas-01K5CGM3841YK4DFEQJ5SJ33YZ.webp",
+      "midia/storage-particulas-01K5CGM387NKCYGTS6Q7TZVFQ9.webp"
+    ],
+    "itens": [
+      {
+        "nome": "Gelato Avelã",
+        "foto": "midia/storage-produtos-01K5M5CCKQD9XGJRYY7PRVRB2W.webp",
+        "cor": "#937064",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5M5CCN8V28GY8AH4AZGQE61.webp",
+          "midia/storage-produtos-informacoes-01K5M5CCNQJJTGEA7QFP8C7857.webp",
+          "midia/storage-produtos-informacoes-01K5M5CCNSBFY6J8FC658HEFHJ.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5M5CCMVXHKVWHFA15DRJZN6.webp",
+          "midia/storage-produtos-particulas-01K5YHV2ZCSQZ9A5XP5T3X30V1.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5M5CCM4NSW75CR37JAP5HD4.png"
+      },
+      {
+        "nome": "Gelato Coco",
+        "foto": "midia/storage-produtos-01K5M7XJNRYPTV7XP1JE23JF2A.webp",
+        "cor": "#B3202B",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5M7XJPCGG6JHDRJMFBXF93A.webp",
+          "midia/storage-produtos-informacoes-01K5M7XJPFAKQ2EE6VN5QDKWYK.webp",
+          "midia/storage-produtos-informacoes-01K5M7XJPGAV0EAA0MP2CGJMNJ.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5M7XJP5RYB5FCGXCK3YJBGW.webp",
+          "midia/storage-produtos-particulas-01K5M7XJP7ZG8HCNNZN6Y09SHD.webp",
+          "midia/storage-produtos-particulas-01K5M7XJP9SPS0M529GXH7PX9G.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5M7XJNYG3MPWF0VZKMK4NWH.png"
+      },
+      {
+        "nome": "Gelato Pistache",
+        "foto": "midia/storage-produtos-01K5M8B5J7992H2SPCMFGVQMZR.webp",
+        "cor": "#95CF95",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5M8H66CWJTMM4GMXC0036QT.webp",
+          "midia/storage-produtos-informacoes-01K5M8H66QV35TSJ5AHY3HCN3Z.webp",
+          "midia/storage-produtos-informacoes-01K5M8H66Z0B9M5BVVVVQK9D19.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5M8B5JNA3P13X3FN2SPW1B8.webp",
+          "midia/storage-produtos-particulas-01K5M8B5JRMABHWA9T033R6E1R.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5M8B5JEE40KG41EBA10CJWX.png"
+      }
+    ]
+  },
+  {
+    "slug": "dimaxi",
+    "nome": "DiMaxi",
+    "titulo": "DiMaxi",
+    "fonte": "https://www.dielo.com.br/produtos/dimaxi",
+    "cor": "#20C1CF",
+    "capa": "midia/storage-categories-produtos-capas-01K5KMXN61TXK6PDE7BKZHRT6Z.webp",
+    "camadas": [
+      "midia/storage-categories-01K5CJJA4223KVQNW16Y4YQJ7A.webp",
+      "midia/storage-particulas-01K5CJJA48414832ECNRZP33S9.webp",
+      "midia/storage-particulas-01K5CJJA4A34KWQ4VB9DQ6KJRP.webp",
+      "midia/storage-particulas-01K5CJJA4CE53KDR00WRV0JB2E.webp",
+      "midia/storage-particulas-01K5CJJA4ESKNQ9X3VJGVTJ20V.webp"
+    ],
+    "itens": [
+      {
+        "nome": "DiMaxi Cookies",
+        "foto": "midia/storage-produtos-01K5M8Q8MHV40FF0HJ658XTHXS.webp",
+        "cor": "#20C2CF",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5M8Q8NSJGHYHMBGEQBYJ5SS.webp",
+          "midia/storage-produtos-informacoes-01K5M8Q8NVB0XNYSMDQSQF3YMJ.webp",
+          "midia/storage-produtos-informacoes-01K5M8Q8NWBQZKP90DW5CN7FM3.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5M8Q8NHG4SE93PK7MYMVCJ4.webp",
+          "midia/storage-produtos-particulas-01K5M8Q8NNYHHR8XT9H4P7V2W7.webp",
+          "midia/storage-produtos-particulas-01K5M8Q8NP21BCTZ6YCBKZKJCJ.webp",
+          "midia/storage-produtos-particulas-01K5M8Q8NQQ3HPP29DMERP0G0X.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5M8Q8MNRY97WBBASERTK2YV.png"
+      },
+      {
+        "nome": "DiMaxi Marta Rocha",
+        "foto": "midia/storage-produtos-01K5MA2B0R32GQ73W5ZXVHCZA1.webp",
+        "cor": "#77412E",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MA2B27CEQ5P5QYC3D8Q98H.webp",
+          "midia/storage-produtos-informacoes-01K5MA2B29T1KE7X9HX20MVGYV.webp",
+          "midia/storage-produtos-informacoes-01K5MA2B2A978R71TPZM0965Y9.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MA2B20A1ZMEPGEJGNVWNRW.webp",
+          "midia/storage-produtos-particulas-01K5MA2B24EB43P9RHZF5NRHEX.webp",
+          "midia/storage-produtos-particulas-01K5MA2B25YKYZX9H9P7ZWNRS5.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MA2B0XE270AW7SF5SEBPHG.png"
+      },
+      {
+        "nome": "DiMaxi Bianco",
+        "foto": "midia/storage-produtos-01K5MAE0DJXKS47RSMM4DDDX2T.webp",
+        "cor": "#064582",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MAE0EHCF9QW5AEGHTC6GHZ.webp",
+          "midia/storage-produtos-informacoes-01K5MAE0EMS0S0S9VMEP1BFCHG.webp",
+          "midia/storage-produtos-informacoes-01K5MAE0ENGAS0AJZW0MJMBFSQ.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MAE0EDBHG7NHAF75HKS6TW.webp",
+          "midia/storage-produtos-particulas-01K5MAE0EGQJTSPGD9RK93G04F.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MAE0DPFKN7QFC1WT7KH6D0.png"
+      },
+      {
+        "nome": "DiMaxi Black",
+        "foto": "midia/storage-produtos-01K5MAKHF56QZXGTA6A2XQDECM.webp",
+        "cor": "#DBAC54",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MAKHGCN47CMYNHV0136DGE.webp",
+          "midia/storage-produtos-informacoes-01K5MAKHGFN4BS069W9R6V20YS.webp",
+          "midia/storage-produtos-informacoes-01K5MAKHGH72QD5WSPE8EXMZDE.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MAKHG5WDE0M916VAYEGQD6.webp",
+          "midia/storage-produtos-particulas-01K5MAKHGAP9REGRNNV99JY3N6.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MAKHF9T9CB6JKD5NMH6V0Y.png"
+      }
+    ]
+  },
+  {
+    "slug": "recheados",
+    "nome": "Recheados",
+    "titulo": "Recheados",
+    "fonte": "https://www.dielo.com.br/produtos/recheados",
+    "cor": "#D56050",
+    "capa": "midia/storage-categories-produtos-capas-01K5KPJKGSZVWEXPZQFPB4E161.webp",
+    "camadas": [
+      "midia/storage-categories-01K5CKZ0PYF1BJ4MYWE3DP4EM4.webp",
+      "midia/storage-particulas-01K5CKZ0Q3GN2XK12ST1YZPMZ7.webp",
+      "midia/storage-particulas-01K5CKZ0Q6Z12KYPGGHJRCPTX1.webp",
+      "midia/storage-particulas-01K5CKZ0Q96WG60CJD2KCJD2EJ.webp"
+    ],
+    "itens": [
+      {
+        "nome": "Recheado Morango com Leite Condensado",
+        "foto": "midia/storage-produtos-01K5MBQ6T8WEQ5F9Z9KTS4XHV6.webp",
+        "cor": "#D56050",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MBQ6WNCXTD8H4JDXBPFRR5.webp",
+          "midia/storage-produtos-informacoes-01K5MBQ6WQ9JWC8JWQFYAMS2MY.webp",
+          "midia/storage-produtos-informacoes-01K5MBQ6WRXHYXJPRANBAPF9RH.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MBQ6WATHJT7W3SPS6Q0JSB.webp",
+          "midia/storage-produtos-particulas-01K5MBQ6WK37PK1XQ685N3R417.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MBQ6THJ9PJ1XBRAB2Z60EX.png"
+      },
+      {
+        "nome": "Recheado Leitinho com Creme de Avelã",
+        "foto": "midia/storage-produtos-01K5MBY617AHX1GG9VNKRTTR5B.webp",
+        "cor": "#7B674A",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MBY6391AZE5WCR89NTTQNV.webp",
+          "midia/storage-produtos-informacoes-01K5MBY63CBBZ13SBJPRT3YHEH.webp",
+          "midia/storage-produtos-informacoes-01K5MBY63DT24BQJDPKM2V80GT.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MBY6310RSNEE9T5KKBG99Z.webp",
+          "midia/storage-produtos-particulas-01K5MBY637ZBAKNX8A3P9SP95Z.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MBY61K1F6XY6DCXC9QQCP7.png"
+      },
+      {
+        "nome": "Recheado Coco",
+        "foto": "midia/storage-produtos-01K5MC6Q36EXT3XR5RB0QC5K6S.webp",
+        "cor": "#67472E",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MC6Q4QAEFKAFMK6A5MCAPA.webp",
+          "midia/storage-produtos-informacoes-01K5MC6Q4TKSST67MXPFMBRN11.webp",
+          "midia/storage-produtos-informacoes-01K5MC6Q4V09HJCCDRV329V2M9.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MC6Q4J5FGYF5VJKPVDTA4C.webp",
+          "midia/storage-produtos-particulas-01K5MC6Q4N5C9X6MRYZ8Q46AF8.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MC6Q3C7RDZHYK6JWGJMJ32.png"
+      },
+      {
+        "nome": "Recheado Maracujá",
+        "foto": "midia/storage-produtos-01K5MCEQT5VRP85SYH8XM9Q57Z.webp",
+        "cor": "#F3C400",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MCEQVHXHYKTMF6ZFPAS36A.webp",
+          "midia/storage-produtos-informacoes-01K5MCEQVKS9FCMR4STCWW68K2.webp",
+          "midia/storage-produtos-informacoes-01K5MCEQVM43MEN3DAANJF9QD4.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MCEQV91V7RS1X54NTVMGRM.webp",
+          "midia/storage-produtos-particulas-01K5MCEQVFVF6WG9NGSD2VD020.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MCEQT8FSR5DP183FEWMCMK.png"
+      }
+    ]
+  },
+  {
+    "slug": "kids",
+    "nome": "Kids",
+    "titulo": "Kids",
+    "fonte": "https://www.dielo.com.br/produtos/kids",
+    "cor": "#38682c",
+    "capa": "midia/storage-categories-produtos-capas-01K5KMKB4MTC3VREMTMVK7G19M.webp",
+    "camadas": [
+      "midia/storage-categories-01KXZQQ0JXSEVCGCGGGVVKFEF1.webp",
+      "midia/storage-particulas-01KXZQQ0K1RH9HN6E91KFAPHED.webp",
+      "midia/storage-particulas-01KXZQQ0K29KBVRN0JHY69NCE3.webp",
+      "midia/storage-particulas-01KXZQQ0K3SHX95NSWP7MNQQST.webp"
+    ],
+    "itens": [
+      {
+        "nome": "Picolé Blue Star",
+        "foto": "midia/storage-produtos-01K5KQ8AWX7VC8Y9CMH64AD883.webp",
+        "cor": "#72DDFF",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5KQ8AXE7NV4QTASZVPSCCRW.webp",
+          "midia/storage-produtos-informacoes-01K5KQ8AXGR3GAA8T8K0VBZRFS.webp",
+          "midia/storage-produtos-informacoes-01K5KQ8AXKW0JKBAJTVT2H62P2.webp"
+        ],
+        "particulas": [],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5KQ8AX13CSD1AS03666HWMD.png"
+      },
+      {
+        "nome": "Picolé DiFruty",
+        "foto": "midia/storage-produtos-01K5KQCFSDQM1VDM66D3W07KFJ.webp",
+        "cor": "#FF8888",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KB5E70GYSPTZBXA13JZV5779.webp",
+          "midia/storage-produtos-informacoes-01KB5E70H0F7VWSC6MTBJCARBV.webp",
+          "midia/storage-produtos-informacoes-01KB5E70H2WX9T60VDYS6EHDG0.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5KQCFSQ5SM374P6X62HWXX7.webp",
+          "midia/storage-produtos-particulas-01K5KQCFSTEYQW51V1GNYYQMNY.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5KQCFSJHMGPHC24FEYEEQSB.png"
+      },
+      {
+        "nome": "Picolé Amorzito",
+        "foto": "midia/storage-produtos-01K5KQJCWBYCE2NDYTPKWPDXTT.webp",
+        "cor": "#FFB7C0",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5KQJCX0373H84AP6PP8MQX3.webp",
+          "midia/storage-produtos-informacoes-01K5KQJCXC9J1V8W87NV7PGVHN.webp",
+          "midia/storage-produtos-informacoes-01K5KQJCXEEVRDC7PD3278CMW8.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5KQJCWS9WVX3A4KD9J0C1MZ.webp",
+          "midia/storage-produtos-particulas-01K5KQJCWW7F1FH7Z8KZT73YJA.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5KQJCWFF8PCG3E05CWHSQ2A.png"
+      },
+      {
+        "nome": "Picolé Unicórnio",
+        "foto": "midia/storage-produtos-01K5KQPNPVXNGDJC72VGZ8AEMF.webp",
+        "cor": "#52348C",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5KQPNQ9HNW0QWQBXSW1ZF8G.webp",
+          "midia/storage-produtos-informacoes-01K5KQPNQAF5HYSCVKXEEJCTEW.webp",
+          "midia/storage-produtos-informacoes-01K5KQPNQC6C0QCX13RT2FR7ZR.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5KQPNQ5VP7EKR1S4M2F8DA3.webp",
+          "midia/storage-produtos-particulas-01K5KQPNQ7724W0QM6KH33CY65.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5KQPNPYF5NBPPM5533GPPW2.png"
+      },
+      {
+        "nome": "Tutti Frutti",
+        "foto": "midia/storage-produtos-01K5KQSRERG464DRBH3A5DN44J.webp",
+        "cor": "#FF92CD",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5KQSREZRMR7MDF8WBWSVJKT.webp",
+          "midia/storage-produtos-informacoes-01K5KQSRF1SFE6FKRDBW1CK4XM.webp",
+          "midia/storage-produtos-informacoes-01K5KQSRF2KRQ3GQ6SDB7RTA79.webp"
+        ],
+        "particulas": [],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5KQSREWBC13D4YC3VRX0AF1.png"
+      },
+      {
+        "nome": "DiFruty Azedinho",
+        "foto": "midia/storage-produtos-01KXE9KQ95ENAEE39BRN8H7MCX.webp",
+        "cor": "#38682c",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KXEDPKM71X5BE0NNZ7MCWNZJ.webp",
+          "midia/storage-produtos-informacoes-01KXEDPKM9CJTZ60C91SYY1GJJ.webp",
+          "midia/storage-produtos-informacoes-01KXEDPKMAP29HGC0EPTA9652A.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01KXE9KQ9J6C7NT6FNT8J6682X.webp",
+          "midia/storage-produtos-particulas-01KXE9KQ9K7TQZVMNCJP6WX1RC.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01M0819Y12VF418BWVTQPZYDP2.png"
+      }
+    ]
+  },
+  {
+    "slug": "dicreme",
+    "nome": "DiCreme",
+    "titulo": "DiCreme",
+    "fonte": "https://www.dielo.com.br/produtos/dicreme",
+    "cor": "#0472AE",
+    "capa": "midia/storage-categories-produtos-capas-01K5KPJ5VJ1MT7JWACCD6JWQCQ.webp",
+    "camadas": [
+      "midia/storage-categories-01K5CMNR3VXFP3NND064XFFBDC.webp",
+      "midia/storage-particulas-01K5CMNR40S23WEWMBSQZ6JB63.webp",
+      "midia/storage-particulas-01K5CMNR4293XZ5KBK5XVD8VC9.webp",
+      "midia/storage-particulas-01K5CMNR45S7XWFNRJ98V5CG18.webp",
+      "midia/storage-particulas-01K5CMNR462TYQ6MTSMN9NWYD0.webp",
+      "midia/storage-particulas-01K5CMNR488063C1MXPEYHVWSR.webp"
+    ],
+    "itens": [
+      {
+        "nome": "DiCreme Nata",
+        "foto": "midia/storage-produtos-01K5MCS62C3RST833EWZYGEGJY.webp",
+        "cor": "#0472AE",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MCS62WEA9XJ97WMP9NYJ9P.webp",
+          "midia/storage-produtos-informacoes-01K5MCS631H0NKR4VSCT7D9WV9.webp",
+          "midia/storage-produtos-informacoes-01K5MCS6333KCVZJV8HE524GTY.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MCS62Q0GMEN7B5VZAW4KG3.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MCS62GYTHR0KET4DQ37WGQ.png"
+      },
+      {
+        "nome": "DiCreme Milho",
+        "foto": "midia/storage-produtos-01K5MCXP9N59NWZF7F02RFV6BX.webp",
+        "cor": "#FFFB94",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MCXPA35FFYBTKKDEZMPG9V.webp",
+          "midia/storage-produtos-informacoes-01K5MCXPA611TM0MCG0K6ZC86Z.webp",
+          "midia/storage-produtos-informacoes-01K5MCXPA88TE4EVKRRQ6VTKG1.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MCXP9Z76JAZF604EHGH3E3.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MCXP9T25T73NP1JRJB2C30.png"
+      },
+      {
+        "nome": "DiCreme Chocolate",
+        "foto": "midia/storage-produtos-01K5MD5YS4WYFAHFATDP7AAB7R.webp",
+        "cor": "#743E2A",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MD5YSJGBPYEEHSXMFDANMY.webp",
+          "midia/storage-produtos-informacoes-01K5MD5YSM8BVB1NY5YVM3Z2EK.webp",
+          "midia/storage-produtos-informacoes-01K5MD5YSN2RQZ863CKXF98D4Z.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MD5YSDSFGMNYJHRWEJE07E.webp",
+          "midia/storage-produtos-particulas-01K5MD5YSFGA1P1Z2QEGYRAXWA.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MD5YS8SWXCSQCK80C1CDVW.png"
+      }
+    ]
+  },
+  {
+    "slug": "difruta",
+    "nome": "DiFruta",
+    "titulo": "DiFruta",
+    "fonte": "https://www.dielo.com.br/produtos/difruta",
+    "cor": "#e69b10",
+    "capa": "midia/storage-categories-produtos-capas-01K5KN6CHFFFCCA3QRMK9YVXMN.webp",
+    "camadas": [
+      "midia/storage-categories-01KXZR1PJYWWRQV4YJ3XFES33X.webp",
+      "midia/storage-particulas-01KXZR1PK1DGC47QCHGJSB19ZR.webp",
+      "midia/storage-particulas-01KXZR1PK3ZQJBVK41BQ1MA74A.webp",
+      "midia/storage-particulas-01KXZR1PK567PYSJ3F2DER72VD.webp"
+    ],
+    "itens": [
+      {
+        "nome": "DiFruta Morango Zero",
+        "foto": "midia/storage-produtos-01KY2DA7FV2TCBJSEPAAX0SM02.webp",
+        "cor": "#D56050",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MDEGSX85BM9SCJAFQHT9D1.webp",
+          "midia/storage-produtos-informacoes-01K5MDEGTB23X1V5Z48EGZ6DB8.webp",
+          "midia/storage-produtos-informacoes-01K5MDEGTCKYDWAW9VZF9Q3K2Q.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MDEGS21ZV458C5AWKVE0HT.webp",
+          "midia/storage-produtos-particulas-01K5MDEGST18YQ7JFQKZN9Q7AB.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01KY2DA7FZEN8ZQMJ99SJQFY28.png"
+      },
+      {
+        "nome": "DiFruta Limão",
+        "foto": "midia/storage-produtos-01K5MDPBD9YTGHTQS7CJVD01K7.webp",
+        "cor": "#6FB869",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MDPBDWQ44XYVE4PWJNYHD7.webp",
+          "midia/storage-produtos-informacoes-01K5MDPBE0WHWZXHB3ABTR8NX6.webp",
+          "midia/storage-produtos-informacoes-01K5MDPBE1T6V1X003T9Y4W03G.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MDPBDMVV8J3B44RF1W33SK.webp",
+          "midia/storage-produtos-particulas-01K5MDPBDR76H7AK0SPBHHV4FK.webp",
+          "midia/storage-produtos-particulas-01K5MDPBDTYV06Q0P5N7NYYP15.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MDPBDFTR9E7Q2BS5G49PHG.png"
+      },
+      {
+        "nome": "DiFruta Uva",
+        "foto": "midia/storage-produtos-01K5MDTBVNYHJEQCRMSKAMHYV5.webp",
+        "cor": "#9A2151",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MDTBW4MQ7JY1HJEQJ9AA0G.webp",
+          "midia/storage-produtos-informacoes-01K5MDTBW88GRQNREQCH6BQAT0.webp",
+          "midia/storage-produtos-informacoes-01K5MDTBWAGGHTZ170VANKEPJ9.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MDTBVZ68NAXXXMQ1KCY6B1.webp",
+          "midia/storage-produtos-particulas-01K5MDTBW2PTYS0248HN4P5EPB.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MDTBVR9GA37SKSWS8HF8BZ.png"
+      },
+      {
+        "nome": "DiFruta Abacaxi",
+        "foto": "midia/storage-produtos-01K5MDZ1MB6GMANB0XVEY5ESRQ.webp",
+        "cor": "#FAE156",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MDZ1NZCX73SPGQ2XZ7D42W.webp",
+          "midia/storage-produtos-informacoes-01K5MDZ1P7MKBXJC0BYS4MX44A.webp",
+          "midia/storage-produtos-informacoes-01K5MDZ1P9QEJ798KPGPQ9KKEV.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MDZ1NHAMQSS889SH3APGZX.webp",
+          "midia/storage-produtos-particulas-01K5MDZ1NQREKSZHJ57D8CBZGX.webp",
+          "midia/storage-produtos-particulas-01K5MDZ1NVA3Y4FDBD7PFYTBP5.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MDZ1N66EB2AX44NAWPF9CM.png"
+      },
+      {
+        "nome": "DiFruta Maracujá e Manga",
+        "foto": "midia/storage-produtos-01KXE94TVNXKDHA7D50QACJ2T1.webp",
+        "cor": "#e69b10",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KXEDNJKRQQZZ39641H489TTE.webp",
+          "midia/storage-produtos-informacoes-01KXEDNJKTT44P5MMG13DK58SX.webp",
+          "midia/storage-produtos-informacoes-01KXEDNJKWRCVJYBC2R0DTR0GJ.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01KXE94TVT2VHWY3MYT76HX339.webp",
+          "midia/storage-produtos-particulas-01KXE94TVSAS426WJBC0GRPDMA.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01M081B817DGQ9GY1WKD0T9EY0.png"
+      }
+    ]
+  },
+  {
+    "slug": "picoles-especiais",
+    "nome": "Picolés Especiais",
+    "titulo": "Picolés Especiais",
+    "fonte": "https://www.dielo.com.br/produtos/picoles-especiais",
+    "cor": "#704828",
+    "capa": "midia/storage-categories-produtos-capas-01K7SGG35KRX1N15F6DHG475DC.webp",
+    "camadas": [
+      "midia/storage-categories-01K5CNB2NK423TXBGRBF33GEP0.webp",
+      "midia/storage-particulas-01K5CNB2NR580BN6YD3JE29JF8.webp",
+      "midia/storage-particulas-01K5CNB2NW4HG62SS2Z2G9XXS1.webp",
+      "midia/storage-particulas-01K5CNB2NY9V7DSKS3W2N45PE3.webp",
+      "midia/storage-particulas-01K5CNB2P0H8VKF7T3HDYC99X9.webp"
+    ],
+    "itens": [
+      {
+        "nome": "Chocomenta",
+        "foto": "midia/storage-produtos-01K5MEN62D46HDY345WXSFS66A.webp",
+        "cor": "#704828",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MEN63DGBFXY34TRR7CH66X.webp",
+          "midia/storage-produtos-informacoes-01K5MEN63JHW51K0QM5EKAADW9.webp",
+          "midia/storage-produtos-informacoes-01K5MEN63KYK9EC8W1KC1XGC9W.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MEN62XXDHK1R8NDYET6RJR.webp",
+          "midia/storage-produtos-particulas-01K5MEN638RB7XTRMT6KRTE1KC.webp",
+          "midia/storage-produtos-particulas-01K5MEN63ANQH9WQYGE75D0M7A.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MEN62K6ZBSRJBB7BQG58EA.png"
+      },
+      {
+        "nome": "Clássico",
+        "foto": "midia/storage-produtos-01K5MES2738YVTV31ZB8N3NA0T.webp",
+        "cor": "#923E26",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MES27V8Z0P7P9J0XHV9YV7.webp",
+          "midia/storage-produtos-informacoes-01K5MES27Y8RZAA66BHZAC19P2.webp",
+          "midia/storage-produtos-informacoes-01K5MES27Z7T5TMD8JHGH7QRE0.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MES27PJXBBRREM7WGNK5CX.webp",
+          "midia/storage-produtos-particulas-01K5MES27SZSEJCRAA402CTCMC.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MES278F67RQG4F1BY98M5B.png"
+      },
+      {
+        "nome": "Brigadeiro",
+        "foto": "midia/storage-produtos-01K5MEX4V2QKDGH8H45KDYVNFT.webp",
+        "cor": "#53180A",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MEX4XKZGQ71A461THV5NN6.webp",
+          "midia/storage-produtos-informacoes-01K5MEX4XQ4A0R81CK3R7RPP9T.webp",
+          "midia/storage-produtos-informacoes-01K5MEX4XSEE94W65QXMVC5T0X.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MEX4XEY1VWBSZC9B1PK4B9.webp",
+          "midia/storage-produtos-particulas-01K5MEX4XHQYZ0Q9AT6DH1MVYG.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MEX4VCX4D3JQZH81MZQNWQ.png"
+      },
+      {
+        "nome": "Picolé Leitinho Trufado",
+        "foto": "midia/storage-produtos-01K7PJH1C8WEKH18T9T6TBFGRT.webp",
+        "cor": "#A83030",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K7PJH1D6QS84T6CJH8E943H7.webp",
+          "midia/storage-produtos-informacoes-01K7PJH1D9F71Q2MJSG6G54T0A.webp",
+          "midia/storage-produtos-informacoes-01K7PJH1DAYM1DTZ9ZKRTHDAZ7.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K7PJH1CX03Z0P02GHRDDDH4F.webp",
+          "midia/storage-produtos-particulas-01K7PJH1D0D8V0DMJN3SDNVTGS.webp",
+          "midia/storage-produtos-particulas-01K7PJH1D2D95FM0Q8YXEGXPEB.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K7PJH1CCBATEDYCEH93MWP4K.png"
+      },
+      {
+        "nome": "Picolé Leitinho Trufado Zero",
+        "foto": "midia/storage-produtos-01K7PJZSNXZGY648XMV284VX67.webp",
+        "cor": "#A6D3F7",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K7PJZSQ3HA1KGNPTS7SMW95R.webp",
+          "midia/storage-produtos-informacoes-01K7PKH0EAYMATAAQ96QKMCR27.webp",
+          "midia/storage-produtos-informacoes-01K7PJZSQA64ZTSHSXZA5FHJTV.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K7PJZSPTZYW23F7GAE9S8EEE.webp",
+          "midia/storage-produtos-particulas-01K7PJZSQ10MH07TG92ACHEZD6.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K7PJZSP6XMRQFX7RKWW31Y3Y.png"
+      },
+      {
+        "nome": "Picolé Açaí com Leitinho",
+        "foto": "midia/storage-produtos-01K7PKVGZ20BXNE10G9P9GG8NS.webp",
+        "cor": "#8139c9",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K7PKVGZGYK4QXP7BBBSQSSKN.webp",
+          "midia/storage-produtos-informacoes-01K7PKVGZH99ZEV1DE9XA9HHGT.webp",
+          "midia/storage-produtos-informacoes-01K7PKVGZJ1XNZGY3N7SM07PKJ.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K7PKVGZ9B21VS3RVSN8B5MT7.webp",
+          "midia/storage-produtos-particulas-01K7PKVGZB0D09MSG2RYXEQ07S.webp",
+          "midia/storage-produtos-particulas-01K7PKVGZCXPVV4NP6MJ1S80E9.webp",
+          "midia/storage-produtos-particulas-01K7PKVGZEHTVCB512N4698P4V.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K7PKVGZ57JWD7WFNSG15C07H.png"
+      }
+    ]
+  },
+  {
+    "slug": "trufados",
+    "nome": "Trufados",
+    "titulo": "Trufados",
+    "fonte": "https://www.dielo.com.br/produtos/trufados",
+    "cor": "#B79976",
+    "capa": "midia/storage-categories-produtos-capas-01K5KNMDFC0E112RMZHE0E4ECS.webp",
+    "camadas": [
+      "midia/storage-categories-01K5CNJK3HASKVMT13FCMG2CN0.webp",
+      "midia/storage-particulas-01K5CNJK3RWF2R9S02W0E5XQQK.webp",
+      "midia/storage-particulas-01K5CNJK3THA426CBDFFX45BCZ.webp",
+      "midia/storage-particulas-01K5CNJK3XP3NYC4E3WKRGACK9.webp"
+    ],
+    "itens": [
+      {
+        "nome": "Trufado Chocolate Branco",
+        "foto": "midia/storage-produtos-01K5MF8RN9N18J37EZ1CBX9D1Z.webp",
+        "cor": "#E9DBB5",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MF8RQ2NKF5BN7A1YCCD5E2.webp",
+          "midia/storage-produtos-informacoes-01K5MF8RQ3Z8WC5KQF5BXKAXZY.webp",
+          "midia/storage-produtos-informacoes-01K5MF8RQ4KQ9DH74XW5DY3N44.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MF8RPZAX0ZCHH88JFYBT55.webp",
+          "midia/storage-produtos-particulas-01K5MF8RQ02PXF7KTXDPEMPR4A.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MF8RND5DHX7HKJDXW9WRJZ.png"
+      },
+      {
+        "nome": "Trufado 50% Cacau",
+        "foto": "midia/storage-produtos-01K5MFCXM7Y7QCATB5ER71Z5DZ.webp",
+        "cor": "#B79976",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MFCXQA8PHYW5KV1B9QKJR0.webp",
+          "midia/storage-produtos-informacoes-01K5MFCXQD02MGH7VZJ7E46V5V.webp",
+          "midia/storage-produtos-informacoes-01K5MFCXQFF6QMN12834KP94C7.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MFCXPNGR12N81K24X0V75J.webp",
+          "midia/storage-produtos-particulas-01K5MFCXPW2KX97FYNZGXZDZZY.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MFCXN4GGHJGN4KVRMJTC0E.png"
+      }
+    ]
+  },
+  {
+    "slug": "zero-adicao-de-acucar",
+    "nome": "Zero Adição de Açúcar",
+    "titulo": "Zero Adição de Açúcar",
+    "fonte": "https://www.dielo.com.br/produtos/zero-adicao-de-acucar",
+    "cor": "#A6D3F7",
+    "capa": "midia/storage-categories-produtos-capas-01K5KPR6EQKMWHR07QPERMZANJ.webp",
+    "camadas": [
+      "midia/storage-categories-01K5CNSM48KE5T6MQP67EPMHPS.webp",
+      "midia/storage-particulas-01K5CNSM4CGMZJ96ZPDX4YRB0W.webp",
+      "midia/storage-particulas-01K5CNSM4FEF2822BBCR7FHR4S.webp",
+      "midia/storage-particulas-01K5CNSM4H0F2VRE14JZSYPKX8.webp"
+    ],
+    "itens": [
+      {
+        "nome": "Picolé Leitinho Trufado Zero",
+        "foto": "midia/storage-produtos-01K5MFX8Q426Z50YJ5S25XABW4.webp",
+        "cor": "#A6D3F7",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MFX8TCQW4B4BQXA8WNCAMH.webp",
+          "midia/storage-produtos-informacoes-01K5MFX8TNQENCA72S3T8YTW0S.webp",
+          "midia/storage-produtos-informacoes-01K5MFX8TRP5C3FSQN0WTDBBDW.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MFX8T4X4NBZ3GENEDEZCWQ.webp",
+          "midia/storage-produtos-particulas-01K5MFX8T9FEVBY99RV7VNA3A8.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MFX8Q8BJYZE3JN981M9FD8.png"
+      },
+      {
+        "nome": "Pote 500 ml Leitinho Trufado Zero",
+        "foto": "midia/storage-produtos-01K5MG8FEFFVVSMVCH2D37W1RX.webp",
+        "cor": "#56A5E5",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MG8FF71PX1CKC5HKBC06A5.webp",
+          "midia/storage-produtos-informacoes-01K5MG8FF9V0350RZ6FRD4PJ7A.webp",
+          "midia/storage-produtos-informacoes-01K5MG8FFACFHGG2JN8H9E0CFX.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MG8FF32N9YC94D64CR1H5H.webp",
+          "midia/storage-produtos-particulas-01K5MG8FF552AQD4ANACWH8BG7.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5MG8FEK7RZNY9PPQFCB1CBE.png"
+      },
+      {
+        "nome": "DiFruta Morango Zero",
+        "foto": "midia/storage-produtos-01KY2D9A73CE3GY0H7CGKWTQC0.webp",
+        "cor": "#D56050",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5MGJ8T96YPD2TBSQX3MCCTV.webp",
+          "midia/storage-produtos-informacoes-01K5MGJ8TC54NFXMVZ4AZPRB7E.webp",
+          "midia/storage-produtos-informacoes-01K5MGJ8TFDTXSDPD6AMG9GY37.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5MGJ8T1EK1VXV5S2BFMC2KK.webp",
+          "midia/storage-produtos-particulas-01K5MGJ8T5QX223WMT79KAYSYD.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01KY2D9A79Q2WTJZ3N25QYVW43.png"
+      },
+      {
+        "nome": "DiFruta Maracujá e Manga",
+        "foto": "midia/storage-produtos-01KY2DGGZF8VVH41T49JK98E0D.webp",
+        "cor": "#e69b10",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KY2DGGZRRST2EPF6RH0M8A9M.webp",
+          "midia/storage-produtos-informacoes-01KY2DGGZVX481ADKG16Q0QRDG.webp",
+          "midia/storage-produtos-informacoes-01KY2DGGZXCM4E1935CF4NGRKY.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01KY2DGGZM3GWGDYHEKZR6DVKX.webp",
+          "midia/storage-produtos-particulas-01KY2DGGZQECHYXJ3BRCRR675S.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01M081A080ZXEHW1V69HXPFBBB.png"
+      }
+    ]
+  },
+  {
+    "slug": "zero-lactose",
+    "nome": "Zero Lactose",
+    "titulo": "Zero Lactose",
+    "fonte": "https://www.dielo.com.br/produtos/zero-lactose",
+    "cor": "#FF8B2D",
+    "capa": "midia/storage-categories-produtos-capas-01K5KNRYBM4XKX8A0XMHXXXXW0.webp",
+    "camadas": [
+      "midia/storage-categories-01K5CP0W3BEG6DDFC0C4JX1TDC.webp",
+      "midia/storage-particulas-01K5CP0W3GMPDQYFNVH2BCW3JT.webp",
+      "midia/storage-particulas-01K5CP0W3JP7SJAHHVXA9JHEBH.webp",
+      "midia/storage-particulas-01K5CP0W3MQMZMKYYJR5459NJK.webp",
+      "midia/storage-particulas-01K5CP0W3PA8MX33P2MWP08G9M.webp"
+    ],
+    "itens": [
+      {
+        "nome": "Pote 500 ml Napolitano Zero Lactose",
+        "foto": "midia/storage-produtos-01K5P1QJXRWKTHEFCVNB1W60D8.webp",
+        "cor": "#FF8B2D",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P1Y5105MY6WZP0BWBZAR86.webp",
+          "midia/storage-produtos-informacoes-01K5P1Y513YWXPGFSR58PC4S99.webp",
+          "midia/storage-produtos-informacoes-01K5P1YH0P6N1PKB04NA655MF0.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P1QJZ2HD1XBCDGVP3V0346.webp",
+          "midia/storage-produtos-particulas-01K5P1QJZ5WBMSDT04SV0SV8NA.webp",
+          "midia/storage-produtos-particulas-01K5P1QJZ73H98TK1QZ1AKM9T2.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P1QJY5P3DT37EYS5ZPYK74.png"
+      }
+    ]
+  },
+  {
+    "slug": "potes-500ml",
+    "nome": "Potes 500ml",
+    "titulo": "Potes 500 ml",
+    "fonte": "https://www.dielo.com.br/produtos/potes-500ml",
+    "cor": "#681212",
+    "capa": "midia/storage-categories-produtos-capas-01K5KPR5496CMKMTF57BBET4FP.webp",
+    "camadas": [
+      "midia/storage-categories-01K9SAVW5P6JVD66JSNAATMMNX.webp",
+      "midia/storage-particulas-01K5CP9NPT69AEHD5VZ7ZSYNVC.webp",
+      "midia/storage-particulas-01K5CP9NPXPAEXSCT93Z93TAZ9.webp",
+      "midia/storage-particulas-01K5CP9NPZTRV68RXD9DPHE56T.webp"
+    ],
+    "itens": [
+      {
+        "nome": "Pote 500 ml Leitinho Trufado Premium",
+        "foto": "midia/storage-produtos-01K9SASQ9YRTASF9R9Y74Q4PN6.webp",
+        "cor": "#681212",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P25X42RG2FZNEADSWG2NW0.webp",
+          "midia/storage-produtos-informacoes-01K5P25X431EQ8KFTDFJ178FXE.webp",
+          "midia/storage-produtos-informacoes-01K5P25X44VA7A5C47KKZH0VMX.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P25X3XMPRKD9WQ271JBM62.webp",
+          "midia/storage-produtos-particulas-01K5P25X3Z5348HAA76G6WZKMR.webp",
+          "midia/storage-produtos-particulas-01K5P25X41W84GKTR68DZN9K2X.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K9SASQA1H8BP3XQ3SXT8BQ90.png"
+      },
+      {
+        "nome": "Pote 500 ml Leitinho Trufado Zero",
+        "foto": "midia/storage-produtos-01K5P2KCWNDWRG0M3G5EH5T0D2.webp",
+        "cor": "#56A5E5",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P2KCYMVFJF5MNHNDESGQQH.webp",
+          "midia/storage-produtos-informacoes-01K5P2KCYRPX27WPC4FD22DZZ9.webp",
+          "midia/storage-produtos-informacoes-01K5P2KCYSD3M8HRX40F0ZWZGY.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P2KCY9Z5SBXVR0MB787DGN.webp",
+          "midia/storage-produtos-particulas-01K5P2KCYJF1JTHV0D7N4J32HX.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P2KCWV5MS6121P0HHR1Z93.png"
+      },
+      {
+        "nome": "Pote 500 ml Napolitano Zero Lactose",
+        "foto": "midia/storage-produtos-01K5P2QBEDCQ39REE68BYZXB6P.webp",
+        "cor": "#FF8B2D",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P2QBFS926QBKY7GXCDD3S7.webp",
+          "midia/storage-produtos-informacoes-01K5P2QBFZXG5VVJZFR08R47HJ.webp",
+          "midia/storage-produtos-informacoes-01K5P2QBG0QV7386V8QW85DG48.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P2QBFH2DS8M9BE83817WMK.webp",
+          "midia/storage-produtos-particulas-01K5P2QBFNVBM95YDT4FXKMD8E.webp",
+          "midia/storage-produtos-particulas-01K5P2QBFQF69WJ14YAYBHN6TG.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P2QBEJ6J1K2RFFYFZWJ9JB.png"
+      }
+    ]
+  },
+  {
+    "slug": "potes-gelatos",
+    "nome": "Gelatos 490ml",
+    "titulo": "Potes Gelatos",
+    "fonte": "https://www.dielo.com.br/produtos/potes-gelatos",
+    "cor": "#000000",
+    "capa": "midia/storage-categories-produtos-capas-01KX43Z3PE4RBTK3XJMP9G88BM.webp",
+    "camadas": [
+      "midia/storage-categories-01KZ747ZDZ9DNA48FXS7XYF5HA.webp",
+      "midia/storage-particulas-01KXZQX320R1Q9AYP5MFPG9Z0P.webp",
+      "midia/storage-particulas-01KXZQX32204G767TR0B3A29E4.webp",
+      "midia/storage-particulas-01KXZQX323DC8G7W29M7CF60BF.webp"
+    ],
+    "itens": [
+      {
+        "nome": "Gelato Avelã com Chocolate 490ml",
+        "foto": "midia/storage-produtos-01KZ72MR6WHGGZH35HDF752KXS.webp",
+        "cor": "#5d2e08",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KX4581NPZQXATHHBXXAKRGBM.webp",
+          "midia/storage-produtos-informacoes-01KX4581NSMVMHNVKESC0SDXET.webp",
+          "midia/storage-produtos-informacoes-01KX4581NVMTG6523JE5ECK138.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01KX4581NJVZM811KWRTJDQFPS.webp",
+          "midia/storage-produtos-particulas-01KX4581NKW20H5N46RHBVA5MC.webp",
+          "midia/storage-produtos-particulas-01KX4581NNNWVNJ13ADPKTKTAG.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01M080Z7J6N98QDRP9YT5837NZ.png"
+      },
+      {
+        "nome": "Gelato Iogurrte com Frutas Silvestres 490ml",
+        "foto": "midia/storage-produtos-01KZ72SHTVNSVSFHXV0GGMNAX3.webp",
+        "cor": "#faefe7",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KX4657ET5130RPHSQ0FMH8J2.webp",
+          "midia/storage-produtos-informacoes-01KX4657EWEQG2J6VWRNAS59V2.webp",
+          "midia/storage-produtos-informacoes-01KX4657EYCM80J8DHT9AN6SJQ.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01KX4657EN6V6BFZK445C8NFMA.webp",
+          "midia/storage-produtos-particulas-01KX4657ER1JGA9R2Z5M5W5G32.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01KZ72SHTZX0DFH5FFM1VF3FS6.png"
+      },
+      {
+        "nome": "Gelato Doce de Leite 490ml",
+        "foto": "midia/storage-produtos-01KZ744W921BBWJ69QKAPE7ADF.webp",
+        "cor": "#e59554",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KX63SNKW4HAYV5YW0BVZ3889.webp",
+          "midia/storage-produtos-informacoes-01KX63SNKY4DA07XWVS92M4KNC.webp",
+          "midia/storage-produtos-informacoes-01KX63SNM0YEFYB91JNZM7T6E6.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01KX63SNKR1MWHQYZCV9WSYR35.webp",
+          "midia/storage-produtos-particulas-01KX63SNKTBJGE9PMKC83HWHNK.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01M080YYBBXACDJTHCS4S2RQ5D.png"
+      },
+      {
+        "nome": "Gelato Chocolate Belga 490ml",
+        "foto": "midia/storage-produtos-01KZ72NRD6PAH2QA8RJ4K46WE6.webp",
+        "cor": "#9a7159",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KX64GFNF33BADAHAZR2CBMPM.webp",
+          "midia/storage-produtos-informacoes-01KX64GFNHGDNS6Z4A00EXRQ9P.webp",
+          "midia/storage-produtos-informacoes-01KX64GFNJZ6VNKAHH5DYADK15.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01KX64GFNBXZ41V7F0V6997XHB.webp",
+          "midia/storage-produtos-particulas-01KX64GFND6HCYM3VQ1N1MVX8H.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01KZ72NRDAZP345A33X88KMM3Z.png"
+      },
+      {
+        "nome": "Gelato Maracujá 490ml",
+        "foto": "midia/storage-produtos-01KZ746NSNVBWH54HP6RZZKXA2.webp",
+        "cor": "#fed96c",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KXDRRNVCJ4N2ZXBE7TQZR6XN.webp",
+          "midia/storage-produtos-informacoes-01KXDRRNVEZ5BMYZRM4AYBA3EC.webp",
+          "midia/storage-produtos-informacoes-01KXDRRNVGBZJ1JN94NRHXCQ4G.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01KXDRRNV88AF0F46NE2MKPS9P.webp",
+          "midia/storage-produtos-particulas-01KXDRRNVA0QR29KHAHEVBBY03.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01KZ746NSTAY05BD9C3AT08DCH.png"
+      },
+      {
+        "nome": "Gelato Pistache 490ml",
+        "foto": "midia/storage-produtos-01KZ745ZFWQCHMR14Y712XNJ32.webp",
+        "cor": "#78774c",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KXDRXA219C98DTFJC4BN312K.webp",
+          "midia/storage-produtos-informacoes-01KXDRXA22QJ9A8XWWHJK3BF2N.webp",
+          "midia/storage-produtos-informacoes-01KXDRXA23476KF3N04PMMV40R.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01KXDRXA1ZPARZ17ZJAKJ0GDHS.webp",
+          "midia/storage-produtos-particulas-01KXDRXA206HVB9YF17C7EA4NF.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01KZ745ZG0YNVY4MQE652V5KBP.png"
+      }
+    ]
+  },
+  {
+    "slug": "sundae",
+    "nome": "Sundae",
+    "titulo": "Sundae",
+    "fonte": "https://www.dielo.com.br/produtos/sundae",
+    "cor": "#EEA0CC",
+    "capa": "midia/storage-categories-produtos-capas-01K5KPSCFJRN7WAA4S5E3MDCN2.webp",
+    "camadas": [
+      "midia/storage-categories-01K5CPJ8N7TXNW1969H1C3B60F.webp",
+      "midia/storage-particulas-01K5CPJ8NC1DVS92MN72C1TT60.webp",
+      "midia/storage-particulas-01K5CPJ8NGE5GQE3XXYY5EF6CV.webp",
+      "midia/storage-particulas-01K5CPJ8NJYNFZJCZVC7WY36X0.webp",
+      "midia/storage-particulas-01K5CPJ8NN5ZGGH94FMRP50E11.webp",
+      "midia/storage-particulas-01K5CPJ8NQ7TZK949PXKE1CXPS.webp"
+    ],
+    "itens": [
+      {
+        "nome": "Pote 1,3 L Sundae Morango",
+        "foto": "midia/storage-produtos-01K5P3S0MM7TH9MB90WK6SYX7Z.webp",
+        "cor": "#EEA0CC",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KB5E930VRDXRV5GWZWB7QHQ2.webp",
+          "midia/storage-produtos-informacoes-01KB5E930XKGD770SZ61XQ9BDK.webp",
+          "midia/storage-produtos-informacoes-01KB5E930ZHXJQHP2X35KJWNEG.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P3S0PZ17J1WZF5SDWRX7JK.webp",
+          "midia/storage-produtos-particulas-01K5P3S0Q2BFRCAWV9NXEA8GEN.webp",
+          "midia/storage-produtos-particulas-01K5P3S0Q4GM3ZQFTYDMN2H911.webp",
+          "midia/storage-produtos-particulas-01K5P4PKB39688VV488TTYD6Q2.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P3S0MRP852851WE9DJM60D.png"
+      },
+      {
+        "nome": "Pote 160 ml Sundae Flocos",
+        "foto": "midia/storage-produtos-01K5P42AT69H6HE87M4P7E9CH4.webp",
+        "cor": "#77B4ED",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P42ATSNNXQ7F2VSJKP2Q7V.webp",
+          "midia/storage-produtos-informacoes-01K5P42ATWR78N2SE2RZVSHSEW.webp",
+          "midia/storage-produtos-informacoes-01K5P42ATYEGEQ6SGFMW0RP9VF.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P42ATG8XMPPJBGTHWSBDVM.webp",
+          "midia/storage-produtos-particulas-01K5P42ATNNDJM1J8213E97K8M.webp",
+          "midia/storage-produtos-particulas-01K5P42ATQR3GJZNYZK0AYZ7YB.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P42ATA4VP4HEGBD88BYEQK.png"
+      },
+      {
+        "nome": "Pote 160 ml Sundae Morango",
+        "foto": "midia/storage-produtos-01K5P490VH8Q2EAM1SN7ZVZG5Y.webp",
+        "cor": "#D56050",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P490W28YVR201QM8TSM1YS.webp",
+          "midia/storage-produtos-informacoes-01K5P490W37MF4VZZS9WRH161P.webp",
+          "midia/storage-produtos-informacoes-01K5P490W52ZFA6HQJM6CGGKRW.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P490VWJZW7YEB5WBTEV4EA.webp",
+          "midia/storage-produtos-particulas-01K5P490VXD5XMT05J0XAFE192.webp",
+          "midia/storage-produtos-particulas-01K5P490VZTFN1D68QWQ051ZX3.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P490VQ4J6R6R3QE8QQXBT0.png"
+      },
+      {
+        "nome": "Pote 160 ml Sundae Brigadeiro",
+        "foto": "midia/storage-produtos-01K5P4DYMG9A0JKJ6E26R9BW8E.webp",
+        "cor": "#53180A",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P4DYMTC498YKVE4M0Q172Q.webp",
+          "midia/storage-produtos-informacoes-01K5P4DYMV48DYRWTC19ATEV7V.webp",
+          "midia/storage-produtos-informacoes-01K5P4DYMWPMKSDS1YCB9KBBP0.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P4DYMPG3KT2925VRB8XJ2Q.webp",
+          "midia/storage-produtos-particulas-01K5P4DYMRA4AVYHWPMH3KXA80.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P4DYMKFPHWJYVD9NFRM67Z.png"
+      },
+      {
+        "nome": "Pote 400 ml Explosão Napolitano",
+        "foto": "midia/storage-produtos-01K5P4JBX3JNDSM9BPFHQ9NS33.webp",
+        "cor": "#CD925C",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P4JBXH0XTGNC8PBHQMQFCK.webp",
+          "midia/storage-produtos-informacoes-01K5P4JBXJH741VG3Z7EE0NMEN.webp",
+          "midia/storage-produtos-informacoes-01K5P4JBXKJ2J5VP02P8JT7G7M.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P4JBXB1G1Y43A3JGFK9655.webp",
+          "midia/storage-produtos-particulas-01K5P4JBXDHQ2TK20TJT0NEQR7.webp",
+          "midia/storage-produtos-particulas-01K5P4JBXFHB1SG7FCKSANFVXT.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P4JBX6PBHK67WNJQNQ0D95.png"
+      }
+    ]
+  },
+  {
+    "slug": "potes-especiais-13l",
+    "nome": "Potes Especiais 1,3L",
+    "titulo": "Potes Especiais",
+    "fonte": "https://www.dielo.com.br/produtos/potes-especiais-13l",
+    "cor": "#E9A044",
+    "capa": "midia/storage-categories-produtos-capas-01K5KPW96GQER2SADPZ5C0V7V9.webp",
+    "camadas": [
+      "midia/storage-categories-01K5CPY9689246XQXCDVBEZ521.webp",
+      "midia/storage-particulas-01K5CPY96DREC7J7MFH0CYM9EB.webp",
+      "midia/storage-particulas-01K5CPY96FN97SY72TX1CK670H.webp",
+      "midia/storage-particulas-01K5CPY96HM1RHWMS6VX12ZNAA.webp"
+    ],
+    "itens": [
+      {
+        "nome": "Pote Especial 1,3 L Torta Alemã",
+        "foto": "midia/storage-produtos-01K5M3T8E6E3M2GTMJZ6F97TRY.webp",
+        "cor": "#E9A044",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5M3T8J2HD8D0DY3Z3QEEYGW.webp",
+          "midia/storage-produtos-informacoes-01K5M3T8J3ADV6KM32WRPE2AT1.webp",
+          "midia/storage-produtos-informacoes-01K5M3T8J5JZANGMXWPGPQMMZ1.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5M3T8HXZ6T5E0DTKK73C4D4.webp",
+          "midia/storage-produtos-particulas-01K5M3T8J0PXT55FZX8GKSXW7X.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5M3T8EBSWPM6HTQR638GW86.png"
+      },
+      {
+        "nome": "Pote Especial 1,3 L Petit Gateau",
+        "foto": "midia/storage-produtos-01K5M3Z4QHJ698MN4MFFYX361Y.webp",
+        "cor": "#AA6F4E",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5M3Z4R3D07RG7W56QV88W0H.webp",
+          "midia/storage-produtos-informacoes-01K5M3Z4R79ARVRXD6ZCC8WTW9.webp",
+          "midia/storage-produtos-informacoes-01K5M53YWSGR3RAS1XFZSRPGRX.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5M3Z4QVE3W9N6B7ACR1C94W.webp",
+          "midia/storage-produtos-particulas-01K5M3Z4R1X5BPE28D4ZZ80372.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5M55WWMMZMCDHRF1Z2VTGVJ.png"
+      }
+    ]
+  },
+  {
+    "slug": "premium",
+    "nome": "Premium",
+    "titulo": "Premium",
+    "fonte": "https://www.dielo.com.br/produtos/premium",
+    "cor": "#464646",
+    "capa": "midia/storage-categories-produtos-capas-01K5KP1GV8X05HQWJK1PQ5ETFS.webp",
+    "camadas": [
+      "midia/storage-categories-01K5CQ50JTKDTYBQHAWJJJN6JY.webp",
+      "midia/storage-particulas-01K5CQ50JZ5PTFJ4ZWETAPG4C1.webp",
+      "midia/storage-particulas-01K5CQ50K3GP46SYDPVW4PWH51.webp",
+      "midia/storage-particulas-01K5CQ50K5W20N68BTJ67WMR00.webp",
+      "midia/storage-particulas-01K5CQ50K7KDD4GDKDT6SNZ230.webp"
+    ],
+    "itens": [
+      {
+        "nome": "Pote 2 L Leitinho Trufado",
+        "foto": "midia/storage-produtos-01KY80B17K4K49JQSDPXR52AQE.webp",
+        "cor": "#464646",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P5C7TC85DBXTTRTPSHBC6Y.webp",
+          "midia/storage-produtos-informacoes-01K5P5C7TFC2SXJ26JMW8EKVFZ.webp",
+          "midia/storage-produtos-informacoes-01K5P5C7TGB5T8J43GXRAVQARA.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P5C7T4247THAZJ5WW2K4TM.webp",
+          "midia/storage-produtos-particulas-01K5P5C7T7FQXX82NMEYCCMN31.webp",
+          "midia/storage-produtos-particulas-01K5P5C7T92Q35TQTQ3X043KSV.webp",
+          "midia/storage-produtos-particulas-01K5P5C7TBD1KXWFR3C7412YV6.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01KY80B17QN2QZWKM3WH9BRQ4F.png"
+      },
+      {
+        "nome": "Pote 2 L Leitinho Trufado Branco",
+        "foto": "midia/storage-produtos-01K5P5HZ6RPPWZ18YTWVQQX0VQ.webp",
+        "cor": "#C59659",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P5HZ7BJ5108JHSXX1TTAKE.webp",
+          "midia/storage-produtos-informacoes-01K5P5HZ7EP5WNXP0Z5NRXYANW.webp",
+          "midia/storage-produtos-informacoes-01K5P5HZ7GWJRWJ7EZH7CB6M3W.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P5HZ74TNE0H8W8R8R7J7BS.webp",
+          "midia/storage-produtos-particulas-01K5P5HZ78D9TRZ7BD3GH8KM65.webp",
+          "midia/storage-produtos-particulas-01K5P5HZ79GEHFRTRGQQHZQF23.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P5HZ6W8TRSZR4NVKDV2114.png"
+      },
+      {
+        "nome": "Pote 500 ml Leitinho Trufado Premium",
+        "foto": "midia/storage-produtos-01K9SAN5DZ0ZQFRZDZ82K81CHN.webp",
+        "cor": "#681212",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P5NYDSRSA1RGNAM6G93NDM.webp",
+          "midia/storage-produtos-informacoes-01K5P5NYDWQ4Y9RRWAJ0WBB9BH.webp",
+          "midia/storage-produtos-informacoes-01K5P5NYDXE7SYPJQK6TM9P1YS.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P5NYDHC8XCQNQY0AE8YS1R.webp",
+          "midia/storage-produtos-particulas-01K5P5NYDNBM3DMGCY3M0F0FWK.webp",
+          "midia/storage-produtos-particulas-01K5P5NYDQF67XDPMPQSBWEYDN.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K9S9Z6DXA2QBWCZ2FSQD2NW6.png"
+      },
+      {
+        "nome": "Picolé Leitinho Trufado",
+        "foto": "midia/storage-produtos-01K5P5V349T1RW1ENHCE4FN2T9.webp",
+        "cor": "#A83030",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P5V36BEAXTW1DYJ2XD52FD.webp",
+          "midia/storage-produtos-informacoes-01K5P5V36E2TXY9ER7RM4DZ6GH.webp",
+          "midia/storage-produtos-informacoes-01K5P5V36G6Z2G6FD9288Z9J9F.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P5V360WPJGPH1ACXAF61K6.webp",
+          "midia/storage-produtos-particulas-01K5P5V36755JXS003X54FD98H.webp",
+          "midia/storage-produtos-particulas-01K5P5V3697PK0103WR10R30HQ.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P5V34J1QYA1SSJR85XK8SY.png"
+      },
+      {
+        "nome": "Pote 500 ml Leitinho Trufado Zero",
+        "foto": "midia/storage-produtos-01K5P6DY9WG5X8PHWKJTPT9MK0.webp",
+        "cor": "#56A5E5",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P6DYB1VCEP0JV259RGKXZ4.webp",
+          "midia/storage-produtos-informacoes-01K5P6DYB3E2DMKRAY0BN36X6W.webp",
+          "midia/storage-produtos-informacoes-01K5P6DYB4MCD4SGCCCACC6SHD.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P6DYAW07N75DT7TPVD43D1.webp",
+          "midia/storage-produtos-particulas-01K5P6DYAZSAMYN13HQX0HSJAJ.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P6DYA1H7SGSSRT1ZNGVB91.png"
+      },
+      {
+        "nome": "Picolé Leitinho Trufado Zero",
+        "foto": "midia/storage-produtos-01K5P6HAVQE7DXR0J9QDYASRF3.webp",
+        "cor": "#A6D3F7",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P6HAX9WG2F60QBQCFB66CW.webp",
+          "midia/storage-produtos-informacoes-01K7PKH2T6V23F8G41Q7HN0NAV.webp",
+          "midia/storage-produtos-informacoes-01K5P6HAXEDXC13WRXEM45NRF9.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P6HAX2PH5P506HF6MRVFVF.webp",
+          "midia/storage-produtos-particulas-01K5P6HAX51HD0KYGWGBEM63EN.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P6HAVVDPEVD3E00GZHZY74.png"
+      }
+    ]
+  },
+  {
+    "slug": "multipack-picoles",
+    "nome": "Multipack Picolés",
+    "titulo": "Multipacks Picolés",
+    "fonte": "https://www.dielo.com.br/produtos/multipack-picoles",
+    "cor": "#3EC1F3",
+    "capa": "midia/storage-categories-produtos-capas-01KXGGKSHP5A8FCBB3C47TR3AJ.webp",
+    "camadas": [
+      "midia/storage-categories-01KXG9FVYGDBJXB6GS1WENJ129.webp",
+      "midia/storage-particulas-01KXG9QWNHCQ2CBD3NKZBE4K0D.webp",
+      "midia/storage-particulas-01KXG9QWNPHZ1N6CSEAC73K0Z0.webp"
+    ],
+    "itens": [
+      {
+        "nome": "Multipack Picolés Clássicos",
+        "foto": "midia/storage-produtos-01KCSGQHY7VPSKXSAN3G8HDWYY.webp",
+        "cor": "#3EC1F3",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KCSGQHYC4CJT30SAY18DJM6H.webp",
+          "midia/storage-produtos-informacoes-01KCSGQHYFG54B7ZSA44D00FGT.webp",
+          "midia/storage-produtos-informacoes-01KCSJBYZMCSRJ9QH2WKQ6GH40.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01KXGGTXSF0ZSK0JVTK1H0VP3F.webp",
+          "midia/storage-produtos-particulas-01KXGGTXSMAEE85EXYY7PXGR3F.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01M081JMS7KFQ4X2QFXX3K7REX.png"
+      },
+      {
+        "nome": "Multipack Picolés Brigadeiros",
+        "foto": "midia/storage-produtos-01KCSJ9XD2EN21AYMCFWMSTF6F.webp",
+        "cor": "#B27C51",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01KCSJ9XDGX47RT4K0ZNMTREH0.webp",
+          "midia/storage-produtos-informacoes-01KCSJ9XDKG92MXQGYMY3T0W5V.webp",
+          "midia/storage-produtos-informacoes-01KCSJ9XDMW0B8EHHSDZBJ8DNP.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01KCSJ9XDAF0SPN4BZKVQEHMKR.webp",
+          "midia/storage-produtos-particulas-01KCSJ9XDD2A5JVNCPDEFH79YZ.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01M081JPD9BGX1CMJ9ACZQN3M3.png"
+      }
+    ]
+  },
+  {
+    "slug": "sorvetes-5-litros",
+    "nome": "Sorvetes 5 Litros",
+    "titulo": "Sorvetes 5 Litros",
+    "fonte": "https://www.dielo.com.br/produtos/sorvetes-5-litros",
+    "cor": "#D3D3D3",
+    "capa": "midia/storage-categories-produtos-capas-01K5VGC7CR3GDZYXHJ122RSPM7.webp",
+    "camadas": [
+      "midia/storage-categories-01K5CQFRQQD3SKP9RRW8FYGB9T.webp",
+      "midia/storage-particulas-01K5CQFRQXE9PJZ4JJVWGF5YRM.webp",
+      "midia/storage-particulas-01K5CQFRR0HCMD6ZDC0NRJ8MZP.webp",
+      "midia/storage-particulas-01K5CQFRR2Y92XFQFWA89XSW51.webp",
+      "midia/storage-particulas-01K5CQFRR5P383QGVNNVVZKTT4.webp"
+    ],
+    "itens": [
+      {
+        "nome": "Veja os sabores disponíveis",
+        "foto": "midia/storage-produtos-01K5P71YYRFND0H6D0NQS4TDVX.webp",
+        "cor": "#D3D3D3",
+        "fichas": [
+          "midia/storage-produtos-informacoes-01K5P76CKT2QDQWW0YYS8ECYFY.webp"
+        ],
+        "particulas": [
+          "midia/storage-produtos-particulas-01K5P71YZN5AE6Q7YSNAWV99PR.webp",
+          "midia/storage-produtos-particulas-01K5P71Z01207J2W0W840RFSBA.webp",
+          "midia/storage-produtos-particulas-01K5P71Z02X9BPH6HVMZ8PSZVZ.webp",
+          "midia/storage-produtos-particulas-01K5P71Z03HPQTHNMFBJGKD0Y1.webp",
+          "midia/storage-produtos-particulas-01K5P71Z0JYKB9YNZMR7T4N2F3.webp",
+          "midia/storage-produtos-particulas-01K5P71Z0MQAVCWQTW641PH9HH.webp"
+        ],
+        "alta": "https://dielo.com.br/storage/produtos/imagem_alta_resolucao/01K5P71YYZ30ZBTTQY5S48DTPB.png",
+        "sabores": [
+          "Abacaxi ao Vinho",
+          "Algodão doce",
+          "Banana caramelizada",
+          "Banana com nutella",
+          "Baunilha",
+          "Blue ice",
+          "Bombom Ferrero Rocher",
+          "Brigadeiro",
+          "Cereja",
+          "Chocolate",
+          "Chocotine",
+          "Coco",
+          "Cookies in Cream",
+          "Creme",
+          "Crocante",
+          "Cupuaçu",
+          "Danoninho",
+          "Diamante negro",
+          "Flocos",
+          "Floresta negra",
+          "Frutas do Bosque",
+          "Kinder Ovo"
+        ]
+      }
+    ]
+  }
+]
