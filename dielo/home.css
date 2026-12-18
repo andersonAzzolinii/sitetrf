@@ -58,13 +58,7 @@ body.home{background:#fff5e9;color:#391b22}
 .vitrine:not(.live) .lines a{display:block;border-radius:18px;background:var(--c);padding:14px;color:#fff;font-weight:500}
 .vitrine:not(.live) .lines img{width:100%;aspect-ratio:868/1200;object-fit:contain}
 
-/* ---------- 2. temporada: o anúncio vira painel 3D ---------- */
-.season{position:relative;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);align-items:center;gap:clamp(24px,4vw,70px);
-  min-height:100vh;padding:120px clamp(22px,7vw,120px) 90px;color:#fff5e9;overflow:hidden;isolation:isolate;
-  background:radial-gradient(ellipse 70% 80% at 70% 50%,#ff4448 0%,#e3121b 45%,#8e070d 100%)}
-.sun{position:absolute;z-index:-1;width:150vmax;height:150vmax;left:68%;top:50%;translate:-50% -50%;
-  background:repeating-conic-gradient(from 0deg,#fff3d61a 0deg 5deg,transparent 5deg 14deg);
-  -webkit-mask:radial-gradient(circle,#000 0%,transparent 55%);mask:radial-gradient(circle,#000 0%,transparent 55%);animation:sun 120s linear infinite}
+/* ---------- 2. cartão da temporada (livro pop-up) ---------- */
 @keyframes sun{to{rotate:360deg}}
 .billboard{perspective:1400px}
 .rig{position:relative;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));will-change:transform}
@@ -178,7 +172,7 @@ body.home{background:#fff5e9;color:#391b22}
 
 @media (max-width:900px){
   .menu{display:none}
-  .season,.launch,.pdv,.forty{grid-template-columns:1fr}
+  .launch,.pdv,.forty{grid-template-columns:1fr}
   .rig .words{font-size:clamp(28px,8.4vw,56px);-webkit-text-stroke:6px #b10a14}
   .pots{height:56vh}
   .pot-chips{grid-column:1}
@@ -212,7 +206,7 @@ body.home{background:#fff5e9;color:#391b22}
 }
 @media (prefers-reduced-motion:reduce){
   .flood i,.name span,.post img{transition:none}
-  .sun,.sunp i{animation:none}
+  .sunp i{animation:none}
 }
 
 /* palco: foco de luz sob o sabor em destaque */
@@ -220,58 +214,12 @@ body.home{background:#fff5e9;color:#391b22}
   background:radial-gradient(ellipse at center,#ffe7c470 0%,#ffe7c41f 45%,transparent 70%);transition:left .9s cubic-bezier(.2,.8,.2,1),top .9s cubic-bezier(.2,.8,.2,1)}
 @media (prefers-reduced-motion:reduce){.spot{transition:none}}
 
-/* ===== opções de junção vitrine + temporada (revisão; apagar as não escolhidas) ===== */
-.opcoes{position:fixed;z-index:50;top:86px;left:50%;translate:-50% 0;display:flex;gap:4px;padding:4px;border-radius:100px;
-  background:#140505b3;border:1px solid #ffffff2e;backdrop-filter:blur(12px)}
-.opcoes a{display:flex;align-items:center;gap:8px;min-height:38px;padding:0 14px 0 6px;border-radius:100px;color:#fff5e9;font:500 13px Fredoka,Arial,sans-serif;white-space:nowrap}
-.opcoes b{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#ffffff26;font-weight:600}
-.opcoes a[aria-current]{background:#fff5e9;color:#2a0c0c}
-.opcoes a[aria-current] b{background:#df1422;color:#fff}
-
-/* 1. campanha como primeira cena */
-.vitrine canvas,.vitrine .intro,.vitrine .pick,.vitrine .arrows{transition:opacity .8s ease}
-.camp{position:absolute;inset:0;z-index:1;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);align-items:center;gap:clamp(24px,4vw,70px);
-  padding:120px clamp(22px,7vw,120px) 110px;color:#fff5e9;opacity:0;visibility:hidden;transform:scale(.94);filter:blur(10px);
-  transition:opacity .8s ease,transform .9s cubic-bezier(.2,.8,.2,1),filter .8s ease,visibility 0s .9s}
-.camp::before{content:"";position:absolute;z-index:-1;width:150vmax;height:150vmax;left:68%;top:50%;translate:-50% -50%;
-  background:repeating-conic-gradient(from 0deg,#fff3d61a 0deg 5deg,transparent 5deg 14deg);
-  -webkit-mask:radial-gradient(circle,#000 0%,transparent 55%);mask:radial-gradient(circle,#000 0%,transparent 55%);animation:sun 120s linear infinite}
-.camp-on .camp{opacity:1;visibility:visible;transform:none;filter:none;transition:opacity .8s ease,transform .9s cubic-bezier(.2,.8,.2,1),filter .8s ease}
-.camp-on canvas,.camp-on .intro,.camp-on .pick,.camp-on .arrows{opacity:0;pointer-events:none}
-.camp .actions{flex-wrap:wrap}
-.to-camp{width:44px;height:44px;border-radius:50%;border:0;background:#ffcf6b;color:#8e070d;font-size:20px;cursor:pointer;flex:none;transition:transform .3s}
-.to-camp:hover{transform:translateY(-3px)}
-.vitrine:not(.live) .camp{position:static;opacity:1;visibility:visible;transform:none;filter:none;margin-top:40px}
-
-/* 2. cartão ao lado, no lugar do título */
-body[data-opcao="2"] .intro{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* ===== a temporada na vitrine: cartão pop-up no lugar do título ===== */
+.vitrine.live .intro{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .vit-card{position:absolute;z-index:1;left:clamp(22px,7vw,120px);top:clamp(104px,14vh,150px);width:min(30vw,440px)}
 .vit-card .more{color:#fff5e9;margin-top:14px}
 .vit-card .rig .words{font-size:clamp(22px,2.3vw,42px);-webkit-text-stroke:5px #b10a14}
 .vit-card .tag{font-size:9px;padding:7px 11px}
-
-/* 3. o verão como cenário da vitrine */
-.scene3{position:absolute;inset:0;z-index:-1;pointer-events:none}
-.sc-sun{position:absolute;right:13%;top:13%;width:min(26vw,380px);aspect-ratio:1;border-radius:50%;
-  background:radial-gradient(circle,#fff6e4 0 54%,#ffd9a888 56%,transparent 58%);opacity:.85}
-.sc-sun i{position:absolute;inset:-50%;border-radius:50%;background:repeating-conic-gradient(#fff1d633 0 7deg,transparent 7deg 20deg);
-  -webkit-mask:radial-gradient(circle,transparent 30%,#000 34%,transparent 70%);mask:radial-gradient(circle,transparent 30%,#000 34%,transparent 70%);animation:sun 40s linear infinite}
-.sc-wave{position:absolute;left:0;width:100%;bottom:0}
-.sc-wave.back{height:22%;fill:#00000026}
-.sc-wave.front{height:13%;fill:#fff1dcd9}
-.pick-seal{display:block;width:clamp(84px,7vw,116px);height:auto;margin-bottom:16px;filter:drop-shadow(0 12px 18px #0000006b)}
-.pick-tag{display:block;margin:-6px 0 14px;font:600 11px/1 Fredoka,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;opacity:.9}
-
-@media (max-width:900px){
-  .camp{grid-template-columns:1fr;align-content:center;padding:100px 22px 110px;gap:18px}
-  .camp .season-copy p{display:none}
-  .vit-card{width:min(62vw,300px);top:96px}
-  .opcoes{top:42%;left:6px;translate:0 -50%;flex-direction:column}
-  .opcoes a{font-size:0;padding:0 6px}
-  .opcoes b{font-size:13px}
-  .sc-sun{width:46vw;right:6%;top:24%}
-}
-@media (prefers-reduced-motion:reduce){
-  .camp::before,.sc-sun i{animation:none}
-  .camp,.camp-on .camp{transition:none}
-}
+.vitrine:not(.live) .vit-card{position:static;width:min(100%,440px);margin-top:40px}
+/* no celular o cartão encolhe e perde o link (o mesmo post está em Novidades) para não cobrir a embalagem */
+@media (max-width:900px){.vitrine.live .vit-card{width:min(50vw,250px);top:88px}.vitrine.live .vit-card .more{display:none}}

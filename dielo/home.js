@@ -16,6 +16,7 @@ const L = window.DIELO?.linhas ?? [];
 const N = L.length;
 const clamp01 = (x) => Math.min(1, Math.max(0, x));
 const easeOut = (t) => 1 - (1 - t) ** 3;
+const easeInOut = (t) => (t < 0.5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2);
 const rnd = (n, s) => { const x = Math.sin(n * 12.9898 + s * 78.233) * 43758.5453; return x - Math.floor(x); };
 const norm = (s) => s.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
 const fmt = new Intl.NumberFormat('pt-BR');
@@ -38,55 +39,6 @@ const cutout = (src, blur = 0) => new Promise((ok) => {
   img.onerror = () => ok(null);
   img.src = src;
 });
-
-/* ======================= opções de junção (revisão) ======================= */
-// shortcut: as três opções convivem só para o Anderson escolher; depois da escolha, apagar as outras e o seletor
-const asked = new URLSearchParams(location.search).get('opcao');
-const OPCAO = ['1', '2', '3'].includes(asked) ? asked : '1';
-document.body.dataset.opcao = OPCAO;
-(() => {
-  const vit = document.querySelector('.vitrine');
-  const season = document.querySelector('.season');
-  const board = season.querySelector('.billboard');
-  const copy = season.querySelector('.season-copy');
-  const nav = document.createElement('nav');
-  nav.className = 'opcoes';
-  nav.setAttribute('aria-label', 'Opções de junção');
-  nav.innerHTML = ['Campanha primeiro', 'Cartão ao lado', 'Verão de cenário']
-    .map((t, i) => `<a href="?opcao=${i + 1}"${OPCAO === String(i + 1) ? ' aria-current="page"' : ''}><b>${i + 1}</b> ${t}</a>`).join('');
-  document.body.append(nav);
-  if (OPCAO === '1') {
-    // a campanha é a primeira cena da vitrine; "Ver as 21 linhas" abre a espiral
-    const camp = document.createElement('div');
-    camp.className = 'camp';
-    const go = Object.assign(document.createElement('button'), { type: 'button', className: 'btn see-lines', textContent: 'Ver as 21 linhas →' });
-    copy.querySelector('.actions').prepend(go);
-    camp.append(copy, board);
-    vit.append(camp);
-    const back = document.createElement('li');
-    back.innerHTML = '<button type="button" class="to-camp" aria-label="Voltar para a temporada de verão">☀</button>';
-    vit.querySelector('.lines').prepend(back);
-  } else if (OPCAO === '2') {
-    // o cartão pop-up entra na vitrine, no lugar do título
-    const card = document.createElement('div');
-    card.className = 'vit-card';
-    const link = Object.assign(document.createElement('a'), { className: 'more', href: copy.querySelector('.btn').href, textContent: 'Temporada de verão: Dias perfeitos' });
-    card.append(board, link);
-    vit.append(card);
-  } else {
-    // o verão vira o cenário da vitrine: sol, ondas e selo atrás das embalagens
-    vit.querySelector('.flood').insertAdjacentHTML('afterend', `
-      <div class="scene3" aria-hidden="true">
-        <div class="sc-sun"><i></i></div>
-        <svg class="sc-wave back" viewBox="0 0 800 220" preserveAspectRatio="none"><path d="M0 70 C90 20 170 20 260 62 S430 108 520 64 S700 18 800 58 V220 H0Z"/></svg>
-        <svg class="sc-wave front" viewBox="0 0 800 220" preserveAspectRatio="none"><path d="M0 96 C110 56 200 60 300 92 S480 132 580 92 S730 58 800 84 V220 H0Z"/></svg>
-      </div>`);
-    // o selo e a temporada acompanham o nome da linha, acima das embalagens
-    vit.querySelector('.pick').insertAdjacentHTML('afterbegin',
-      '<img class="pick-seal" src="midia/selo-40-anos.webp" alt="Diêlo 40 anos" width="402" height="303"><span class="pick-tag">Dias perfeitos de verão · 2026/27</span>');
-  }
-  season.hidden = true;
-})();
 
 /* ======================= 1. vitrine ======================= */
 function vitrine() {
@@ -218,36 +170,9 @@ function vitrine() {
     }
   }
 
-  /* entrada: a espiral desce e assenta na primeira linha */
-  let f = reduce ? 0 : -7, target = 0, vel = 0, intro = reduce ? 1 : 0;
-  // opção 1: a vitrine abre na campanha; a espiral só entra quando o visitante pede
-  let camp = OPCAO === '1';
-  const rig = box.querySelector('.camp .rig');
-  const showCamp = (on) => {
-    camp = on;
-    box.classList.toggle('camp-on', on);
-    if (on) {
-      current = -1;
-      const layer = document.createElement('i');
-      layer.style.cssText = '--l:#ff6a5c;--c:#e3121b;--d:#7e060c';
-      flood.append(layer);
-      requestAnimationFrame(() => requestAnimationFrame(() => layer.classList.add('on')));
-      box.style.color = '#fff5e9';
-      if (rig) { rig.dataset.t0 = performance.now(); dispatchEvent(new Event('scroll')); }
-      links.forEach((a) => a.removeAttribute('aria-current'));
-    } else {
-      intro = reduce ? 1 : 0;
-      f = reduce ? 0 : -7;
-      target = 0;
-    }
-  };
-  if (camp) {
-    box.querySelector('.see-lines').onclick = () => showCamp(false);
-    box.querySelector('.to-camp').onclick = () => showCamp(true);
-    let sx = null;
-    box.querySelector('.camp').addEventListener('pointerdown', (e) => { sx = e.clientX; });
-    addEventListener('pointerup', (e) => { if (camp && sx !== null && Math.abs(e.clientX - sx) > 70) showCamp(false); sx = null; });
-  }
+  /* entrada: a espiral desce devagar e assenta na primeira linha */
+  const LAPS = 5, INTRO_S = 4.2;
+  let f = reduce ? 0 : -LAPS, target = 0, vel = 0, intro = reduce ? 1 : 0;
   let drag = null;
   const pxPerItem = () => Math.min(w * 0.2, 300);
   canvas.addEventListener('pointerdown', (e) => {
@@ -277,7 +202,7 @@ function vitrine() {
     wheel += e.deltaX;
     if (Math.abs(wheel) > 50) { target += Math.sign(wheel); wheel = 0; }
   }, { passive: false });
-  const step = (d) => { if (camp) return showCamp(false); target = Math.round(target) + d; };
+  const step = (d) => { target = Math.round(target) + d; };
   box.querySelector('.prev').onclick = () => step(-1);
   box.querySelector('.next').onclick = () => step(1);
   box.addEventListener('keydown', (e) => {
@@ -287,7 +212,6 @@ function vitrine() {
   // no índice, clicar escolhe a linha na vitrine; "Ver a linha" é que navega
   links.forEach((a, k) => a.addEventListener('click', (e) => {
     e.preventDefault();
-    if (camp) showCamp(false);
     const now = ((Math.round(target) % N) + N) % N;
     let d = k - now;
     if (d > N / 2) d -= N;
@@ -307,15 +231,11 @@ function vitrine() {
     const dt = Math.min(clock.getDelta(), 0.05);
     const time = reduce ? 0 : clock.elapsedTime;
     if (intro < 1 && !drag && target === 0) {
-      intro = clamp01(intro + dt / 1.8);
-      f = -7 * (1 - easeOut(intro));
+      intro = clamp01(intro + dt / INTRO_S);
+      f = -LAPS * (1 - easeInOut(intro)); // easeInOut: sem o arranque brusco do easeOut
     } else if (!drag) {
       intro = 1;
-      f = reduce ? target : f + (target - f) * (1 - Math.exp(-dt * 7));
-    }
-    if (camp) { // só a campanha em cena: nada a desenhar na espiral
-      if (visible) raf = requestAnimationFrame(frame);
-      return;
+      f = reduce ? target : f + (target - f) * (1 - Math.exp(-dt * 4));
     }
     const front = ((Math.round(f) % N) + N) % N;
     select(front);
@@ -370,8 +290,7 @@ function vitrine() {
   }).observe(box);
   canvas.addEventListener('webglcontextlost', () => box.classList.remove('live'));
   box.classList.add('live');
-  if (camp) showCamp(true);
-  else select(0);
+  select(0);
 }
 
 /* ======================= 2. potes num palco ======================= */
@@ -526,27 +445,24 @@ async function pots() {
 /* ======================= 3. vida nas seções: painel, 40, paralaxe, números ======================= */
 function life() {
   const vh = () => innerHeight;
-  // painel da temporada: inclina para o cursor; os produtos saltam do anúncio ao rolar
+  // cartão da temporada na vitrine: abre por tempo ao carregar e inclina para o cursor
   const rig = document.querySelector('.rig');
-  const season = rig.closest('.camp, .vit-card, section');
-  const inHero = !!rig.closest('.vitrine');
-  if (inHero && !rig.dataset.t0) rig.dataset.t0 = performance.now();
+  const card = rig.closest('.vit-card');
+  const t0 = performance.now();
   const tilt = new THREE.Vector2(), aim = new THREE.Vector2();
-  season.addEventListener('pointermove', (e) => {
+  card.addEventListener('pointermove', (e) => {
     if (e.pointerType !== 'mouse') return;
     const r = rig.getBoundingClientRect();
     aim.set((e.clientX - r.left) / r.width - 0.5, (e.clientY - r.top) / r.height - 0.5);
   });
-  season.addEventListener('pointerleave', () => aim.set(0, 0));
+  card.addEventListener('pointerleave', () => aim.set(0, 0));
   const forty = document.querySelector('.forty-num span');
   const layers = [...document.querySelectorAll('[data-speed]')].map((el) => ({ el, k: +el.dataset.speed, sec: el.closest('section') }));
 
   let raf = 0;
   const frame = () => {
     raf = 0;
-    const s = season.getBoundingClientRect();
-    // na vitrine o cartão abre por tempo ao aparecer; na seção própria, pelo scroll
-    const pop = reduce ? 1 : inHero ? easeOut(clamp01((performance.now() - +rig.dataset.t0) / 1500)) : easeOut(clamp01((vh() - s.top) / (vh() * 0.95)));
+    const pop = reduce ? 1 : easeInOut(clamp01((performance.now() - t0) / 2600));
     tilt.lerp(aim, reduce ? 1 : 0.12);
     rig.style.setProperty('--pop', pop.toFixed(3));
     rig.style.setProperty('--rx', (-tilt.y * 10 + (1 - pop) * 12).toFixed(2) + 'deg');
@@ -564,13 +480,13 @@ function life() {
         el.style.translate = `0 ${(-off * k).toFixed(1)}px`;
       }
     }
-    if (Math.abs(aim.x - tilt.x) + Math.abs(aim.y - tilt.y) > 0.002 || (inHero && pop < 1)) request();
+    if (Math.abs(aim.x - tilt.x) + Math.abs(aim.y - tilt.y) > 0.002 || pop < 1) request();
   };
   const request = () => { if (!raf) raf = requestAnimationFrame(frame); };
   addEventListener('scroll', request, { passive: true });
   addEventListener('resize', request);
-  season.addEventListener('pointermove', request);
-  season.addEventListener('pointerleave', request);
+  card.addEventListener('pointermove', request);
+  card.addEventListener('pointerleave', request);
   request();
 
   const nums = [...document.querySelectorAll('.numbers b')];
