@@ -19,6 +19,7 @@ versão aprovada; se você mudar o código, atualize esta tabela.
 | `dielo/PlayfairDisplay.woff2`, `PlayfairDisplay-Italic.woff2`, `OFL-Playfair.txt` | Serifa de exibição (Google Fonts, subconjunto latin, OFL). |
 | `dielo/servir.cmd` | `python -m http.server 8090` + abre o navegador em `gelatos.html`. |
 | `dielo/app.js`, `dielo/index.html` | Acervo: link "Lançamento Gelatos 3D" na barra e bloco "Ver o lançamento em 3D" na linha `potes-gelatos`. |
+| `dielo/sobre.html`, `sobre.js`, `sobre.css` | Variante institucional (SKILL.md §8): placas fotográficas, contadores, mapa 3D dos pontos de venda. Reaproveita `gelatos.css` (palco, tipografia, barra). A rota `#/sobre` do acervo redireciona para cá. |
 | `.claude/skills/filme-3d-scroll/scripts/` | `folha_de_contato.py`, `inspecionar_glb.py`, `fotografar.mjs`. |
 
 ---

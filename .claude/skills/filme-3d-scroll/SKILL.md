@@ -10,7 +10,8 @@ Esta skill registra tudo o que levou ao lançamento **"Seis sabores de Gelato"**
 porque a primeira tentativa foi rejeitada como "lixo… sem habilidade nenhuma em design
 motion". Leia as duas partes: o que funcionou e, em `REFERENCIA.md`, o que deu errado.
 
-- **Implementação de referência:** `dielo/gelatos.html`, `dielo/gelatos.js`, `dielo/gelatos.css`.
+- **Implementação de referência:** `dielo/gelatos.html`, `dielo/gelatos.js`, `dielo/gelatos.css` (produto com modelo 3D).
+- **Variante institucional:** `dielo/sobre.html`, `dielo/sobre.js`, `dielo/sobre.css` (fotografias + mapa 3D de dados). Ver seção 8.
 - **Referência visual do cliente:** `dielo/videos/Dielo-Gelatos-Web.mp4` (18 s, 1600×900, 24 fps).
 - **Todos os números, a anatomia do código e os erros cometidos:** [REFERENCIA.md](REFERENCIA.md).
 - **Ferramentas testadas:** [scripts/](scripts/) (folha de contato de vídeo, raio-x de GLB, fotos em pontos do scroll).
@@ -269,3 +270,32 @@ Regras de movimento que tornam isso "cinema" e não "site":
 
 Para portar para outro produto (máquinas da Torfresma, outra linha da Diêlo), siga o
 roteiro em REFERENCIA.md §9.
+
+---
+
+## 8. Variante institucional: quando não há modelo 3D (`dielo/sobre.html`)
+
+Páginas como "Sobre", história, fábrica e logística raramente têm GLB. A mesma gramática
+funciona com **placas fotográficas** e **um momento 3D feito de dados reais**:
+
+- **Placa = câmera sobre a foto.** Cada seção tem uma `.plate` com
+  `data-move="escala,x%,y%,giro|…|…"` (começo | plano | fim) e `data-focus` (origem do zoom,
+  o assunto da foto). O começo é o "macro": escala 2,7–3,2 no detalhe (o símbolo formado pela
+  equipe, a caixa-d'água com a marca) que recua com easeOut até ~1,1 e deriva até o fim.
+  Chicote: a placa dispara 14% para o lado do texto e cresce 8%, sob o mesmo desfoque e flash.
+- **Profundidade em foto:** filhos com `data-depth` (vh por unidade de `lt`) andam em
+  velocidades diferentes — díptico de painéis (produção), recorte flutuando (logo, freezer)
+  com `drop-shadow`.
+- **Proteção do texto:** gradiente no lado do texto (`--scrim` por `data-side`) + vinheta;
+  no celular, gradiente de baixo para cima.
+- **Números que contam** enquanto o plano assenta (`.count[data-to]`, `Intl.NumberFormat('pt-BR')`,
+  janela 0,2–0,48) e param quando a câmera para.
+- **Momento assinatura com dados verdadeiros:** o mapa do Sul desenhado pelos 5.277 pontos
+  de venda de `dados/lojas.js` (`THREE.Points` com shader: acendem em onda a partir da
+  unidade mais próxima), colunas de luz por cidade (`InstancedMesh`, altura ∝ √pontos),
+  feixes e anéis nas três unidades, arcos da matriz aos CDs, rótulos HTML presos à projeção.
+  Câmera: de cima (y 13) para oblíqua (−1,6, 5,6, 10,6) com easeOut, depois órbita lenta.
+- **Não invente processo industrial.** Texto só com o que a foto mostra ou o material afirma
+  (LEVANTAMENTO.md). "Câmaras frias" foi cortado por isso.
+- **Fotos repetidas matam o ritmo:** três aéreas parecidas viraram uma abertura (entardecer)
+  e um macro na caixa-d'água que recua — mesma fábrica, plano diferente.

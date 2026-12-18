@@ -117,6 +117,7 @@ function render(){
  if(modal.open)modal.close()
  find('#nav').classList.remove('open');menu.setAttribute('aria-expanded','false')
  let p=location.hash.slice(1)||'/'
+ if(p==='/sobre'){location.replace('sobre.html');return}
  let l=L.find(o=>'/produtos/'+o.slug===p), b=P.find(o=>'/blog/'+o.slug===p),path=D.rotas.find(o=>o.caminho===p)
  find('#source').href=path?.fonte||D.base
  let view={'/':home,'/sobre':about,'/produtos':catalog,'/onde-encontrar':locationPage,'/blog':blog,'/blog?page=2':blog,'/blog?page=3':blog,'/contato':contact,'/trabalhe-conosco':jobs,'/quero-vender':sell,'/politica-de-privacidade':privacy,'/mapa':siteMap}[p]
