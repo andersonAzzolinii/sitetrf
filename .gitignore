@@ -10,3 +10,6 @@ out/
 # sistema
 .DS_Store
 Thumbs.db
+
+# cache do verificador de design
+.impeccable/hook.cache.json

@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "hero-eyebrow-chip",
+        "value": "*",
+        "files": [
+          "dielo/gelatos.html"
+        ],
+        "createdAt": "2026-12-18T12:50:06.895Z",
+        "reason": "Claude: the 'Lançamento · Gelatos 490 ml' kicker follows the Diêlo acervo's own small-label convention (estilo.css small) and carries the launch information"
+      },
+      {
+        "rule": "kicker-above-heading",
+        "value": "*",
+        "files": [
+          "dielo/gelatos.html"
+        ],
+        "createdAt": "2026-12-18T13:18:32.972Z",
+        "reason": "Claude: 'DIÊLO GELATO' above each flavour name reproduces the client's reference film dielo/videos/Dielo-Gelatos-3D.mp4, which the user named as the bar"
+      }
+    ]
+  }
+}
