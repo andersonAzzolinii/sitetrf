@@ -1,0 +1,76 @@
+export type Language = 'en' | 'pt' | 'es';
+
+// Keep the same equipment, links and evidence in all three editions.
+export function content(language: Language) {
+  const t = (en: string, pt: string, es: string) => ({ en, pt, es })[language];
+  return {
+    t,
+    solutions: t('Solutions', 'Soluções', 'Soluciones'),
+    industries: t('Industries', 'Segmentos', 'Sectores'),
+    technology: t('Technology', 'Tecnologia', 'Tecnología'),
+    company: t('Company', 'Empresa', 'Empresa'),
+    projects: t('Projects', 'Projetos', 'Proyectos'),
+    explore: t('Explore solutions', 'Conheça as soluções', 'Explorar soluciones'),
+    contact: t('Get in touch', 'Entre em contato', 'Contáctenos'),
+    talk: t('Talk to a specialist', 'Fale com um especialista', 'Hablar con un especialista'),
+    headline: t("Engineering|What’s Next", 'Engenharia para|o futuro', 'Ingeniería para|el futuro'),
+    lead: t('Industrial machinery, automation and engineering solutions that transform your production line.',
+      'Máquinas industriais, automação e soluções de engenharia para transformar sua linha de produção.',
+      'Máquinas industriales, automatización y soluciones de ingeniería para transformar su línea de producción.'),
+    flow: [
+      [t('Infeed', 'Alimentação', 'Alimentación'), 'trf-ind-confectionery',
+        t('Hygienic conveyors carry product from processing to packaging.', 'Esteiras higiênicas levam o produto do processamento até a embalagem.', 'Los transportadores higiénicos llevan el producto del proceso al envasado.')],
+      [t('Grouping', 'Agrupamento', 'Agrupación'), 'trf-ind-cpg',
+        t('The line groups individual packs into the pattern each case needs.', 'A linha reúne as embalagens no arranjo definido para cada caixa.', 'La línea agrupa los envases según el patrón de cada caja.')],
+      [t('Case packing', 'Encaixotamento', 'Encajonado'), 'trf-home-hub-case-packing',
+        t('A pick-and-place robot transfers each group into an open case.', 'Um robô transfere cada grupo de produtos para uma caixa aberta.', 'Un robot coloca cada grupo de productos en una caja abierta.')],
+      [t('Sealing', 'Fechamento', 'Sellado'), 'trfonepack-application',
+        t('Guides align the case while folders close the flaps for taping.', 'Guias alinham a caixa e os dobradores fecham as abas para a aplicação da fita.', 'Las guías alinean la caja y los plegadores cierran las solapas para aplicar la cinta.')],
+      [t('Routing', 'Distribuição', 'Distribución'), 'conveyor-line-parcel-flow',
+        t('Transfers and merges route cases to the right palletizing cell.', 'Transferências e junções direcionam as caixas à célula de paletização correta.', 'Los desvíos y las uniones dirigen las cajas a la celda de paletizado correspondiente.')],
+      [t('Palletizing', 'Paletização', 'Paletizado'), 'trf-ind-frozen',
+        t('The robot stacks cases layer by layer into a stable load for shipping.', 'O robô empilha as caixas por camadas para formar uma carga estável para expedição.', 'El robot apila las cajas por capas para formar una carga estable para el envío.')],
+    ],
+    markets: [
+      ['protein-processing', 'protein', t('Protein processing', 'Proteína animal', 'Procesamiento de carnes'), t('Hygienic conveying for meat and poultry', 'Transporte higiênico de carnes e aves', 'Transporte higiénico de carnes y aves')],
+      ['frozen-food-and-ice-cream', 'frozen', t('Frozen foods', 'Congelados', 'Congelados'), t('Palletizing in cold storage', 'Paletização em câmaras frias', 'Paletizado en cámaras frigoríficas')],
+      ['bakery-and-snacks', 'bakery', t('Bakery & snacks', 'Panificação e snacks', 'Panadería y snacks'), t('Gentle handling of flexible packs', 'Manuseio delicado de embalagens flexíveis', 'Manipulación cuidadosa de envases flexibles')],
+      ['dairy-and-cheese', 'dairy', t('Dairy & cheese', 'Laticínios', 'Lácteos'), t('Case packing for cups and tubs', 'Encaixotamento de copos e potes', 'Encajonado de vasos y tarrinas')],
+      ['beverage', 'beverage', t('Beverages', 'Bebidas', 'Bebidas'), t('Palletizing trays and bundles', 'Paletização de bandejas e fardos', 'Paletizado de bandejas y paquetes')],
+      ['e-commerce-and-distribution', 'ecommerce', t('Distribution', 'Distribuição', 'Distribución'), t('Sorting and routing mixed cases', 'Triagem e distribuição de caixas variadas', 'Clasificación y distribución de cajas mixtas')],
+    ],
+    products: [
+      ['TRFSpeed', 'trfspeed-hero', '/robotic-palletizing/high-speed-palletizer/',
+        t('Robotic palletizing', 'Paletização robotizada', 'Paletizado robotizado'),
+        t('Build stable pallets on high-volume lines. A robotic gripper picks multiple cases in one cycle to keep pace with packing.',
+          'Forme paletes estáveis em linhas de alto volume. A garra robótica movimenta várias caixas por ciclo para acompanhar o ritmo do encaixotamento.',
+          'Forme palés estables en líneas de gran volumen. La pinza robótica mueve varias cajas por ciclo para seguir el ritmo del encajonado.')],
+      ['TRFOnepack', 'trfonepack-hero', '/case-packing/integrated-case-packer/',
+        t('Integrated case packing', 'Encaixotamento integrado', 'Encajonado integrado'),
+        t('Erect, load and seal cases in one machine. Fewer transfers free up floor space on food and consumer goods lines.',
+          'Monte, preencha e feche caixas em uma máquina. Menos transferências liberam espaço nas linhas de alimentos e bens de consumo.',
+          'Forme, llene y cierre cajas en una máquina. Menos transferencias liberan espacio en las líneas de alimentos y bienes de consumo.')],
+      ['TRFIntraflow', 'trfintraflow-application', '/conveyor-systems/case-conveyor-intralogistics/',
+        t('Intralogistics', 'Intralogística', 'Intralogística'),
+        t('Connect packing stations to palletizers. Modular conveyors route cases between machines and buffer changes in line speed.',
+          'Conecte o encaixotamento à paletização. Transportadores modulares distribuem as caixas entre máquinas e absorvem variações de velocidade.',
+          'Conecte el encajonado con el paletizado. Los transportadores modulares distribuyen las cajas y absorben cambios de velocidad.')],
+    ],
+    cases: [
+      ['Avon', 'avon', 'case-avon-vertical-lift',
+        t('Route orders across multiple levels without losing track of individual cases.', 'Distribuir pedidos entre diferentes níveis sem perder a rastreabilidade das caixas.', 'Distribuir pedidos entre niveles sin perder la trazabilidad de las cajas.'),
+        t('Modular roller conveyors and 24 lifts connect packing, assembly and shipping.', 'Transportadores modulares de roletes e 24 elevadores conectam embalagem, montagem e expedição.', 'Transportadores modulares de rodillos y 24 elevadores conectan embalaje, montaje y envío.'),
+        t('Avon reported a productivity gain of about 9% in the first three months.', 'A Avon relatou um ganho de produtividade de cerca de 9% nos primeiros três meses.', 'Avon informó de un aumento de productividad de alrededor del 9 % en los tres primeros meses.')],
+      ['Custom Foods', 'custom-foods', 'case-custom-foods-line',
+        t('Maintain palletizing speed below freezing in De Soto, Kansas.', 'Manter o ritmo de paletização abaixo de zero em De Soto, Kansas.', 'Mantener el ritmo de paletizado bajo cero en De Soto, Kansas.'),
+        t('A TRFSubzero cell uses a KUKA Arctic robot built for freezer duty.', 'Uma célula TRFSubzero utiliza um robô KUKA Arctic próprio para ambientes congelados.', 'Una celda TRFSubzero incorpora un robot KUKA Arctic diseñado para cámaras de congelación.'),
+        t('The line maintained a consistent pace and the robot took over repetitive lifts in the freezer.', 'A linha manteve um ritmo estável e o robô assumiu o levantamento repetitivo de cargas na câmara fria.', 'La línea mantuvo un ritmo estable y el robot asumió las tareas repetitivas de elevación en la cámara frigorífica.')],
+      ['Lodge Cast Iron', 'lodge-cast-iron', 'case-lodge-robot-line',
+        t('Reduce the time operators spend holding heavy cookware.', 'Reduzir o tempo que os operadores sustentam panelas pesadas.', 'Reducir el tiempo que los operarios sostienen utensilios pesados.'),
+        t('An ergonomic packing station hands filled cases directly to a robotic palletizer.', 'Uma estação ergonômica de encaixotamento entrega as caixas cheias ao robô paletizador.', 'Una estación de encajonado ergonómica entrega las cajas llenas al robot paletizador.'),
+        t('The customer reported fewer complaints of shoulder and lower back strain.', 'O cliente relatou menos queixas de desconforto nos ombros e na lombar.', 'El cliente informó de menos molestias en los hombros y la zona lumbar.')],
+    ],
+  };
+}
+
+export type Copy = ReturnType<typeof content>;

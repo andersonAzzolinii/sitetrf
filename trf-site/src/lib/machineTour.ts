@@ -26,12 +26,14 @@ export interface TourStop {
 }
 
 export interface TourHandle {
+  setActive(active: boolean): void;
   /** indice continuo da parada (0..n-1), vindo do scroll */
   setProgress(f: number): void;
   dispose(): void;
 }
 
 interface Options {
+  embedded?: boolean;
   canvas: HTMLCanvasElement;
   modelUrl: string;
   stops: TourStop[];
@@ -66,7 +68,7 @@ export function mountTour(opts: Options): TourHandle {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.setPixelRatio(Math.min(devicePixelRatio, opts.embedded ? 1.35 : 2));
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.05;
   renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -96,11 +98,14 @@ export function mountTour(opts: Options): TourHandle {
     const h = canvas.clientHeight || innerHeight;
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
-    narrow = w < 760;
-    camera.fov = narrow ? 50 : 38;
+    narrow = !opts.embedded && w < 760;
+    camera.fov = opts.embedded
+      ? THREE.MathUtils.radToDeg(2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(19)) * Math.max(1, 1.3 / camera.aspect)))
+      : narrow ? 50 : 38;
     // os cards ocupam a esquerda (desktop) ou a metade de baixo (celular):
     // desloca o enquadramento para o lado livre
-    if (w >= 900) camera.setViewOffset(w, h, -w * 0.14, 0, w, h);
+    if (opts.embedded) camera.clearViewOffset();
+    else if (w >= 900) camera.setViewOffset(w, h, -w * 0.14, 0, w, h);
     else camera.setViewOffset(w, h, 0, h * 0.24, w, h);
     camera.updateProjectionMatrix();
   };
@@ -219,6 +224,7 @@ export function mountTour(opts: Options): TourHandle {
   let target = 0;
   let fs = 0;
   let raf = 0;
+  let active = true;
   const clock = new THREE.Clock();
   const camP = new THREE.Vector3();
   const camT = new THREE.Vector3();
@@ -262,7 +268,7 @@ export function mountTour(opts: Options): TourHandle {
     tape.position.x = BOX.L / 2 - tl / 2;
 
     const focus = new Set(stops[Math.round(fs)].focus);
-    const pulse = 0.5 + 0.5 * Math.sin(time * 3);
+    const pulse = reduce ? 0.5 : 0.5 + 0.5 * Math.sin(time * 3);
     groups.forEach((list, gi) => {
       const foc = focus.has(gi);
       for (const o of list) {
@@ -289,6 +295,12 @@ export function mountTour(opts: Options): TourHandle {
   raf = requestAnimationFrame(frame);
 
   return {
+    setActive(next) {
+      if (active === next || disposed) return;
+      active = next;
+      if (active) raf = requestAnimationFrame(frame);
+      else cancelAnimationFrame(raf);
+    },
     setProgress(f) {
       target = Math.min(last, Math.max(0, f));
     },

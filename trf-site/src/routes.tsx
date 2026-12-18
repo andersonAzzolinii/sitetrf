@@ -1,6 +1,7 @@
 import type { RouteRecord } from 'vite-react-ssg';
 import { PAGES } from './content/pages';
 import Layout from './Layout';
+import Home from './pages/Home';
 import StandardPage from './pages/StandardPage';
 import NotFound from './pages/NotFound';
 import KitchenSink from './pages/KitchenSink';
@@ -23,7 +24,7 @@ export const routes: RouteRecord[] = [
         ...(page.route === '/'
           ? { index: true as const }
           : { path: page.route.replace(/^\/|\/$/g, '') }),
-        element: <StandardPage page={page} />,
+        element: page.route === '/' ? <Home /> : <StandardPage page={page} />,
       })),
       { path: 'machine-tour', element: <MachineTour /> },
       { path: '_kitchen-sink', element: <KitchenSink /> },

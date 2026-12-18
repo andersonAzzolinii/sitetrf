@@ -11,8 +11,17 @@ export default function Layout() {
 
   /* volta ao topo ao trocar de rota, como numa navegacao normal */
   useEffect(() => {
+    if (pathname === '/' && window.location.hash) {
+      const target = document.getElementById(window.location.hash.slice(1));
+      if (target) {
+        target.scrollIntoView({ behavior: 'instant' });
+        return;
+      }
+    }
     window.scrollTo(0, 0);
   }, [pathname]);
+
+  if (pathname === '/') return <Outlet />;
 
   return (
     <>
